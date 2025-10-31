@@ -1,0 +1,28 @@
+# dbt profiles configuration for Payments Data Platform
+
+payments_platform:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: payments_user
+      password: payments_password
+      database: payments_warehouse
+      schema: analytics
+      threads: 4
+      connect_timeout: 60
+      search_path: analytics, public
+
+    prod:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: payments_user
+      password: payments_password
+      database: payments_warehouse
+      schema: analytics
+      threads: 8
+      connect_timeout: 60
+      search_path: analytics, public

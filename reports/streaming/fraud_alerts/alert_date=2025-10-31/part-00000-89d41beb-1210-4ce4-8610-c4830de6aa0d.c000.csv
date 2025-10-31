@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN920F581BD,M88888,f3ebd78dec79490e,2718.14,EUR,"Los Angeles, USA",100,"BLACKLISTED_MERCHANT, DECLINED_HIGH_AMOUNT",2025-10-31 12:11:21,POS,DECLINED
+TXN5BACEA891,M98765,b4cfb02083fb0073,589.44,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:11:21,MOBILE,DECLINED

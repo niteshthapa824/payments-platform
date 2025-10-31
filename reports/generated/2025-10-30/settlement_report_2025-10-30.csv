@@ -1,0 +1,16 @@
+merchant_id,merchant_name,merchant_category,currency_code,total_transactions,total_volume_usd,avg_transaction_amount,fraud_volume_usd,fraud_rate_percent,processing_fees_usd,net_settlement_usd
+M87654,Walmart,Retail,AUD,2,1218.25,609.13,0.00,0.00,31.06,1187.19
+M21098,Target,Retail,AUD,2,1101.51,550.76,0.00,0.00,28.14,1073.37
+M98765,Amazon,Online Retail,AUD,3,955.58,318.53,0.00,0.00,24.79,930.79
+M98765,Amazon,Online Retail,CAD,3,901.47,300.49,0.00,0.00,23.44,878.03
+M98765,Amazon,Online Retail,EUR,1,810.16,810.16,0.00,0.00,20.55,789.61
+M54321,Netflix,Entertainment,EUR,2,772.73,386.37,0.00,0.00,19.92,752.81
+M32109,CVS Pharmacy,Healthcare,EUR,1,688.56,688.56,0.00,0.00,17.51,671.05
+M21098,Target,Retail,GBP,1,652.80,652.80,0.00,0.00,16.62,636.18
+M65432,Starbucks,Food & Beverage,USD,1,621.25,621.25,0.00,0.00,15.83,605.42
+M87654,Walmart,Retail,GBP,1,600.22,600.22,0.00,0.00,15.31,584.91
+M32109,CVS Pharmacy,Healthcare,CAD,1,479.78,479.78,0.00,0.00,12.29,467.49
+M65432,Starbucks,Food & Beverage,AUD,1,338.45,338.45,0.00,0.00,8.76,329.69
+M43210,Shell,Gas Station,EUR,1,285.47,285.47,0.00,0.00,7.44,278.03
+M21098,Target,Retail,USD,1,247.87,247.87,0.00,0.00,6.50,241.37
+M43210,Shell,Gas Station,USD,1,58.58,58.58,0.00,0.00,1.76,56.82

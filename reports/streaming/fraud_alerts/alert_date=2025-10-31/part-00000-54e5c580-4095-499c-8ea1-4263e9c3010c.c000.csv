@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TEST_HIGH_AMOUNT_3,M12345,card_fraud_1,15000.0,USD,"Las Vegas, USA",80,"HIGH_AMOUNT, UNKNOWN_CHANNEL, HIGH_RISK_MCC",2025-10-31 12:05:50,ONLINE,APPROVED

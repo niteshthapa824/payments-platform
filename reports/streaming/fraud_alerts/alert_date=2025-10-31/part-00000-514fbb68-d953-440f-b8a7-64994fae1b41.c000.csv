@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN12BC30EDF,M88888,9367507d22006875,4465.84,USD,"Jacksonville, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 11:53:29,MOBILE,APPROVED

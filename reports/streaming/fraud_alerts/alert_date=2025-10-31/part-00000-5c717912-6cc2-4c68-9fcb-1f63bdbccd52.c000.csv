@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF06DB547C,M32109,f62173e5fb4a3d82,3990.66,GBP,"Chicago, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 11:52:31,ONLINE,DECLINED

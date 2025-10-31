@@ -1,0 +1,23 @@
+payments_platform:
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: payments_user
+      password: payments_password
+      database: payments_warehouse
+      schema: public
+      threads: 4
+      connect_timeout: 60
+    prod:
+      type: postgres
+      host: "{{ env_var('DBT_PROD_HOST', 'postgres') }}"
+      port: "{{ env_var('DBT_PROD_PORT', 5432) }}"
+      user: "{{ env_var('DBT_PROD_USER', 'payments_user') }}"
+      password: "{{ env_var('DBT_PROD_PASSWORD', 'payments_password') }}"
+      database: payments_warehouse
+      schema: public
+      threads: 8
+      connect_timeout: 60
+  target: dev

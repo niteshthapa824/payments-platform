@@ -1,0 +1,69 @@
+FROM python:3.10-slim
+
+WORKDIR /opt
+
+# Install Java dependencies and base tools
+RUN apt-get update && apt-get install -y \
+    wget \
+    procps \
+    ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Temurin OpenJDK 17 (JRE) since Debian image ships Java 21 which is incompatible with Spark 3.3
+RUN wget -qO /tmp/openjdk.tar.gz https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-jre_x64_linux_hotspot_17.0.12_7.tar.gz \
+    && mkdir -p /usr/lib/jvm/java-17-openjdk \
+    && tar -xzf /tmp/openjdk.tar.gz -C /usr/lib/jvm/java-17-openjdk --strip-components=1 \
+    && rm /tmp/openjdk.tar.gz \
+    && update-alternatives --install /usr/bin/java java /usr/lib/jvm/java-17-openjdk/bin/java 1
+
+# Download and install Spark
+RUN wget -qO /tmp/spark.tgz https://archive.apache.org/dist/spark/spark-3.3.0/spark-3.3.0-bin-hadoop3.tgz \
+    && tar -xzf /tmp/spark.tgz -C /opt \
+    && rm /tmp/spark.tgz
+
+# Set Spark environment variables
+ENV SPARK_HOME=/opt/spark-3.3.0-bin-hadoop3
+ENV JAVA_HOME=/usr/lib/jvm/java-17-openjdk
+ENV PATH=$JAVA_HOME/bin:$SPARK_HOME/bin:$SPARK_HOME/sbin:$PATH
+ENV PYTHONPATH=$SPARK_HOME/python:$SPARK_HOME/python/lib/py4j-0.10.9.5-src.zip:$PYTHONPATH
+ENV PYSPARK_PYTHON=python3
+ENV PYSPARK_DRIVER_PYTHON=python3
+
+# Install Python dependencies including PySpark
+COPY requirements.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt
+
+# Pre-fetch Kafka connector dependencies so jobs can run without network access
+RUN mkdir -p /opt/spark-extra-jars \
+    && cd /opt/spark-extra-jars \
+    && wget -q https://repo1.maven.org/maven2/org/apache/spark/spark-sql-kafka-0-10_2.12/3.3.0/spark-sql-kafka-0-10_2.12-3.3.0.jar \
+    && wget -q https://repo1.maven.org/maven2/org/apache/spark/spark-token-provider-kafka-0-10_2.12/3.3.0/spark-token-provider-kafka-0-10_2.12-3.3.0.jar \
+    && wget -q https://repo1.maven.org/maven2/org/apache/kafka/kafka-clients/2.8.1/kafka-clients-2.8.1.jar \
+    && wget -q https://repo1.maven.org/maven2/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar \
+    && wget -q https://repo1.maven.org/maven2/org/xerial/snappy/snappy-java/1.1.8.4/snappy-java-1.1.8.4.jar \
+    && wget -q https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.32/slf4j-api-1.7.32.jar \
+    && wget -q https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-client-api/3.3.2/hadoop-client-api-3.3.2.jar \
+    && wget -q https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-client-runtime/3.3.2/hadoop-client-runtime-3.3.2.jar \
+    && wget -q https://repo1.maven.org/maven2/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar \
+    && wget -q https://repo1.maven.org/maven2/com/google/code/findbugs/jsr305/3.0.0/jsr305-3.0.0.jar \
+    && wget -q https://repo1.maven.org/maven2/org/apache/commons/commons-pool2/2.11.1/commons-pool2-2.11.1.jar \
+    && wget -q https://repo1.maven.org/maven2/org/spark-project/spark/unused/1.0.0/unused-1.0.0.jar \
+    && cp /opt/spark-extra-jars/*.jar $SPARK_HOME/jars/ \
+    && rm -rf /opt/spark-extra-jars
+
+# Create directories for data and checkpoints
+RUN mkdir -p $SPARK_HOME/work $SPARK_HOME/checkpoints $SPARK_HOME/reports $SPARK_HOME/bronze $SPARK_HOME/silver $SPARK_HOME/gold \
+    && ln -s $SPARK_HOME /opt/spark
+
+# Copy application code
+COPY spark/ $SPARK_HOME/work/
+COPY scripts/ $SPARK_HOME/scripts/
+
+# Create a non-root user
+RUN useradd --create-home --shell /bin/bash --uid 1000 spark && chown -R spark:spark $SPARK_HOME
+USER spark
+
+# Set working directory
+WORKDIR $SPARK_HOME/work
+
+CMD ["bash"]

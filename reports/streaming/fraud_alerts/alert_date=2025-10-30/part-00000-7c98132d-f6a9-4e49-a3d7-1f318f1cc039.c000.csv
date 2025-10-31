@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF839A4D18,M76543,2261160f5e953aad,512.04,USD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-30 13:35:25,ONLINE,APPROVED
+TXN4CF4153A2,M87654,5805cd352f9884aa,566.1,CAD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-30 13:35:25,MOBILE,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF2FB67885,M76543,2b326b92a1986f8c,804.32,EUR,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 11:52:29,ONLINE,DECLINED

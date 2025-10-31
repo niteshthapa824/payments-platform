@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN02334A237,M65432,b668dedbcec92b2e,954.9,CAD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:09:23,MOBILE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7C4B56A17,M99999,771e429ed6286d85,1028.11,USD,"Dallas, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 12:09:48,MOBILE,APPROVED

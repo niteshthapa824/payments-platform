@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN75E447AEA,M21098,745c4570f69e81dd,156.03,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:11:13,MOBILE,APPROVED
+TXNDEC22E2C3,M98765,b13907704d155b9e,228.61,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:11:13,MOBILE,PENDING

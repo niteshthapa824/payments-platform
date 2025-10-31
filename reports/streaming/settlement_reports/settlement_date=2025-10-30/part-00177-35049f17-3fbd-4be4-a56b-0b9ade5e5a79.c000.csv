@@ -1,0 +1,2 @@
+merchant_id,merchant_name,currency,total_transactions,gross_amount,total_fees,net_settlement_amount,success_rate_percent
+M21098,Merchant_M21098,EUR,1,119.78,2.6955999999999998,117.0844,100.0

@@ -1,0 +1,42 @@
+name: 'payments_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'payments_platform'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  payments_dbt:
+    staging:
+      +materialized: view
+    dimensions:
+      +materialized: table
+    facts:
+      +materialized: table
+
+tests:
+  payments_dbt:
+
+seeds:
+  payments_dbt:
+
+vars:
+  # Date range for incremental models
+  start_date: "{{ var('start_date', '2024-01-01') }}"
+  end_date: "{{ var('end_date', '2024-12-31') }}"
+
+  # Fraud detection thresholds
+  high_amount_threshold: 10000
+  velocity_threshold_per_minute: 5
+  decline_rate_threshold: 50

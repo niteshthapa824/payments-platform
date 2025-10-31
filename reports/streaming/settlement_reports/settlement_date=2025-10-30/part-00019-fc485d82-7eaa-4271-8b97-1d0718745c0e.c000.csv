@@ -1,0 +1,2 @@
+merchant_id,merchant_name,currency,total_transactions,gross_amount,total_fees,net_settlement_amount,success_rate_percent
+M98765,Merchant_M98765,AUD,1,563.46,11.569200000000002,551.8908,100.0

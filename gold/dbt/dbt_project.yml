@@ -1,0 +1,66 @@
+# dbt project configuration for Payments Data Platform
+
+name: 'payments_platform'
+version: '1.0.0'
+config-version: 2
+
+# Project structure
+profile: 'payments_platform'
+
+# Model configurations
+models:
+  payments_platform:
+    # Apply to all models in the project
+    +materialized: table
+    +schema: analytics
+
+    # Staging models (from source data)
+    staging:
+      +materialized: view
+      +schema: staging
+
+    # Dimension models
+    dimensions:
+      +materialized: table
+      +schema: analytics
+
+    # Fact models
+    facts:
+      +materialized: table
+      +schema: analytics
+
+    # Mart models (for business users)
+    marts:
+      +materialized: table
+      +schema: analytics
+
+# Source configurations
+sources:
+  payments_warehouse:
+    type: postgres
+    database: payments_warehouse
+    schema: public
+    tables:
+      - name: dim_date
+      - name: dim_card
+      - name: dim_merchant
+      - name: dim_location
+      - name: dim_currency
+      - name: fact_transactions
+      - name: fact_settlement_daily
+      - name: fact_fraud_signals
+
+# Seed configurations
+seeds:
+  payments_platform:
+    +schema: seeds
+
+# Test configurations
+tests:
+  payments_platform:
+    +schema: test
+
+# Documentation configurations
+docs:
+  payments_platform:
+    +schema: docs

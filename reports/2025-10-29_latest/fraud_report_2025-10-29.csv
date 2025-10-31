@@ -1,0 +1,1 @@
+transaction_id,transaction_date,amount,currency_code,card_hash,merchant_id,merchant_name,merchant_category,location,channel,auth_result,risk_score,risk_level,is_fraudulent,fraud_flags,merchant_country,merchant_city,velocity_count,decline_rate,event_ts,processed_at

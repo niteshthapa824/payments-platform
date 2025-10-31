@@ -1,0 +1,2 @@
+merchant_id,merchant_name,currency,total_transactions,gross_amount,total_fees,net_settlement_amount,success_rate_percent
+M87654,Merchant_M87654,EUR,1,578.52,14.763000000000002,563.757,100.0

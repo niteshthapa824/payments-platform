@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9DBBEC50A,M76543,b70f257a61937c6d,492.65,USD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:09:42,MOBILE,PENDING
+TXNAC389E92D,M76543,3cd43a6daef9cdc0,506.04,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:09:42,MOBILE,PENDING

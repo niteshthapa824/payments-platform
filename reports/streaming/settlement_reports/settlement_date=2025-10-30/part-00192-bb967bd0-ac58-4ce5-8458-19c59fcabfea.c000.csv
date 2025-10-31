@@ -1,0 +1,2 @@
+merchant_id,merchant_name,currency,total_transactions,gross_amount,total_fees,net_settlement_amount,success_rate_percent
+M65432,Merchant_M65432,USD,1,404.25,10.406250000000002,393.84375,100.0

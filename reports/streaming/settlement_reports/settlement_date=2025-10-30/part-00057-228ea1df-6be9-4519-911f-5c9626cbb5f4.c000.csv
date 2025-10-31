@@ -1,0 +1,2 @@
+merchant_id,merchant_name,currency,total_transactions,gross_amount,total_fees,net_settlement_amount,success_rate_percent
+M21098,Merchant_M21098,CAD,1,341.48,8.837000000000002,332.64300000000003,100.0

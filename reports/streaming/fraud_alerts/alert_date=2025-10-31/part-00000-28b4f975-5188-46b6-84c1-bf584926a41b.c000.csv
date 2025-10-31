@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNED323A16F,M32109,666a6142cfef4289,318.2,GBP,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:10:14,MOBILE,APPROVED
+TXNCF8B0CF9E,M88888,aff2bd1b19e40734,1085.09,GBP,"Toronto, Canada",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 12:10:14,MOBILE,APPROVED

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4BCF6573C,M98765,7ebb7d7399792713,458.54,EUR,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 11:53:40,ONLINE,DECLINED
+TXN6D31E4601,M87654,139f320e5acac6e2,635.67,AUD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 11:53:40,ONLINE,DECLINED
