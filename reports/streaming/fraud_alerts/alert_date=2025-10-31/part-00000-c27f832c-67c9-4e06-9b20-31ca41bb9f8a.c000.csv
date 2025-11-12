@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA774A9620,M98765,b4ff846c5aebbcbd,688.62,USD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:32:32,MOBILE,APPROVED

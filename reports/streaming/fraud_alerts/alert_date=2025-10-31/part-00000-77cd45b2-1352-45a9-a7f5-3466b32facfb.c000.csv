@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4CC7B5D1A,M98765,a13d0feabd7bc708,3281.54,CAD,"New York, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:47:24,ATM,DECLINED

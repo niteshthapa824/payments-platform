@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0E54991DB,M98765,7b429efaa2f033a8,3640.57,CAD,"San Jose, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:59:41,ATM,DECLINED

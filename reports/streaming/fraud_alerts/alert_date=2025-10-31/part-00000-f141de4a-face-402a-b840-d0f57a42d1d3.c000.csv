@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN6B5FA2AB0,M32109,ecae810f2fad6bd2,407.74,GBP,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:40:16,ONLINE,APPROVED
+TXN53CECC09F,M98765,ea49b7e20f9a5180,846.14,USD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:40:16,MOBILE,APPROVED

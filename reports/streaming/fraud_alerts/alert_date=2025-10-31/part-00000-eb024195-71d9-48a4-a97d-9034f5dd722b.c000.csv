@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEF0140B7B,M43210,b1bafdcf3bd0d881,171.25,USD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:46:33,MOBILE,APPROVED

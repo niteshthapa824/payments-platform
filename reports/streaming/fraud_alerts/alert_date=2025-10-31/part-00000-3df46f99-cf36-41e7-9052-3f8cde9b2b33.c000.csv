@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA41A30DEC,M54321,00846344785e74f8,216.65,GBP,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:20:46,MOBILE,APPROVED

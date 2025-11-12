@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBE996C584,M87654,ac9b0cffc98383b1,368.47,GBP,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:43:11,ONLINE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN342D4F4ED,M65432,8ef388806f8167cc,453.59,EUR,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:08:30,MOBILE,APPROVED

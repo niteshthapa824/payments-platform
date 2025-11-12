@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN02D46C97C,M21098,7c2c7e58c2a6e8e9,97.75,CAD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:06:43,ONLINE,PENDING

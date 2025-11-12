@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC6348CB59,M87654,51471709107efa9b,841.17,AUD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:02:26,MOBILE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1BF811CEF,M65432,15a4f20667edff85,780.46,CAD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:21:34,ONLINE,PENDING

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAC96DC794,M87654,2eae9ef4a57eb2f9,118.62,USD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:35:45,MOBILE,PENDING
+TXNEE3EC4E7E,M21098,fe1be1de08c7f7db,531.07,USD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:35:45,MOBILE,PENDING

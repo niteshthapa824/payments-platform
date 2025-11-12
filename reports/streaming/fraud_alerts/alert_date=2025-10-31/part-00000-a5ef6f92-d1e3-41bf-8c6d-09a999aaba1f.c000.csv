@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND8555F77B,M76543,c810dfad732e173f,605.92,USD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:39:39,ONLINE,PENDING

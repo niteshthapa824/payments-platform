@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN89498FC4B,M65432,ecd54091e848bd25,893.63,AUD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:01:25,MOBILE,PENDING

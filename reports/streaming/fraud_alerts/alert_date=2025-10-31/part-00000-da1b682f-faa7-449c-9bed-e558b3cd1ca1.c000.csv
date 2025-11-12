@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0CDBBF616,M99999,2fc3e22911a96f29,2661.64,AUD,"Chicago, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:13:32,ONLINE,APPROVED

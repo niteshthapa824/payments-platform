@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF320CD7BC,M88888,bd64a079d06a4fbf,679.64,GBP,"Phoenix, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:21:07,MOBILE,APPROVED

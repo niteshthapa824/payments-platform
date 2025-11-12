@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF21E3CACC,M32109,78a63bdbe1fcdbec,637.54,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:22:36,MOBILE,DECLINED

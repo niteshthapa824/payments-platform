@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1F4F4343E,M98765,637913012d9d7d3d,306.38,CAD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:24:43,ONLINE,DECLINED

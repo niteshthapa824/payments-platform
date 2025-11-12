@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN34EE22744,M99999,2bff26cfe8a0c0bb,2301.49,CAD,"Lagos, Iran",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 13:04:22,ONLINE,PENDING
+TXN839EDA038,M87654,f330c5606334882d,492.96,GBP,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:04:22,MOBILE,APPROVED

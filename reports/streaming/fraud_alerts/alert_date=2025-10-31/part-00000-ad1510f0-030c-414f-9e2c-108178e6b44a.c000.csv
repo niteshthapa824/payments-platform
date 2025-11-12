@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN01323AEF3,M88888,55cb4731253c92de,4182.38,USD,"Houston, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:24:05,MOBILE,PENDING
+TXNEE681AFCE,M87654,adfe86c8995ad3f8,664.05,GBP,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:24:05,MOBILE,PENDING

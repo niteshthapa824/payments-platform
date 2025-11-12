@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4F2FF49C3,M21098,f3d44a616ec75316,662.58,EUR,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:57:30,ONLINE,APPROVED
+TXN64856FD09,M21098,3de36b8113723e66,475.63,AUD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:57:30,MOBILE,PENDING

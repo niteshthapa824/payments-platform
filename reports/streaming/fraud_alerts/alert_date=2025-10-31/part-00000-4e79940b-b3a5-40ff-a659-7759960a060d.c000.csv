@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFCD1F4544,M99999,37f8965ef0c40254,1387.75,EUR,"New York, USA",80,BLACKLISTED_MERCHANT,2025-10-31 13:43:52,POS,APPROVED
+TXN5DFFFEFCF,M98765,80b7f18521c089e5,38.57,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:43:52,MOBILE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB61733E69,M43210,14f40a4fbc6407fe,194.39,CAD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 14:10:26,ONLINE,APPROVED

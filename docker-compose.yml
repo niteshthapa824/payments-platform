@@ -1,5 +1,4 @@
-# Working Payments Data Platform 
-# Complete setup with verified working Docker images
+
 
 services:
   # Zookeeper for Kafka

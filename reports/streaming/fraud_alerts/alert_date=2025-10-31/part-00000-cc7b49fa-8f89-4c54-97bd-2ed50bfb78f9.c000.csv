@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9F7A977B1,M43210,8d9a2127e042eeeb,959.36,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:17:39,MOBILE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF90003D09,M98765,6325e965e34e0e60,647.21,AUD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:21:36,MOBILE,DECLINED

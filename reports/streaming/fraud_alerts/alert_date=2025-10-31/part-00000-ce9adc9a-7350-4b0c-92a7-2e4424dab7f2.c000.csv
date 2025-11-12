@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA9B62957D,M54321,e2cf2704d4336d74,370.01,AUD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:28:00,ONLINE,APPROVED
+TXND4BC8A955,M21098,adcfe7366fffd5b9,410.08,AUD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:28:00,ONLINE,APPROVED

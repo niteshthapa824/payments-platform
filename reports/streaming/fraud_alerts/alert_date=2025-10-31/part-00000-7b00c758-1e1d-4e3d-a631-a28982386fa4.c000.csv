@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE2DC8646C,M43210,46235c6aee68e418,89.06,AUD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:01:12,ONLINE,PENDING

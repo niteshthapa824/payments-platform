@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN44C19E3AF,M76543,b42e0fe99f8dd252,728.75,CAD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:07:04,MOBILE,DECLINED

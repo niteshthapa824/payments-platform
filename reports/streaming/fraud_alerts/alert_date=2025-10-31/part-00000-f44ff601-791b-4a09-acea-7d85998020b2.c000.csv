@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN624C2E02C,M21098,e59ebd6a7ddaef73,4169.29,USD,"Phoenix, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:04:53,ONLINE,DECLINED

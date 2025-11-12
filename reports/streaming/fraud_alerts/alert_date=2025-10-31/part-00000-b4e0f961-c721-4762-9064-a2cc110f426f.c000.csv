@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND86FB323D,M65432,acc15736e681221a,516.27,GBP,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:49:11,MOBILE,PENDING
+TXNC6E71DC3C,M99999,c0e58bca10901dbc,3718.61,EUR,"New York, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:49:11,MOBILE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN27ECB6560,M98765,6d619d618420730e,153.56,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:00:46,ONLINE,APPROVED

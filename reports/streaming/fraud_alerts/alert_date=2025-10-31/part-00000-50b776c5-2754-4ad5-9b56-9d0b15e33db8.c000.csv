@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFE94E8814,M43210,7a723ee255f97a8c,996.21,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:30:44,MOBILE,PENDING
+TXNBBF399585,M98765,81d020e538cc6e73,994.17,GBP,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:30:44,ONLINE,PENDING

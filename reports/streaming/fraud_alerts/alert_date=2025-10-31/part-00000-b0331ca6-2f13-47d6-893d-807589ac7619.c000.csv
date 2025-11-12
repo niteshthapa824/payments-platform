@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB405D315A,M87654,7fd3d879be1d1532,771.91,CAD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:01:48,ONLINE,DECLINED

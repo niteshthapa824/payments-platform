@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2FE23B978,M87654,6250119404727504,737.88,USD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:56:01,MOBILE,PENDING

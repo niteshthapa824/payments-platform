@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA39F3F535,M98765,896d48878ce58e42,693.02,AUD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:26:37,ONLINE,DECLINED

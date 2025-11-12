@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9130CCCA9,M87654,b4de652aac48bcb3,4656.02,GBP,"New York, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:15:58,ATM,DECLINED

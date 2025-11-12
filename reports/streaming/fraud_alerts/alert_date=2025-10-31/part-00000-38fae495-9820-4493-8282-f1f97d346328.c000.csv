@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE70EA812F,M32109,2cae19d89df5b424,255.92,USD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:26:22,ONLINE,PENDING
+TXNB17D52EB4,M21098,685c4865be70d07b,581.13,USD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:26:22,MOBILE,APPROVED

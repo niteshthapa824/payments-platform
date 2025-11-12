@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN898F1FAE8,M87654,c7a667ea8501ee38,1233.14,EUR,"San Diego, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:30:13,MOBILE,DECLINED

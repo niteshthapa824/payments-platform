@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND2C48AB3E,M54321,8fd45b3f46ead923,650.37,EUR,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 12:39:11,ONLINE,PENDING

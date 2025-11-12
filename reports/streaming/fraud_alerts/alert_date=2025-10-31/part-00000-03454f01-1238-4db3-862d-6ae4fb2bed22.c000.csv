@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN022A172CB,M54321,671debff5b508ad0,188.38,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:50:18,MOBILE,PENDING

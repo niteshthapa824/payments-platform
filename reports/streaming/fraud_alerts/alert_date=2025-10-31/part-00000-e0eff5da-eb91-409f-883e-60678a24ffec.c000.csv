@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE0D1C0EFF,M21098,5d38973a95a3c378,188.92,GBP,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:28:48,ONLINE,APPROVED

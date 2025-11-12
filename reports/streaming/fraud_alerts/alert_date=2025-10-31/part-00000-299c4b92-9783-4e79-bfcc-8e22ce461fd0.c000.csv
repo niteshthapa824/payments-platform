@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5639A64DB,M43210,3550c31c6980172b,1406.24,AUD,"Phoenix, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:25:17,MOBILE,DECLINED

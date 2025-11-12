@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF8ED965CB,M65432,67f1679da7fbb6a6,5.94,USD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:44:50,ONLINE,APPROVED

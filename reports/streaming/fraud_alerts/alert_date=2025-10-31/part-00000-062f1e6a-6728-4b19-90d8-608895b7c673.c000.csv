@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF6930E12E,M43210,194ff7c57f5616f8,404.02,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:52:06,MOBILE,PENDING

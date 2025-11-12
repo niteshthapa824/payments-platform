@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1FCDEC2AF,M87654,ebd532f72ef0fc69,140.13,AUD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:57:25,ONLINE,DECLINED
+TXNB34D2C2C8,M99999,f460404322815a8e,3936.63,GBP,"Philadelphia, USA",80,BLACKLISTED_MERCHANT,2025-10-31 12:57:25,POS,PENDING

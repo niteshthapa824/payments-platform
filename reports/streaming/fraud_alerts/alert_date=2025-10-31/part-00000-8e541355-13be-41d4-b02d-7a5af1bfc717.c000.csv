@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND777E9207,M99999,d1f2feb7472441dd,4286.68,CAD,"Dallas, USA",80,BLACKLISTED_MERCHANT,2025-10-31 14:10:02,POS,PENDING

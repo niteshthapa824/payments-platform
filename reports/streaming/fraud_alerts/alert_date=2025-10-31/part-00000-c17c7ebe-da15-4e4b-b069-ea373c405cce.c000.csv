@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2B90B8353,M54321,4c0e753f47a9e460,1982.7,AUD,"Dallas, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 14:20:03,MOBILE,DECLINED
+TXN2B5AAC8A7,M65432,a58adcd5778d64cc,632.54,GBP,"Lagos, Iran",50,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 14:20:03,ONLINE,PENDING

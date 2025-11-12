@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA78725A5A,M54321,0be9e41ea984788d,202.09,AUD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:06:32,ONLINE,DECLINED

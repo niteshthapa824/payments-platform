@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN575941ABB,M98765,53be2cfa1a5e2101,1840.61,EUR,"Lagos, North Korea",70,"HIGH_RISK_COUNTRY, DECLINED_HIGH_AMOUNT",2025-10-31 13:04:49,POS,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2D5192BBF,M76543,447a703e659e794b,982.52,GBP,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:34:34,ONLINE,DECLINED

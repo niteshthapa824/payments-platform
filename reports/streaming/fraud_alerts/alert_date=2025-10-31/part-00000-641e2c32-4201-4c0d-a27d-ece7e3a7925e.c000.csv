@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4935D1B95,M99999,97bac9f4ea541426,4776.07,GBP,"San Diego, USA",80,BLACKLISTED_MERCHANT,2025-10-31 12:46:07,ATM,PENDING
+TXNFC94A73FB,M54321,cbf90f1ccdbabb83,920.28,USD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:46:07,ONLINE,APPROVED

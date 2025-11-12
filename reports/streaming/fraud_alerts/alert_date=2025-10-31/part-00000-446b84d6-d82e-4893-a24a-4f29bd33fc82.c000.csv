@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN283DAC2CE,M98765,8f233cdc08f147a0,178.82,EUR,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:59:09,MOBILE,APPROVED
+TXN135FF1DEC,M76543,9bfb3079536e19ae,3436.26,GBP,"Dallas, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 12:59:09,ONLINE,DECLINED

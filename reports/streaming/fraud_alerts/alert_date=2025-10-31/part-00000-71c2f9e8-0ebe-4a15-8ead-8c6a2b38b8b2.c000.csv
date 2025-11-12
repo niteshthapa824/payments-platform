@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN07336CDFC,M65432,f3c537f8cea9f0d5,4226.0,EUR,"Austin, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:32:30,ONLINE,DECLINED

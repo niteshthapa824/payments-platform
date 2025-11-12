@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBA12B2800,M43210,a7231f8833ad95c5,857.71,AUD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:23:33,ONLINE,APPROVED
+TXN6E78CCF27,M76543,3fda544a9e45f2fd,174.69,CAD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:23:33,ONLINE,DECLINED

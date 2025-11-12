@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9C88C08F5,M65432,eb88b51082751aa2,3094.95,GBP,"Dallas, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:52:36,ATM,DECLINED

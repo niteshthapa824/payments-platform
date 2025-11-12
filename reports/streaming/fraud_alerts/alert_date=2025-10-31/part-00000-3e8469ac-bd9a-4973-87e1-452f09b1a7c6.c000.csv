@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN3312DB27A,M88888,66199bd3b3d1707b,2378.97,GBP,"Lagos, Nigeria",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY, DECLINED_HIGH_AMOUNT",2025-10-31 12:36:58,ATM,DECLINED

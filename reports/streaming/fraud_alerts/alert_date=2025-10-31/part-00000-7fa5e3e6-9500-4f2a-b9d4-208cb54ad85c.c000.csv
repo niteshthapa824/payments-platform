@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0C12E640C,M76543,da3ea15d50b39d3a,94.04,EUR,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:29:59,ONLINE,PENDING

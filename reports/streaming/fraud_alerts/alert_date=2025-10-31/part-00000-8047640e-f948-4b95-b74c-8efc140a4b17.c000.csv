@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBE3EFCF9C,M65432,73658109445e53fb,37.38,GBP,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:00:41,MOBILE,APPROVED

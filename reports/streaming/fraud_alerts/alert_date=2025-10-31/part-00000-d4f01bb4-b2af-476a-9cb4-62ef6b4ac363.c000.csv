@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN45FEFAD89,M87654,02922bbd00e97f27,265.42,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:00:39,ONLINE,PENDING

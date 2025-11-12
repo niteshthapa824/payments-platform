@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5F106C9AB,M76543,3d34d4fa82511ea1,346.8,AUD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:11:32,ONLINE,DECLINED

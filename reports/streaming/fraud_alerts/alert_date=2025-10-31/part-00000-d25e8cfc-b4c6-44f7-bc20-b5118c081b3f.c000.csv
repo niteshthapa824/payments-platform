@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN6E7AEE83B,M32109,1b1c7d4ddffdae30,72.36,USD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:15:42,MOBILE,APPROVED
+TXN06BAEC8A9,M32109,3577141a7e458b9a,863.24,USD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:15:42,ONLINE,PENDING

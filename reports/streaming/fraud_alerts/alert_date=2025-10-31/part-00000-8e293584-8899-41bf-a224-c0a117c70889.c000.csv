@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA49E1B4C6,M65432,b4ea370d321fa960,153.65,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:04:55,MOBILE,APPROVED

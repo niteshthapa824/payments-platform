@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAD794E7A5,M32109,b35a9db54d9d75e6,883.98,AUD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:58:21,MOBILE,APPROVED

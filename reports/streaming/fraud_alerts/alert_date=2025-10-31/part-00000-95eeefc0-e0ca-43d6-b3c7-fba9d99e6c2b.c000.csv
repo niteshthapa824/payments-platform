@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN42DA43774,M32109,988b7f45fbe4dec5,437.17,EUR,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 12:29:33,MOBILE,DECLINED
+TXNC753A9BCE,M32109,5a1d901f3efe4a3b,391.75,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:29:33,MOBILE,DECLINED

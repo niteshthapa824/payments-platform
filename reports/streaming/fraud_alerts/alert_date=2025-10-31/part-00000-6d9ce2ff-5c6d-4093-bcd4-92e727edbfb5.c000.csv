@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDF33C2C7A,M54321,4f57cabfdba99c5a,107.03,AUD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:16:09,ONLINE,DECLINED
+TXNC55C59F28,M32109,3371d0788e525af2,949.91,USD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:16:09,ONLINE,APPROVED

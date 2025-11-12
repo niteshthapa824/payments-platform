@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAAB6466BB,M54321,7978b2aa4cca5603,349.13,AUD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:06:45,ONLINE,DECLINED
+TXN85E72FD12,M43210,468c6e8343a151d4,142.51,EUR,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:06:45,MOBILE,APPROVED

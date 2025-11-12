@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN95C79BDB5,M54321,bc19821955479be2,314.13,EUR,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:50:24,ONLINE,APPROVED

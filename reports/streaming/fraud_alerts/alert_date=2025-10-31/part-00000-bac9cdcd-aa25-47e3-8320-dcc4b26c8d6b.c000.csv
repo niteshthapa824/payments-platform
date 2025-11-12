@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCF2A51BB6,M98765,8e30a6b4d67b67a3,107.86,CAD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:38:02,MOBILE,DECLINED

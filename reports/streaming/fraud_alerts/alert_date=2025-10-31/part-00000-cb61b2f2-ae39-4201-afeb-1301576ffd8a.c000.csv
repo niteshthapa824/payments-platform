@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA92663BA4,M54321,d4970f709d6b41e3,248.93,EUR,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:49:50,ONLINE,APPROVED
+TXNB4F547690,M32109,072fb3ba56c9a29b,571.2,CAD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:49:50,ONLINE,DECLINED

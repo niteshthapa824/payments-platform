@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN87081A39E,M54321,ee816c8b42dd934d,128.64,USD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:56:26,ONLINE,APPROVED

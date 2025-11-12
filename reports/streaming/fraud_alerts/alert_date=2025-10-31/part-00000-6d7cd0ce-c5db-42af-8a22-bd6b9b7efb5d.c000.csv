@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2EF668E45,M32109,09e8c519d2576251,197.27,AUD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 12:48:05,ONLINE,PENDING
+TXN1658608C8,M88888,445c03e3b6dad7d8,3547.86,CAD,"Dallas, USA",80,BLACKLISTED_MERCHANT,2025-10-31 12:48:05,ATM,PENDING

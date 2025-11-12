@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN353B17BB2,M76543,c57f4f1945a8a26a,125.05,AUD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:26:34,ONLINE,DECLINED

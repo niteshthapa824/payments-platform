@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7269C6F1A,M21098,4c49eca1c069a80a,601.31,USD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:29:45,MOBILE,PENDING

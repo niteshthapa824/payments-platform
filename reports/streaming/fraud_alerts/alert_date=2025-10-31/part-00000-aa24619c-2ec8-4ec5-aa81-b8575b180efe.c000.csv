@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN565C06757,M88888,5444c2466384ceb6,1053.16,GBP,"Toronto, Canada",100,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:08:52,ONLINE,DECLINED

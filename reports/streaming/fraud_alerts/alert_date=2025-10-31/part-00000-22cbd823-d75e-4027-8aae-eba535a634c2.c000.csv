@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB36ED6FEF,M43210,7ff40caea88fd0c0,967.27,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:34:37,ONLINE,PENDING
+TXN13DF952FC,M65432,d8565738336479e1,408.03,USD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:34:37,MOBILE,APPROVED

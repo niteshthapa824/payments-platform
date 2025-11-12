@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF28604E5A,M43210,155e87f37d426968,720.57,USD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:57:13,MOBILE,APPROVED
+TXN63FDB8A21,M76543,54b0e8a2fa172b5a,48.01,AUD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 12:57:13,MOBILE,DECLINED

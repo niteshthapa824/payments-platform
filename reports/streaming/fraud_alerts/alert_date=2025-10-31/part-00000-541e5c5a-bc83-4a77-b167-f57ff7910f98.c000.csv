@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1DA75A412,M32109,32439d374077f8f4,982.98,GBP,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 14:08:06,ONLINE,DECLINED
+TXN6E4AC287F,M43210,3ecd392fc4e26a7c,284.03,EUR,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:08:06,ONLINE,PENDING

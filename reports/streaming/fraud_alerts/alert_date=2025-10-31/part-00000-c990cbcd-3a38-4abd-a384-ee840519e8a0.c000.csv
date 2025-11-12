@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN40A3697DF,M99999,ea02c7a8a6231388,1929.6,GBP,"Jacksonville, USA",80,BLACKLISTED_MERCHANT,2025-10-31 14:06:08,POS,PENDING

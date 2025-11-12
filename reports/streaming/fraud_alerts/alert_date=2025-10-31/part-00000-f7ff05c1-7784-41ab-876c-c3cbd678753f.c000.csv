@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB3369546F,M98765,c521c22596495cab,140.69,USD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:09:23,ONLINE,DECLINED
+TXN344EF60F9,M21098,493ffae0a5acaf53,125.55,AUD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:09:23,MOBILE,PENDING

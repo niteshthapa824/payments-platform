@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN059388FA5,M98765,c542e6e7d2e0d10b,3186.45,CAD,"Lagos, Nigeria",70,"HIGH_RISK_COUNTRY, DECLINED_HIGH_AMOUNT",2025-10-31 12:32:28,POS,DECLINED

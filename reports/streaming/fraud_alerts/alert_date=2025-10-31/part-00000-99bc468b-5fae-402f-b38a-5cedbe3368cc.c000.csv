@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN29EF67FF5,M87654,a2e41431b87d0af3,4539.24,AUD,"New York, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:17:53,POS,DECLINED

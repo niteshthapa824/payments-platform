@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN3FA01B882,M65432,b2f74507096f4a32,93.0,CAD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:42:30,MOBILE,APPROVED
+TXNE05A6F8CF,M98765,7987ff00f18ebe1d,767.93,USD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:42:30,ONLINE,PENDING

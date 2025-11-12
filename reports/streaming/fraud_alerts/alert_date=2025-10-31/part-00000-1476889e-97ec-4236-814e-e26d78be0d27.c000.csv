@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEAE97C469,M21098,fd013b7a96023297,484.25,GBP,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:14:19,ONLINE,APPROVED

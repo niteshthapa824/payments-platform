@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9DBB78580,M43210,e242e8845a7c24b5,1232.22,GBP,"Toronto, Canada",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:26:51,POS,DECLINED
+TXNAE89CFCBB,M98765,76854a5d3b26b47a,367.6,GBP,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:26:51,ONLINE,APPROVED

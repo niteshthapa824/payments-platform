@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0197DD53B,M65432,e148ee9a0accf767,214.97,USD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:40:42,MOBILE,DECLINED
+TXNE272B8C48,M76543,796b1c3c47619e22,196.8,GBP,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:40:42,MOBILE,APPROVED

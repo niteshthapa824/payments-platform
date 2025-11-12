@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEE10B2913,M54321,16dddb2281cbeb6e,853.8,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:25:34,MOBILE,APPROVED

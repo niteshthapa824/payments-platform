@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEB500A349,M54321,3cdb17847ec7e656,537.01,EUR,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:22:17,ONLINE,DECLINED
+TXNF26222347,M21098,c93038c83070b917,107.46,USD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:22:17,MOBILE,PENDING

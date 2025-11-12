@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN014F3A4AB,M87654,ba4e072461d135f5,785.54,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:46:29,MOBILE,PENDING
+TXN8097FB2DF,M88888,084e13e79590e98e,3430.05,USD,"Toronto, Canada",100,"BLACKLISTED_MERCHANT, DECLINED_HIGH_AMOUNT",2025-10-31 12:46:29,POS,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN34FB8979F,M32109,0a1b1a01bbd136b6,879.41,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:06:24,MOBILE,PENDING

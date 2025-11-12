@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA7B4C8897,M98765,bcae9a7687edb5a0,102.23,GBP,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:57:14,MOBILE,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN3086BBBEE,M32109,81006759f9496239,3399.76,USD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:00:03,ONLINE,APPROVED

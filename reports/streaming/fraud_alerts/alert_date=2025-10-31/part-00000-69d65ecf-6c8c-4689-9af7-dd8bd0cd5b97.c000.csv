@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN50772B69E,M43210,7592e053925607a3,32.93,GBP,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:52:39,ONLINE,PENDING
+TXN5EBD9FEC1,M43210,a4b51ade073fb01d,296.0,USD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:52:39,MOBILE,PENDING

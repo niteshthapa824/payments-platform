@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF26AA8C7E,M88888,e5aa45b947b21a3f,1958.74,CAD,"San Diego, USA",80,BLACKLISTED_MERCHANT,2025-10-31 13:40:46,POS,PENDING

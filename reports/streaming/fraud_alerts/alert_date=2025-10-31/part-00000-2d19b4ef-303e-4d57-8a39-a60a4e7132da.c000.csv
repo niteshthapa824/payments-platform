@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7ACFB4E69,M87654,51fcda1441dc4b74,3970.37,AUD,"Los Angeles, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 14:22:17,ATM,DECLINED

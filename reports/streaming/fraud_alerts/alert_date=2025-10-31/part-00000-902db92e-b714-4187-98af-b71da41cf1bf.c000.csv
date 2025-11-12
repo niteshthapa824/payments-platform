@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2A647136D,M99999,b0b37bbc594f44b9,2938.17,AUD,"Philadelphia, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 12:31:18,MOBILE,PENDING
+TXNF81856572,M65432,9998d582f27b75fb,497.91,EUR,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:31:18,ONLINE,APPROVED

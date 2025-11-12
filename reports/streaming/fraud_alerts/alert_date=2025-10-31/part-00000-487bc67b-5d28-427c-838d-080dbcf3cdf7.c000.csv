@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN71A9C7E7F,M32109,1e627e0183c6c7c5,4270.44,GBP,"Lagos, North Korea",50,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 13:00:56,ONLINE,APPROVED

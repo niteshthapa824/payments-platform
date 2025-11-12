@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN263A6F7FE,M54321,61b1911887d7493f,308.18,CAD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:07:29,ONLINE,APPROVED

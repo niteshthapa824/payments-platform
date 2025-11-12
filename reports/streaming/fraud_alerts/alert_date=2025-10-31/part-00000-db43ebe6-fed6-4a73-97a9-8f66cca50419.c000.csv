@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN699CB2C57,M88888,64f7d517dde1f094,593.33,AUD,"Jacksonville, USA",80,BLACKLISTED_MERCHANT,2025-10-31 13:46:12,POS,APPROVED

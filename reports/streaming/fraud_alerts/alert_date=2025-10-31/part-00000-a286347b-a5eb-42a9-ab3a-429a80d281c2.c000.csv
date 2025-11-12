@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN780A08F3F,M32109,b581152c4fe10554,456.51,AUD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:47:34,ONLINE,PENDING

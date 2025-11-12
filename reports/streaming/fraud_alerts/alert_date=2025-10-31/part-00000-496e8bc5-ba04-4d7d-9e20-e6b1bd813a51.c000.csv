@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEF88A3E73,M54321,e47c0701678ca496,886.06,CAD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:59:41,MOBILE,DECLINED
+TXN9A6C0DB3D,M76543,61999a80365fa3f4,907.64,GBP,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:59:41,MOBILE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBF49CD364,M87654,569c8c62a4d88ad4,382.72,USD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:52:14,MOBILE,APPROVED

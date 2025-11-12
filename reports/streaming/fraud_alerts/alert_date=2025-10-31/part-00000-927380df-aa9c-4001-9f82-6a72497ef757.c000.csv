@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA5B84F28E,M32109,9847f5fb44528368,1877.66,EUR,"Lagos, Nigeria",50,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 14:04:06,MOBILE,APPROVED
+TXNC2D761605,M76543,b8c837c5fadf8680,141.8,EUR,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 14:04:06,MOBILE,APPROVED

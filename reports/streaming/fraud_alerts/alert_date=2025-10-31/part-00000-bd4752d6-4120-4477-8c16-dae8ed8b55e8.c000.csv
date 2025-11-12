@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB1AA722D8,M21098,f4267e3333cf42c1,648.93,GBP,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:19:00,ONLINE,APPROVED

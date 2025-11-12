@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN48789EF6B,M21098,69c6b62988c996e7,844.75,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:23:12,MOBILE,APPROVED

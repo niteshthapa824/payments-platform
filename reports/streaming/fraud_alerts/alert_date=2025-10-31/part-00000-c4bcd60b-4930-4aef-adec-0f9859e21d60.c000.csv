@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN8AE1EAE12,M76543,a447d2c00a13e5d9,963.85,USD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:55:41,MOBILE,DECLINED
+TXN6C5A6563C,M65432,5b133bbcce05b01f,894.43,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:55:41,ONLINE,DECLINED

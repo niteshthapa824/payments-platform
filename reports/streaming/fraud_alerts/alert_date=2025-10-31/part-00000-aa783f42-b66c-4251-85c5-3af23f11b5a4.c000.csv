@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN75E2CD80B,M99999,36f9dafe32d4635b,1494.19,AUD,"Los Angeles, USA",80,BLACKLISTED_MERCHANT,2025-10-31 13:52:13,POS,PENDING

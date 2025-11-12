@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAEF9652F7,M65432,2af5d76401bb7b20,426.69,AUD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:04:57,MOBILE,PENDING
+TXNFE1824C62,M98765,242e21bb13e4b2cd,189.84,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 14:04:57,MOBILE,APPROVED

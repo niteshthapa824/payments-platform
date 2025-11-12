@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN08F795D04,M87654,37f2747831f1c05b,584.69,EUR,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:58:30,ONLINE,PENDING

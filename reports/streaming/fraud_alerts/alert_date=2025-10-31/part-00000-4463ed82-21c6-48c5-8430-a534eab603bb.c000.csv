@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN206A75173,M43210,bb932aba2c984d90,218.45,CAD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:02:47,ONLINE,APPROVED

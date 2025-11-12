@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4F8ED7374,M87654,0d37532c5c5083b2,939.07,GBP,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:48:59,ONLINE,PENDING

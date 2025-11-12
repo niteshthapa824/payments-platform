@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7DD4B8653,M76543,e4f009c2e67bf6b1,3839.02,GBP,"San Jose, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:31:03,ATM,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA7C1798ED,M54321,f0f601820bdcaff5,1405.23,AUD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:25:30,MOBILE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN22B16EED2,M99999,b6fdc9b6597b3fd9,2609.13,EUR,"Toronto, Canada",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 12:36:27,MOBILE,APPROVED

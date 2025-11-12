@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDF6182F57,M99999,39bf481a14d837e5,1275.42,EUR,"Lagos, Nigeria",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY, DECLINED_HIGH_AMOUNT",2025-10-31 14:05:15,ATM,DECLINED
+TXN747C114F7,M43210,cacd9d98da59b232,136.2,CAD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:05:15,ONLINE,PENDING

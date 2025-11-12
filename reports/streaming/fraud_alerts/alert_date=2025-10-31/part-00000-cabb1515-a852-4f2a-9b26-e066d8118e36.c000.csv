@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5B4479CE4,M76543,f30749d1344e0e9c,3.39,CAD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:36:12,ONLINE,DECLINED

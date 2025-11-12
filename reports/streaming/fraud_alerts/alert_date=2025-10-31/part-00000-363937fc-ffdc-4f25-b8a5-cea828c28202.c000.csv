@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB232D74E4,M43210,402986a92e103ca2,929.55,CAD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 14:09:52,ONLINE,APPROVED

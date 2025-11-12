@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7093D9CAB,M98765,c4bfc948114b22db,231.87,USD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:51:20,ONLINE,PENDING
+TXNAF1B850CE,M88888,5f41ed5bdd884959,938.25,AUD,"Lagos, Iran",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY",2025-10-31 13:51:20,ATM,DECLINED

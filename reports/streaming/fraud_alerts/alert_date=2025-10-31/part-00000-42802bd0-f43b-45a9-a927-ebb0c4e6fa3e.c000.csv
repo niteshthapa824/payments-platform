@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN8EC18946B,M88888,8a6021066517bc09,4520.53,AUD,"Toronto, Canada",100,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 14:17:51,ONLINE,DECLINED

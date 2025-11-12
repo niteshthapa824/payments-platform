@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN776F3CF3D,M54321,d36ab221dc99d7a9,2818.34,EUR,"Los Angeles, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 14:12:23,ONLINE,DECLINED

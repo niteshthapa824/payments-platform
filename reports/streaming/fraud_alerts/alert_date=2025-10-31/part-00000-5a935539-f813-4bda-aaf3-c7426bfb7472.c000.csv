@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC584C2873,M98765,49dce5fcb88650b2,542.77,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:21:45,MOBILE,PENDING

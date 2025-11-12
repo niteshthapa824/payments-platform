@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN138D20AC4,M32109,a06947e86c55d3ad,121.08,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:35:44,ONLINE,DECLINED
+TXN0683F6B29,M21098,5c02208685105938,191.4,CAD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:35:44,ONLINE,DECLINED

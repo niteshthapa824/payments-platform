@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN224C14A9A,M65432,5f104e5f7f62f59b,80.78,GBP,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:57:19,MOBILE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE544DED33,M98765,6f8898983902f60b,390.24,CAD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:34:01,MOBILE,DECLINED

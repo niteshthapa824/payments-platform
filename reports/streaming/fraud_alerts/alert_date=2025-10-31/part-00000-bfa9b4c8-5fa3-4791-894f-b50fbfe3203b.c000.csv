@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBEC0C4042,M21098,d828bb61a994884c,20.34,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 14:16:40,MOBILE,DECLINED

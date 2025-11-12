@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0F6126500,M76543,23e4e799262e42a4,708.47,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:55:26,ONLINE,PENDING
+TXND25008F39,M98765,4331b5ed17fd31b0,839.78,CAD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:55:26,ONLINE,APPROVED

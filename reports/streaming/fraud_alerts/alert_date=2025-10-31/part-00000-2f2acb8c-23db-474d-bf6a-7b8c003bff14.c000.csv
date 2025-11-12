@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBC12CAF48,M21098,b1eb868f873c609b,797.12,USD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:58:17,MOBILE,DECLINED
+TXNF5D1F021B,M43210,d9e9ae918b5e40ab,363.02,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:58:17,ONLINE,PENDING
+TXNAC4412639,M76543,d8fc69f8829d5259,144.08,GBP,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:58:17,MOBILE,APPROVED

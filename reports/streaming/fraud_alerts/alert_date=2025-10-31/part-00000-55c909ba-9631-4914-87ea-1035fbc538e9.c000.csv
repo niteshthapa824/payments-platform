@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE153A7099,M98765,1f64d1b274c5e51f,596.18,AUD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:29:07,MOBILE,DECLINED

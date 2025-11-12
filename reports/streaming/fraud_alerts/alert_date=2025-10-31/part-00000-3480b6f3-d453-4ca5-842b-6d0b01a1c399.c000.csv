@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN517B74BC6,M76543,cb214f6ba070f8ee,418.0,EUR,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:15:36,MOBILE,APPROVED
+TXN20BC40066,M54321,8cbcb1b810b94f12,94.35,GBP,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:15:36,MOBILE,PENDING
+TXND23A97357,M43210,4b228af712c1ef5e,13.83,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:15:36,ONLINE,DECLINED

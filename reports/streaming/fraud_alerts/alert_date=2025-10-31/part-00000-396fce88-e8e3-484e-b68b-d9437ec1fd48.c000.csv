@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFA21A8DF7,M54321,67936d312c1a0925,826.62,GBP,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:32:58,ONLINE,APPROVED
+TXN73D170B27,M65432,81ea435b8d984922,123.63,CAD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:32:58,ONLINE,DECLINED

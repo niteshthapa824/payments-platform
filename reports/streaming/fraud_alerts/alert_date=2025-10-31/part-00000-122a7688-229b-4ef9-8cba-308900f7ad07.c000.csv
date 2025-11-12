@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAF5E12EAC,M98765,5f81905dd5f8ab2a,635.62,EUR,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:46:56,MOBILE,PENDING
+TXNA61BFF844,M98765,22f0f0b9281f9432,325.26,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:46:56,MOBILE,APPROVED

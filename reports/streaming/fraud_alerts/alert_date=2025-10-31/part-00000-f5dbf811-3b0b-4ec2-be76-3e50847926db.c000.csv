@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCB2C4A1DA,M32109,3a7a569c3ce1193b,874.87,GBP,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:01:12,ONLINE,PENDING

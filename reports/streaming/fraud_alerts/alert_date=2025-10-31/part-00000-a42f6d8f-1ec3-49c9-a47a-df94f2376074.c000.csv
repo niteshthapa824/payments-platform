@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF37F4248F,M87654,80dbef00d13f924f,88.14,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:40:54,MOBILE,APPROVED

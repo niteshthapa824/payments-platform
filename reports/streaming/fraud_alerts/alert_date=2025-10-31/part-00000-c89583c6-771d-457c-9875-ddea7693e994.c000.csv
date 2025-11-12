@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB70D77BA8,M54321,27db824d14c105b3,540.08,AUD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:48:44,MOBILE,DECLINED

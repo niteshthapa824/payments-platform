@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5F13B202F,M21098,156fe5aa7005c5e0,506.72,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:50:36,MOBILE,PENDING
+TXN8227D4C89,M65432,c773e622cb7786dd,51.68,CAD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:50:36,ONLINE,APPROVED

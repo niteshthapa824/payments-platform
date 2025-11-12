@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5C681D646,M87654,b82d00c5e982f415,934.52,EUR,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:55:49,ONLINE,DECLINED
+TXN0956FB438,M54321,6ac1568e7b0919d1,825.05,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:55:49,MOBILE,PENDING

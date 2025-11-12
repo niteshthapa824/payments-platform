@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN070000C53,M76543,f8cf64c9de550f38,784.88,USD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:46:09,ONLINE,DECLINED
+TXN20C36C16C,M32109,ad93f42ac984b7aa,182.92,CAD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:46:09,ONLINE,APPROVED

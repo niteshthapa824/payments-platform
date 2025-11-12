@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND2C850258,M98765,e8605089aed61c4b,262.94,CAD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:01:17,MOBILE,APPROVED

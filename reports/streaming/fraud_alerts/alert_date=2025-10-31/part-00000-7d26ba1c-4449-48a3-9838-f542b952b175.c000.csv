@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND7AE6112C,M87654,6252b920598901f7,66.37,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:07:21,ONLINE,PENDING

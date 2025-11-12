@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN14272B992,M43210,94bbd6f03e41c31c,769.46,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:24:59,ONLINE,DECLINED
+TXNDD344B736,M76543,bec16b57c30c3a6f,305.07,USD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:24:59,ONLINE,DECLINED

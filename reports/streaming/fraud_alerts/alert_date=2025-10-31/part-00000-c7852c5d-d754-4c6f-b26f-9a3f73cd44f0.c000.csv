@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF68E8A1AF,M87654,8b9b0df254ab4ad2,358.07,GBP,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:39:09,MOBILE,DECLINED
+TXNAF05C7CFD,M21098,7c0fe683c9b0e102,172.18,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:39:09,ONLINE,PENDING
+TXNFAF527319,M98765,abcfbabd353f641c,569.64,CAD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:39:09,MOBILE,DECLINED

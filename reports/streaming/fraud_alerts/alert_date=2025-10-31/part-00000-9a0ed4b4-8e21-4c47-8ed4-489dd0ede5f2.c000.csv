@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFCBD9E1DB,M98765,d8b3d73f29f7713a,523.77,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:22:51,MOBILE,DECLINED

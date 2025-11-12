@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCF495292D,M87654,625d95cac47e36ea,871.37,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:31:29,ONLINE,APPROVED
+TXN665F8038B,M76543,f886ff2ea5feb290,673.18,GBP,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:31:29,MOBILE,DECLINED

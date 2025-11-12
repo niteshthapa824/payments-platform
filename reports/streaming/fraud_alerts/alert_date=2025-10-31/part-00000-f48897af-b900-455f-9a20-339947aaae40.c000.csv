@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN522EC5AEC,M21098,14feeede73eb4043,2896.98,GBP,"San Jose, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 14:10:47,ATM,DECLINED

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN976170AD8,M87654,d727b4566b4e2fc3,4165.07,GBP,"San Antonio, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:30:02,ONLINE,DECLINED
+TXN8EE80331B,M87654,c26e88f6cf8f9eb9,884.43,AUD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:30:02,ONLINE,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC5FD117BA,M87654,06a426ae20d174f5,796.26,EUR,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:59:49,ONLINE,APPROVED

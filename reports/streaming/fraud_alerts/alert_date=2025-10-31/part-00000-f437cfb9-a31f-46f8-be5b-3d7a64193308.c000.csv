@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB69C69473,M76543,7ed8faeae68038d8,3356.25,GBP,"Toronto, Canada",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:34:27,POS,DECLINED

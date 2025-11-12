@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF69D0D944,M21098,bbb107d1f49da6b8,903.11,USD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:53:27,ONLINE,DECLINED
+TXN6677977C3,M43210,5d4b40ff8ca63db8,865.38,USD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:53:27,MOBILE,DECLINED

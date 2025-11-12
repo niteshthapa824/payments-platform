@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF25D48E62,M32109,cba51c10a8baeca4,425.82,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:12:01,MOBILE,DECLINED
+TXNF61B151BE,M54321,689d11ee11cfaf62,717.91,USD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:12:01,ONLINE,DECLINED

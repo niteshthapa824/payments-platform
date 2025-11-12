@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1833B595B,M87654,3297c270491240d4,389.63,USD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:03:56,MOBILE,DECLINED
+TXN28745745D,M76543,f3167ccc37dbdfad,153.54,USD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 14:03:56,MOBILE,APPROVED

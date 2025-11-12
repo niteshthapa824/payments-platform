@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN38C3796CF,M65432,2e21990aec7a84f4,615.16,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:58:26,ONLINE,DECLINED

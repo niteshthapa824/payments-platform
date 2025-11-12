@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF37ECB009,M32109,57cc369305cbfdc1,4954.19,EUR,"Jacksonville, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 12:39:00,POS,DECLINED

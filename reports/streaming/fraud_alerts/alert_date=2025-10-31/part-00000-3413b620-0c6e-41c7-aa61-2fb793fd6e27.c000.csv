@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN46D264CEC,M98765,c036d1978eca8eea,982.64,USD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:15:32,MOBILE,DECLINED
+TXN4B50E45CC,M32109,ceccb39a29a44adb,601.2,CAD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:15:32,MOBILE,PENDING
+TXND9BA66D47,M32109,67a8bbee76ac2341,763.44,USD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:15:32,MOBILE,DECLINED

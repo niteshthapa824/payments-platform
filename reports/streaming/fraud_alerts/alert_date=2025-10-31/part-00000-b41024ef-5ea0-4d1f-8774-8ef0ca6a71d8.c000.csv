@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB1930A139,M87654,5879461b736c350e,72.79,EUR,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:39:19,MOBILE,DECLINED

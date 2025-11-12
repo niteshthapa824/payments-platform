@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAC5BC8D8A,M43210,8f80bc1c422ca239,780.11,EUR,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 12:28:47,MOBILE,DECLINED

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA5BC55B61,M76543,a39aff064c05fb64,672.88,CAD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:04:23,MOBILE,APPROVED
+TXN219FFE63E,M65432,5714b0c630041388,562.05,CAD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:04:23,ONLINE,APPROVED

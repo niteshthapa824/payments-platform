@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN27A0FC219,M87654,0aba59f5ba7f6f16,372.68,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:24:51,MOBILE,DECLINED

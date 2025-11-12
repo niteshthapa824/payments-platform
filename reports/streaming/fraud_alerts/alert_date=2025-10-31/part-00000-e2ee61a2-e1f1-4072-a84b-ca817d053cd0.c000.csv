@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE5A1D2E3D,M99999,c61df5d944c7568a,3415.76,AUD,"Lagos, Iran",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY",2025-10-31 13:34:57,POS,APPROVED

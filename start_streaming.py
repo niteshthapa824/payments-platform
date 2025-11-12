@@ -2,10 +2,8 @@
 """
 Helper utility to bootstrap the streaming stack from the host machine.
 
-The script simply validates that the docker-compose services are running
-and prints instructions for interacting with the pipeline. It no longer
-attempts to exec into containers on the user's behalf (that behaviour
-previously failed on non-Unix terminals).
+This code simply validates that the docker-compose services are running
+and prints instructions for interacting with the pipeline. 
 """
 
 from __future__ import annotations

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN8FB9409A3,M98765,6311ba3b38ac7ae1,606.7,USD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:10:24,MOBILE,APPROVED

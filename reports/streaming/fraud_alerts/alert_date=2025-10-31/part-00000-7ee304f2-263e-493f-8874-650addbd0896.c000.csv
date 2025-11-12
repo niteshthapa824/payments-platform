@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCA5854938,M87654,b29fee0884f141cb,293.55,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:40:09,MOBILE,PENDING

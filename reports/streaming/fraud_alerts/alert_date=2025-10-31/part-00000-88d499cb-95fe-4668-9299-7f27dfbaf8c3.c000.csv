@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN880D658EE,M21098,a8ad7aac9e1f3d7c,971.17,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:32:11,MOBILE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2D58C2520,M76543,7e835ae1dae1b4a6,800.17,GBP,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:33:31,ONLINE,PENDING

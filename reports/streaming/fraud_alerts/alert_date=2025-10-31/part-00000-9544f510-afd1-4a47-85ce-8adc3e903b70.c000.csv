@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN8779F30AB,M99999,3309891d8511d6e1,2563.79,AUD,"Houston, USA",100,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 12:25:21,MOBILE,DECLINED

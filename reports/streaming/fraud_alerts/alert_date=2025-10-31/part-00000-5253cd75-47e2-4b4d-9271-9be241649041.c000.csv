@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN540D70EBC,M87654,594620544c7611a8,669.36,CAD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:11:40,MOBILE,DECLINED
+TXNFF88A3270,M87654,a5c16b08ccecdd8f,2952.72,USD,"Jacksonville, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 14:11:40,ATM,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN97825ECBF,M32109,9fd6d4e911400281,679.02,AUD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:50:46,MOBILE,PENDING

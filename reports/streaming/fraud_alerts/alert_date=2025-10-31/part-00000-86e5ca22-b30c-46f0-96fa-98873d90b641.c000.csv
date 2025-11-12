@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5C0A77D34,M54321,7206d206ba26ced2,858.47,AUD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:21:27,ONLINE,PENDING

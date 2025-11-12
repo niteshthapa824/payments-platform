@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC314BBA22,M43210,47ae55724d7cc4bc,310.25,GBP,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:33:39,MOBILE,APPROVED
+TXN790348C5F,M76543,6298b50df7a62191,397.54,CAD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 12:33:39,ONLINE,DECLINED

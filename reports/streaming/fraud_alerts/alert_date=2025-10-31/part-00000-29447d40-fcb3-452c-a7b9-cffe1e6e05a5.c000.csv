@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN37A826E54,M43210,6e9841ea6f428615,996.65,GBP,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:11:10,ONLINE,DECLINED
+TXN0FEEAD78A,M43210,29adac75e821a676,16.82,USD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:11:10,ONLINE,APPROVED

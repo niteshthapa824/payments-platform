@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN515B392DA,M43210,ea7825bbfda4c738,746.28,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:56:29,MOBILE,DECLINED

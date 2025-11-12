@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4CB8F1E4A,M43210,25e58e3b393607c3,858.2,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:39:31,MOBILE,APPROVED
+TXN9BFCA9440,M43210,7d41e16e7afa66bc,206.67,GBP,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:39:31,ONLINE,APPROVED

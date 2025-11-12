@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB1A2CF229,M99999,8c8684e676db11cc,1818.84,CAD,"New York, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:47:22,MOBILE,PENDING
+TXNCB4C24EB4,M32109,d8d1291d7dc66eb8,341.54,CAD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:47:22,ONLINE,PENDING

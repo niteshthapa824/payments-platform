@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2F959CEE2,M32109,5562dee34fc9daa3,4284.12,EUR,"Lagos, Nigeria",40,HIGH_RISK_COUNTRY,2025-10-31 14:20:40,POS,PENDING
+TXNE4D5B5146,M32109,895d2b121060e9be,876.08,GBP,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:20:40,ONLINE,APPROVED

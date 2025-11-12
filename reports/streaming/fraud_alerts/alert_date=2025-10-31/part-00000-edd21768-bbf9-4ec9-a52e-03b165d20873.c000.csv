@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0FFEA9228,M65432,474c29a39d6d276c,440.03,GBP,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 14:07:03,MOBILE,DECLINED
+TXNB89593FB4,M88888,75b7fcb08c2a04aa,2277.79,AUD,"Lagos, Nigeria",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 14:07:03,MOBILE,APPROVED

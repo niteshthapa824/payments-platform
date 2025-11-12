@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1C29BCE1B,M76543,99fe09547a188816,4040.35,USD,"Lagos, Iran",50,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 14:08:14,MOBILE,APPROVED
+TXND5ECD8A90,M76543,436852dba18dcd7f,295.29,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:08:14,MOBILE,DECLINED

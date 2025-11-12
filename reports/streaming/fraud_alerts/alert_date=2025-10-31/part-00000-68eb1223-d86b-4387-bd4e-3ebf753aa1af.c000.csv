@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN348351274,M76543,8964d9e3dcbdcb5e,2126.23,EUR,"San Diego, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:55:37,POS,DECLINED

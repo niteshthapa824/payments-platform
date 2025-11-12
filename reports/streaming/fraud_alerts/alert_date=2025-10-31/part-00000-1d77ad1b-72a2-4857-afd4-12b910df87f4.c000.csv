@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC90654BB1,M54321,0e57f863be4a3d57,1179.23,CAD,"San Antonio, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 12:51:02,MOBILE,DECLINED

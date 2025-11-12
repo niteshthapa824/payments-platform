@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF4E0DDB80,M43210,16879086948cd0aa,4997.42,USD,"London, UK",30,DECLINED_HIGH_AMOUNT,2025-10-31 12:51:10,POS,DECLINED

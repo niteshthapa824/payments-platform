@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCAA5C4E4E,M65432,8acbe5047b4e8e60,449.95,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:29:28,ONLINE,APPROVED

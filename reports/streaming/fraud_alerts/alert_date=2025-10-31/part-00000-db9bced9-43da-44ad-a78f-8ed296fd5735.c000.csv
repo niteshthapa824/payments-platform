@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN6FBEF0E40,M65432,f50a9fd45b72d6a4,4865.11,CAD,"Lagos, Nigeria",40,HIGH_RISK_COUNTRY,2025-10-31 13:14:15,ATM,APPROVED
+TXN7392B51B0,M65432,b42c4ea8d1608ebd,715.59,EUR,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:14:15,MOBILE,DECLINED

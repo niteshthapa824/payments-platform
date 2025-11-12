@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN65814D4E5,M32109,b7ae06d0eb062982,3516.79,EUR,"Lagos, Iran",50,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 13:37:55,MOBILE,PENDING

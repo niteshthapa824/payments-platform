@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEC7C1861A,M88888,06d62135ef005dfe,3770.33,EUR,"Austin, USA",80,BLACKLISTED_MERCHANT,2025-10-31 13:59:36,POS,PENDING

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA942B9391,M87654,c3302cdf41d284cb,106.02,AUD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:31:32,ONLINE,DECLINED
+TXN1C30F8A1C,M43210,a363e9aae262ded4,443.98,CAD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:31:32,MOBILE,PENDING

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN924D19B30,M32109,d1d63e37058df390,871.5,USD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:09:39,MOBILE,APPROVED
+TXNA764606D5,M65432,09bbce90cd0af8b2,790.55,AUD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:09:39,ONLINE,PENDING

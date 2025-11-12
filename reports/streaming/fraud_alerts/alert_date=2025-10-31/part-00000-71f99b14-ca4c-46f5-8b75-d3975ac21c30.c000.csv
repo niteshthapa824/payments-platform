@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE1798CD92,M87654,0d044ea78e777efa,4.41,EUR,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:06:18,ONLINE,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5CA44410B,M87654,54b15c7c57e11c7a,876.41,CAD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:44:23,MOBILE,DECLINED

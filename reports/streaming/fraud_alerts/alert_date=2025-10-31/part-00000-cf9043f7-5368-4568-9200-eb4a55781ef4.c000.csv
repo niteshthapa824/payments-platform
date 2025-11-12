@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAEB04BC42,M21098,9e41d73e7afee46e,777.07,AUD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 14:00:58,ONLINE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA200511AC,M99999,7ec016e940850a8f,3978.36,EUR,"Dallas, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 14:14:22,MOBILE,APPROVED

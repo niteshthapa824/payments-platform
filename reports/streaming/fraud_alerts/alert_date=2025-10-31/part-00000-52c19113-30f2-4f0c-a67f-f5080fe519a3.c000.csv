@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN91D6430C2,M98765,355c65463206fa89,4528.38,USD,"Lagos, North Korea",40,HIGH_RISK_COUNTRY,2025-10-31 13:34:03,ATM,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4DA0A4A32,M88888,d950b204bb626d93,1920.56,AUD,"Dallas, USA",100,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 12:59:01,ONLINE,DECLINED

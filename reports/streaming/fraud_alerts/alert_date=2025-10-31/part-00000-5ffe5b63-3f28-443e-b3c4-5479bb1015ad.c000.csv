@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA9D140C28,M76543,8dc4e86b57c97591,836.46,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:20:03,ONLINE,PENDING
+TXNB111F4947,M87654,13e0dbdf9aaed62d,222.53,CAD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:20:03,ONLINE,PENDING

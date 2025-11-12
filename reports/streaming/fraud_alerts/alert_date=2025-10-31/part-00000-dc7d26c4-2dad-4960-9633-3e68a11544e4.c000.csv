@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN772B6EBC7,M76543,a3854f2bde3eaa24,151.66,AUD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:19:40,ONLINE,DECLINED

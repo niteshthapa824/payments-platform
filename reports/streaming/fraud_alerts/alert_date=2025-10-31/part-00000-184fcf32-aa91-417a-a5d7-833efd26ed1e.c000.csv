@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEBEB9E9CE,M98765,818fd1351946a448,826.69,EUR,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:35:02,ONLINE,APPROVED

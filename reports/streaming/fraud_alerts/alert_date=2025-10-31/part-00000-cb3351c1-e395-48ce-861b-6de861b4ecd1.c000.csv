@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDCE10BA5A,M43210,c8c1d21687290d43,3110.14,GBP,"San Jose, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 12:31:52,MOBILE,DECLINED
+TXN145533130,M21098,908d98ba4aa19013,199.84,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:31:52,ONLINE,APPROVED

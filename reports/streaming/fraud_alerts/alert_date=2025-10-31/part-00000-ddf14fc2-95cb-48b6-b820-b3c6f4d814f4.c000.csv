@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN856A5E0DC,M43210,91c110644a8e7dac,950.36,EUR,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:07:05,ONLINE,DECLINED

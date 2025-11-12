@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN298339F8C,M54321,b9320f817f59d6bc,772.74,CAD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:08:50,MOBILE,DECLINED

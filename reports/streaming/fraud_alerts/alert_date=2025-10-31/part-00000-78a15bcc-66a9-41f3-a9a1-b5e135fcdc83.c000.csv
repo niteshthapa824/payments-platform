@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN66E5A3399,M76543,7370c2cc9e8310e7,548.39,AUD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:56:56,ONLINE,APPROVED
+TXN3E39172B9,M54321,82daef956881cc83,942.65,AUD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:56:56,ONLINE,DECLINED

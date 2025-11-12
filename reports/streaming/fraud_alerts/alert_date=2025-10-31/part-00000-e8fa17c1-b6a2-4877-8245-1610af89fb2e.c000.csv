@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC1FD68216,M76543,69891039b02a9c2a,112.32,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:23:07,MOBILE,PENDING

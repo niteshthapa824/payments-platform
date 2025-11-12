@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB9D427434,M21098,aa7bf7d13e73005c,627.41,USD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:25:35,ONLINE,DECLINED

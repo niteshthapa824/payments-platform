@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFC7ACAC73,M87654,d85c5b754d34916d,368.45,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:22:07,ONLINE,APPROVED

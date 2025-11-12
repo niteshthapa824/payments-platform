@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5D7A60909,M32109,139e0387d9d1c3c1,719.42,USD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:35:01,MOBILE,APPROVED
+TXND4811F981,M43210,b7213b3cc399d966,258.27,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:35:01,MOBILE,DECLINED

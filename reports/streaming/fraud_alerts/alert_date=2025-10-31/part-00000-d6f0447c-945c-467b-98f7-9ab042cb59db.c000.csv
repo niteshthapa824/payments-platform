@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCCAED6165,M87654,7228688e873ab1c3,846.29,EUR,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:21:50,MOBILE,PENDING

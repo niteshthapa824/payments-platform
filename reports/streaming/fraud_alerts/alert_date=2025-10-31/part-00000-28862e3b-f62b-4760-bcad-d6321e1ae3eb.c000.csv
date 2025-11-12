@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN3D6519560,M76543,e111ba53e9e74f8d,552.87,AUD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:46:05,MOBILE,APPROVED

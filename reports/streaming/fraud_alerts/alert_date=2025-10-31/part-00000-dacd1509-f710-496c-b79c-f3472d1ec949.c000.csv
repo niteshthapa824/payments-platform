@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND797A2FB1,M21098,a44bd6ba4de6a6fc,751.88,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:50:59,MOBILE,DECLINED

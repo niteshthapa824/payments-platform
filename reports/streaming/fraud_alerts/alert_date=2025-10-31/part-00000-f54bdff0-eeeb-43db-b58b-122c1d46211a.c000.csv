@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDFDEC0266,M99999,fdfe2eb9675a42fe,2332.61,USD,"San Antonio, USA",80,BLACKLISTED_MERCHANT,2025-10-31 12:38:30,POS,PENDING

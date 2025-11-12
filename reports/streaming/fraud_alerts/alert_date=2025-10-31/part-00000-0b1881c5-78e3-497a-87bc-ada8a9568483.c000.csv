@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN26A9A0D77,M98765,5a49c3d520247a94,796.5,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:20:58,ONLINE,APPROVED
+TXN2393EDDF5,M87654,4d3137ab9b2c71a1,380.3,AUD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:20:58,MOBILE,APPROVED

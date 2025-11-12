@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN95C1A35A4,M87654,22378e5082bf1115,2302.25,AUD,"Lagos, Nigeria",50,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 12:41:44,ONLINE,APPROVED

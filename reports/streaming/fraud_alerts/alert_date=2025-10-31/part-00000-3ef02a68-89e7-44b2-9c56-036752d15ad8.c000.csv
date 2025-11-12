@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN33A3002D3,M54321,1e36e6e4bbb4f572,87.59,USD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:53:45,ONLINE,DECLINED

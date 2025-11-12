@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE01C41287,M65432,db47ccf60a6d5e94,744.66,CAD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:58:22,MOBILE,APPROVED

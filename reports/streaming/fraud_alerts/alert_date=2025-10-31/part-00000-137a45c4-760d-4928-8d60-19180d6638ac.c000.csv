@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDCDE32460,M21098,85bf4d7934935be1,70.1,GBP,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:49:11,ONLINE,PENDING
+TXN8DD7EBF28,M54321,b7ebb755f10ebc14,3624.63,EUR,"London, UK",30,DECLINED_HIGH_AMOUNT,2025-10-31 12:49:11,POS,DECLINED

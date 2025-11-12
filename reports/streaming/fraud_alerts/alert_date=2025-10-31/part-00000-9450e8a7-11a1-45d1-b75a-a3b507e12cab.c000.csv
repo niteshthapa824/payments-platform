@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE01A2DC3C,M21098,28087c06b54d041b,457.43,AUD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:44:30,MOBILE,DECLINED
+TXN9E47DA771,M21098,8cd2591290494bf3,106.2,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:44:30,ONLINE,APPROVED

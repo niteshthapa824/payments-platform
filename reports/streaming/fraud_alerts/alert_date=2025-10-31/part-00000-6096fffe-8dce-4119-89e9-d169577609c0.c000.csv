@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1C35491C8,M88888,e5244d171caa91f7,4419.2,USD,"Lagos, Nigeria",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 14:21:14,MOBILE,PENDING

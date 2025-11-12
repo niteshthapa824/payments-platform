@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEBA11882B,M87654,dd361b2b2ab2d95a,413.82,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:36:43,MOBILE,APPROVED

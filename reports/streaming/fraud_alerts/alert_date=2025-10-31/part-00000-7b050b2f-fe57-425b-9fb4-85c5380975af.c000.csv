@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAA3E5CFB3,M87654,69a3a91629b40afa,156.45,CAD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:32:02,MOBILE,APPROVED

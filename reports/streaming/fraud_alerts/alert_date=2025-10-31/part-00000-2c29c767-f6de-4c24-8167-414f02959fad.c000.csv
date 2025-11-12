@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDB89DE82C,M32109,24ce63b5b1d3dbf3,53.6,GBP,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:08:48,MOBILE,APPROVED

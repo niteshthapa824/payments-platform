@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE2151F96E,M98765,b1bf11255cfba28c,485.78,EUR,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:39:41,MOBILE,APPROVED
+TXN86E78DEB9,M98765,77c7da93f5020780,423.77,CAD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:39:41,ONLINE,APPROVED

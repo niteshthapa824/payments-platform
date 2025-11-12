@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA9AC6A680,M43210,4d06887fccc6ec08,243.36,AUD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:16:23,ONLINE,APPROVED
+TXNAD5F0FD67,M43210,60223dc0d4be128f,4780.96,AUD,"Lagos, North Korea",80,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:16:23,ONLINE,DECLINED

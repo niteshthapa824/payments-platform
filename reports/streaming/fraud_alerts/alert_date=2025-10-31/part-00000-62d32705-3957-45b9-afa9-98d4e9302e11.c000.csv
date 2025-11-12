@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB715A5909,M76543,83a46958e1a16cea,180.01,USD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:31:41,MOBILE,DECLINED

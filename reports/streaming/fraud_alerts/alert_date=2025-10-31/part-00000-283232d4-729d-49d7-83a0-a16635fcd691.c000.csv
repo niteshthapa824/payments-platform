@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9A9ABE826,M87654,4bc42882356bba31,906.5,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:04:08,MOBILE,PENDING
+TXNB717B7F78,M32109,f508689ef381a092,2527.32,AUD,"Lagos, North Korea",40,HIGH_RISK_COUNTRY,2025-10-31 13:04:08,ATM,PENDING
+TXN60BA2FA38,M32109,eaea7ceb3a93af7d,50.19,GBP,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:04:08,MOBILE,DECLINED

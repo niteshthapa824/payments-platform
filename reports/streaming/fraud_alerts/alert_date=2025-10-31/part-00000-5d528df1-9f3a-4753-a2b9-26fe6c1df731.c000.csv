@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN08E362BF4,M32109,c681023dd0fabcff,767.18,GBP,"Lagos, North Korea",50,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 13:12:44,ONLINE,DECLINED

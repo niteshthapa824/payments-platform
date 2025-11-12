@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0DBD89AA5,M32109,be285716d0e5d252,756.32,USD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:58:02,MOBILE,DECLINED
+TXN56D53BA9B,M32109,7aa6128450915dcc,225.46,EUR,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:58:02,ONLINE,APPROVED

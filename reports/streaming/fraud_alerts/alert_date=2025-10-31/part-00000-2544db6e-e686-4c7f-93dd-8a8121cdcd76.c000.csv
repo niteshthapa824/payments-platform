@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA434B0F18,M98765,d51128860876efda,107.94,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:54:29,MOBILE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0D36DB7F4,M76543,437e05f1210a4f97,988.22,USD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:48:30,MOBILE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA66D83AE5,M76543,8aa8a07a95d7e78b,305.45,EUR,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:25:44,ONLINE,APPROVED

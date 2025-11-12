@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN956605CBA,M76543,8229dfc3361c95fe,125.5,EUR,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:12:53,MOBILE,DECLINED
+TXN6FAA9629B,M21098,5f7b6808a0335f03,953.28,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:12:53,ONLINE,APPROVED

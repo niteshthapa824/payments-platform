@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN723BCD09C,M87654,73124ce14400d491,1209.48,AUD,"Houston, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 14:20:05,POS,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNADD56EF30,M21098,8cddfe7655f4f9a2,70.11,GBP,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:57:37,MOBILE,PENDING

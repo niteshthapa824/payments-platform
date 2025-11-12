@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0D9CF4B6F,M88888,efb08f116284fe06,1883.03,EUR,"Sydney, Australia",100,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:59:54,ONLINE,DECLINED
+TXN1043A1308,M65432,1ba7ed650b318b3f,132.51,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:59:54,ONLINE,APPROVED

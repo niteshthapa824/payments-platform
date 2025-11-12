@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN72E2579D4,M76543,06730684f202c21a,4326.0,GBP,"San Diego, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 12:22:58,POS,DECLINED

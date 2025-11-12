@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1973CC5AD,M43210,72cdff26a6bd6785,583.74,CAD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:43:07,ONLINE,DECLINED
+TXNAF2C7D353,M98765,407ae4c4ad68ec47,399.67,CAD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:43:07,MOBILE,APPROVED

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC09027A2D,M65432,ef58921940f78f56,970.11,AUD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:05:40,MOBILE,DECLINED
+TXNC12D33DD2,M32109,a38afd6cc72fb042,114.99,USD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:05:40,ONLINE,DECLINED

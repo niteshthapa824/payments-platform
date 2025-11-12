@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN3EBDB29D1,M98765,8daf41cfb7c7adf8,588.54,CAD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:47:45,ONLINE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4C931533A,M99999,3bbe2dc10f5b75c2,1596.13,AUD,"San Diego, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:35:42,MOBILE,APPROVED

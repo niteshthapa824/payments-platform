@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN26EF801BE,M32109,d9da023e06a6446d,878.14,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:11:39,MOBILE,APPROVED
+TXNFE54BC774,M65432,045724296d7a3057,54.61,EUR,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:11:39,ONLINE,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC281C8C30,M88888,7c9c2d7313323c85,1685.58,USD,"San Jose, USA",80,BLACKLISTED_MERCHANT,2025-10-31 13:36:23,ATM,PENDING

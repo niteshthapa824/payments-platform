@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN48E55BCD6,M88888,42037ed820ab8dc7,3767.04,CAD,"Chicago, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 12:45:30,ONLINE,APPROVED
+TXN49380EB04,M88888,4324fbad1e69382e,977.82,USD,"Lagos, Iran",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY",2025-10-31 12:45:30,POS,DECLINED

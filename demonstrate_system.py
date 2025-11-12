@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Complete System Test - Demonstrates Real-Time Report Generation
+Demonstrates Real-Time Report Generation
 """
 
 import subprocess

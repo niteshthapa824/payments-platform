@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCC58B506F,M54321,21d7edeea8a84eaf,733.42,USD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:54:12,ONLINE,APPROVED
+TXN710CB29B4,M98765,2884c6e5f03ded55,300.13,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:54:12,ONLINE,DECLINED

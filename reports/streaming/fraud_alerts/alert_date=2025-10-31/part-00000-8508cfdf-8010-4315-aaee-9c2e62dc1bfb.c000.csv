@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN570E936BA,M32109,cc3ea584011e0602,4077.06,CAD,"Lagos, Iran",80,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:57:04,ONLINE,DECLINED

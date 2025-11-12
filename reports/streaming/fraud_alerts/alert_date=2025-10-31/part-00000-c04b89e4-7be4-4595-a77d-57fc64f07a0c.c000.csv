@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1856CB336,M21098,6e6d52814473ffdb,281.49,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:59:23,ONLINE,PENDING

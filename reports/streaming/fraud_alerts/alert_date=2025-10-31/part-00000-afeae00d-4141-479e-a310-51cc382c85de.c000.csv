@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN162FA4D0D,M32109,71a0e0b87ddffcd5,218.65,USD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:53:56,MOBILE,DECLINED

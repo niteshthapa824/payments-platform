@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE1B03205C,M88888,e7f368750760687c,3083.48,USD,"Los Angeles, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 12:21:58,MOBILE,APPROVED

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN46077E443,M88888,b0c4a90981b4f59f,3826.76,GBP,"Lagos, Iran",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY, DECLINED_HIGH_AMOUNT",2025-10-31 12:32:20,ATM,DECLINED
+TXNC8C6D6D57,M65432,8265f7022b481fc3,132.83,GBP,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:32:20,ONLINE,DECLINED

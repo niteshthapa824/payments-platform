@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN109DEF5C2,M32109,64e91bb1a0b44861,231.79,GBP,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 12:27:48,MOBILE,APPROVED

@@ -20492,3 +20492,2208 @@ having count(*) > 1
 [0m12:13:56.736487 [debug] [MainThread]: Command `dbt test` succeeded at 12:13:56.736228 after 3.07 seconds
 [0m12:13:56.739725 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f18c47147f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f18bc5596c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f18bc586e30>]}
 [0m12:13:56.741618 [debug] [MainThread]: Flushing usage events
+[0m14:24:55.888156 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ead9284c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8eaaecfd30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8eaaecce20>]}
+
+
+============================== 14:24:55.902568 | 46b1bb7d-b701-4c8b-a752-8b8927deff3a ==============================
+[0m14:24:55.902568 [info ] [MainThread]: Running with dbt=1.7.0
+[0m14:24:55.908673 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '/opt/dbt_project', 'log_path': '/opt/dbt_project/logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'static_parser': 'True', 'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt run --target dev', 'send_anonymous_usage_stats': 'True'}
+[0m14:24:56.667648 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8eaad8b760>]}
+[0m14:24:56.899186 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8eaaeec7c0>]}
+[0m14:24:56.902683 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m14:24:56.941156 [debug] [MainThread]: checksum: c933ecf7a8cdc489e46cf41d9f0da8a1de1644621980c96c321d021908177cd6, vars: {}, profile: , target: dev, version: 1.7.0
+[0m14:24:57.465602 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:24:57.467760 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:24:57.470910 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- seeds
+[0m14:24:57.483705 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea92bc0d0>]}
+[0m14:24:57.544713 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea92dd210>]}
+[0m14:24:57.547024 [info ] [MainThread]: Found 8 models, 28 tests, 1 source, 0 exposures, 0 metrics, 401 macros, 0 groups, 0 semantic models
+[0m14:24:57.549457 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea92dcbe0>]}
+[0m14:24:57.555361 [info ] [MainThread]: 
+[0m14:24:57.558710 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m14:24:57.563040 [debug] [ThreadPool]: Acquiring new postgres connection 'list_payments_warehouse'
+[0m14:24:57.579682 [debug] [ThreadPool]: Using postgres connection "list_payments_warehouse"
+[0m14:24:57.581533 [debug] [ThreadPool]: On list_payments_warehouse: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "connection_name": "list_payments_warehouse"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m14:24:57.583419 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:24:57.597140 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.0 seconds
+[0m14:24:57.600499 [debug] [ThreadPool]: On list_payments_warehouse: Close
+[0m14:24:57.605818 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_payments_warehouse, now list_payments_warehouse_public)
+[0m14:24:57.615189 [debug] [ThreadPool]: Using postgres connection "list_payments_warehouse_public"
+[0m14:24:57.617292 [debug] [ThreadPool]: On list_payments_warehouse_public: BEGIN
+[0m14:24:57.618959 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m14:24:57.627343 [debug] [ThreadPool]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:57.629134 [debug] [ThreadPool]: Using postgres connection "list_payments_warehouse_public"
+[0m14:24:57.630659 [debug] [ThreadPool]: On list_payments_warehouse_public: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "connection_name": "list_payments_warehouse_public"} */
+select
+      'payments_warehouse' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'payments_warehouse' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'payments_warehouse' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m14:24:57.638760 [debug] [ThreadPool]: SQL status: SELECT 52 in 0.0 seconds
+[0m14:24:57.642672 [debug] [ThreadPool]: On list_payments_warehouse_public: ROLLBACK
+[0m14:24:57.644680 [debug] [ThreadPool]: On list_payments_warehouse_public: Close
+[0m14:24:57.664541 [debug] [MainThread]: Using postgres connection "master"
+[0m14:24:57.666117 [debug] [MainThread]: On master: BEGIN
+[0m14:24:57.667560 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:24:57.675527 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:57.677829 [debug] [MainThread]: Using postgres connection "master"
+[0m14:24:57.679890 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m14:24:57.705560 [debug] [MainThread]: SQL status: SELECT 2 in 0.0 seconds
+[0m14:24:57.710012 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea912fbb0>]}
+[0m14:24:57.711782 [debug] [MainThread]: On master: ROLLBACK
+[0m14:24:57.713491 [debug] [MainThread]: Using postgres connection "master"
+[0m14:24:57.714918 [debug] [MainThread]: On master: BEGIN
+[0m14:24:57.717304 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:57.718909 [debug] [MainThread]: On master: COMMIT
+[0m14:24:57.720970 [debug] [MainThread]: Using postgres connection "master"
+[0m14:24:57.723257 [debug] [MainThread]: On master: COMMIT
+[0m14:24:57.725760 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:57.727525 [debug] [MainThread]: On master: Close
+[0m14:24:57.730091 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m14:24:57.732230 [info ] [MainThread]: 
+[0m14:24:57.744902 [debug] [Thread-1 (]: Began running node model.payments_dbt.stg_payments
+[0m14:24:57.747293 [info ] [Thread-1 (]: 1 of 8 START sql view model public.stg_payments_clean .......................... [RUN]
+[0m14:24:57.749775 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_payments_warehouse_public, now model.payments_dbt.stg_payments)
+[0m14:24:57.751651 [debug] [Thread-1 (]: Began compiling node model.payments_dbt.stg_payments
+[0m14:24:57.765756 [debug] [Thread-1 (]: Writing injected SQL for node "model.payments_dbt.stg_payments"
+[0m14:24:57.777910 [debug] [Thread-1 (]: Timing info for model.payments_dbt.stg_payments (compile): 14:24:57.753243 => 14:24:57.777324
+[0m14:24:57.779808 [debug] [Thread-1 (]: Began executing node model.payments_dbt.stg_payments
+[0m14:24:57.825913 [debug] [Thread-1 (]: Writing runtime sql for node "model.payments_dbt.stg_payments"
+[0m14:24:57.847634 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.stg_payments"
+[0m14:24:57.849785 [debug] [Thread-1 (]: On model.payments_dbt.stg_payments: BEGIN
+[0m14:24:57.853505 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:24:57.861746 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:57.863658 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.stg_payments"
+[0m14:24:57.865116 [debug] [Thread-1 (]: On model.payments_dbt.stg_payments: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.stg_payments"} */
+
+  create view "payments_warehouse"."public"."stg_payments_clean__dbt_tmp"
+    
+    
+  as (
+    
+
+with source as (
+    select
+        transaction_id,
+        event_ts,
+        transaction_date,
+        processing_date,
+        processed_at,
+        card_hash,
+        merchant_id,
+        amount,
+        currency,
+        mcc,
+        channel,
+        auth_result,
+        location,
+        merchant_country,
+        merchant_city,
+        risk_score,
+        risk_level,
+        is_fraudulent,
+        fraud_flags,
+        velocity_count,
+        decline_rate,
+        bronze_batch_id
+    from "payments_warehouse"."public"."stg_payments"
+)
+
+select *
+from source
+  );
+[0m14:24:57.872838 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.0 seconds
+[0m14:24:57.883512 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.stg_payments"
+[0m14:24:57.885621 [debug] [Thread-1 (]: On model.payments_dbt.stg_payments: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.stg_payments"} */
+alter table "payments_warehouse"."public"."stg_payments_clean" rename to "stg_payments_clean__dbt_backup"
+[0m14:24:57.888611 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:57.894187 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.stg_payments"
+[0m14:24:57.895838 [debug] [Thread-1 (]: On model.payments_dbt.stg_payments: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.stg_payments"} */
+alter table "payments_warehouse"."public"."stg_payments_clean__dbt_tmp" rename to "stg_payments_clean"
+[0m14:24:57.897911 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:57.924084 [debug] [Thread-1 (]: On model.payments_dbt.stg_payments: COMMIT
+[0m14:24:57.926432 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.stg_payments"
+[0m14:24:57.928743 [debug] [Thread-1 (]: On model.payments_dbt.stg_payments: COMMIT
+[0m14:24:57.933614 [debug] [Thread-1 (]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:57.945253 [debug] [Thread-1 (]: Applying DROP to: "payments_warehouse"."public"."stg_payments_clean__dbt_backup"
+[0m14:24:57.952898 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.stg_payments"
+[0m14:24:57.955284 [debug] [Thread-1 (]: On model.payments_dbt.stg_payments: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.stg_payments"} */
+drop view if exists "payments_warehouse"."public"."stg_payments_clean__dbt_backup" cascade
+[0m14:24:57.961892 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.0 seconds
+[0m14:24:57.965633 [debug] [Thread-1 (]: Timing info for model.payments_dbt.stg_payments (execute): 14:24:57.781323 => 14:24:57.965219
+[0m14:24:57.970331 [debug] [Thread-1 (]: On model.payments_dbt.stg_payments: Close
+[0m14:24:57.973530 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea9444820>]}
+[0m14:24:57.977895 [info ] [Thread-1 (]: 1 of 8 OK created sql view model public.stg_payments_clean ..................... [[32mCREATE VIEW[0m in 0.22s]
+[0m14:24:57.981107 [debug] [Thread-1 (]: Finished running node model.payments_dbt.stg_payments
+[0m14:24:57.985880 [debug] [Thread-3 (]: Began running node model.payments_dbt.dim_card
+[0m14:24:57.987187 [debug] [Thread-4 (]: Began running node model.payments_dbt.dim_currency
+[0m14:24:57.988582 [debug] [Thread-2 (]: Began running node model.payments_dbt.dim_date
+[0m14:24:57.989872 [debug] [Thread-1 (]: Began running node model.payments_dbt.dim_merchant
+[0m14:24:57.991927 [info ] [Thread-3 (]: 2 of 8 START sql table model public.dim_card ................................... [RUN]
+[0m14:24:57.994665 [info ] [Thread-4 (]: 3 of 8 START sql table model public.dim_currency ............................... [RUN]
+[0m14:24:57.997186 [info ] [Thread-2 (]: 4 of 8 START sql table model public.dim_date ................................... [RUN]
+[0m14:24:57.999814 [info ] [Thread-1 (]: 5 of 8 START sql table model public.dim_merchant ............................... [RUN]
+[0m14:24:58.002835 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.payments_dbt.dim_card'
+[0m14:24:58.005999 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.payments_dbt.dim_currency'
+[0m14:24:58.011393 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.payments_dbt.dim_date'
+[0m14:24:58.015794 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.payments_dbt.stg_payments, now model.payments_dbt.dim_merchant)
+[0m14:24:58.018442 [debug] [Thread-3 (]: Began compiling node model.payments_dbt.dim_card
+[0m14:24:58.021184 [debug] [Thread-4 (]: Began compiling node model.payments_dbt.dim_currency
+[0m14:24:58.043511 [debug] [Thread-4 (]: Writing injected SQL for node "model.payments_dbt.dim_currency"
+[0m14:24:58.025761 [debug] [Thread-1 (]: Began compiling node model.payments_dbt.dim_merchant
+[0m14:24:58.036786 [debug] [Thread-3 (]: Writing injected SQL for node "model.payments_dbt.dim_card"
+[0m14:24:58.023397 [debug] [Thread-2 (]: Began compiling node model.payments_dbt.dim_date
+[0m14:24:58.055732 [debug] [Thread-1 (]: Writing injected SQL for node "model.payments_dbt.dim_merchant"
+[0m14:24:58.064908 [debug] [Thread-2 (]: Writing injected SQL for node "model.payments_dbt.dim_date"
+[0m14:24:58.073910 [debug] [Thread-3 (]: Timing info for model.payments_dbt.dim_card (compile): 14:24:58.028263 => 14:24:58.073247
+[0m14:24:58.075114 [debug] [Thread-4 (]: Timing info for model.payments_dbt.dim_currency (compile): 14:24:58.038377 => 14:24:58.074556
+[0m14:24:58.080340 [debug] [Thread-1 (]: Timing info for model.payments_dbt.dim_merchant (compile): 14:24:58.047187 => 14:24:58.079655
+[0m14:24:58.100381 [debug] [Thread-1 (]: Began executing node model.payments_dbt.dim_merchant
+[0m14:24:58.091108 [debug] [Thread-4 (]: Began executing node model.payments_dbt.dim_currency
+[0m14:24:58.095363 [debug] [Thread-2 (]: Timing info for model.payments_dbt.dim_date (compile): 14:24:58.059187 => 14:24:58.094622
+[0m14:24:58.082835 [debug] [Thread-3 (]: Began executing node model.payments_dbt.dim_card
+[0m14:24:58.177738 [debug] [Thread-2 (]: Began executing node model.payments_dbt.dim_date
+[0m14:24:58.181318 [debug] [Thread-4 (]: Writing runtime sql for node "model.payments_dbt.dim_currency"
+[0m14:24:58.182729 [debug] [Thread-1 (]: Writing runtime sql for node "model.payments_dbt.dim_merchant"
+[0m14:24:58.197346 [debug] [Thread-3 (]: Writing runtime sql for node "model.payments_dbt.dim_card"
+[0m14:24:58.209249 [debug] [Thread-2 (]: Writing runtime sql for node "model.payments_dbt.dim_date"
+[0m14:24:58.218383 [debug] [Thread-4 (]: Using postgres connection "model.payments_dbt.dim_currency"
+[0m14:24:58.221016 [debug] [Thread-4 (]: On model.payments_dbt.dim_currency: BEGIN
+[0m14:24:58.222316 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.dim_card"
+[0m14:24:58.223405 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.dim_merchant"
+[0m14:24:58.227076 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m14:24:58.231808 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.dim_date"
+[0m14:24:58.232882 [debug] [Thread-3 (]: On model.payments_dbt.dim_card: BEGIN
+[0m14:24:58.244428 [debug] [Thread-1 (]: On model.payments_dbt.dim_merchant: BEGIN
+[0m14:24:58.248738 [debug] [Thread-2 (]: On model.payments_dbt.dim_date: BEGIN
+[0m14:24:58.251154 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m14:24:58.253033 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:24:58.254999 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:24:58.256971 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:58.265232 [debug] [Thread-4 (]: Using postgres connection "model.payments_dbt.dim_currency"
+[0m14:24:58.268037 [debug] [Thread-4 (]: On model.payments_dbt.dim_currency: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_currency"} */
+
+  
+    
+
+  create  table "payments_warehouse"."public"."dim_currency__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with currencies as (
+    select distinct upper(currency) as currency_code
+    from "payments_warehouse"."public"."stg_payments_clean"
+    where currency is not null
+)
+
+select
+    dense_rank() over (order by currency_code) as currency_key,
+    currency_code,
+    case currency_code
+        when 'USD' then 'US Dollar'
+        when 'EUR' then 'Euro'
+        when 'GBP' then 'British Pound'
+        when 'CAD' then 'Canadian Dollar'
+        when 'AUD' then 'Australian Dollar'
+        else 'Unknown Currency'
+    end as currency_name,
+    1.0::numeric as exchange_rate_usd,
+    false as is_crypto,
+    true as is_active,
+    current_timestamp as created_at,
+    current_timestamp as updated_at
+from currencies
+  );
+  
+[0m14:24:58.266665 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:58.270450 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:58.271849 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:58.273453 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.dim_card"
+[0m14:24:58.275938 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.dim_merchant"
+[0m14:24:58.279376 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.dim_date"
+[0m14:24:58.283035 [debug] [Thread-3 (]: On model.payments_dbt.dim_card: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_card"} */
+
+  
+    
+
+  create  table "payments_warehouse"."public"."dim_card__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with distinct_cards as (
+    select distinct card_hash
+    from "payments_warehouse"."public"."stg_payments_clean"
+    where card_hash is not null
+)
+
+select
+    dense_rank() over (order by card_hash) as card_key,
+    card_hash,
+    left(card_hash, 6) as card_bin,
+    null::text as card_brand,
+    null::text as card_type,
+    null::text as issuing_country,
+    true as is_active,
+    current_timestamp as created_at,
+    current_timestamp as updated_at
+from distinct_cards
+  );
+  
+[0m14:24:58.285657 [debug] [Thread-1 (]: On model.payments_dbt.dim_merchant: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_merchant"} */
+
+  
+    
+
+  create  table "payments_warehouse"."public"."dim_merchant__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with source as (
+    select
+        merchant_id,
+        coalesce(merchant_country, 'UNKNOWN') as merchant_country_raw,
+        coalesce(merchant_city, 'UNKNOWN') as merchant_city_raw,
+        coalesce(mcc, '0000') as mcc_raw,
+        coalesce(processed_at, event_ts) as sort_ts,
+        coalesce(risk_score, 0) as risk_score,
+        coalesce(is_fraudulent, false) as is_fraudulent
+    from "payments_warehouse"."public"."stg_payments_clean"
+    where merchant_id is not null
+),
+
+enriched as (
+    select
+        merchant_id,
+        first_value(merchant_country_raw) over w_complete as merchant_country,
+        first_value(merchant_city_raw) over w_complete as merchant_city,
+        first_value(mcc_raw) over w_complete as mcc,
+        avg(risk_score) over (partition by merchant_id) as avg_risk_score,
+        max(case when is_fraudulent then 1 else 0 end) over (partition by merchant_id) as has_fraud_history,
+        count(*) over (partition by merchant_id) as total_transactions,
+        row_number() over w_rank as rn
+    from source
+    window
+        w_rank as (partition by merchant_id order by sort_ts desc nulls last),
+        w_complete as (
+            partition by merchant_id
+            order by sort_ts desc nulls last
+            rows between unbounded preceding and unbounded following
+        )
+),
+
+mcc_lookup as (
+    select *
+    from (
+        values
+            ('5411', 'Grocery Stores'),
+            ('5814', 'Fast Food Restaurants'),
+            ('5912', 'Drug Stores and Pharmacies'),
+            ('4121', 'Taxicabs and Limousines'),
+            ('7995', 'Gambling Transactions'),
+            ('5541', 'Service Stations'),
+            ('4899', 'Streaming Services'),
+            ('5311', 'Department Stores')
+    ) as l(mcc, mcc_description)
+)
+
+select
+    dense_rank() over (order by enriched.merchant_id) as merchant_key,
+    enriched.merchant_id,
+    enriched.merchant_id as merchant_name,
+    case
+        when enriched.mcc = '5411' then 'Retail'
+        when enriched.mcc = '5814' then 'Food & Beverage'
+        when enriched.mcc = '5912' then 'Healthcare'
+        when enriched.mcc = '4121' then 'Transportation'
+        when enriched.mcc = '7995' then 'Entertainment'
+        when enriched.mcc = '5541' then 'Fuel'
+        when enriched.mcc = '4899' then 'Streaming'
+        when enriched.mcc = '5311' then 'Retail'
+        else 'OTHER'
+    end as merchant_category,
+    enriched.mcc,
+    coalesce(mcc_lookup.mcc_description, 'Unmapped MCC') as mcc_description,
+    enriched.merchant_country,
+    enriched.merchant_city,
+    case
+        when enriched.avg_risk_score >= 80 then 'HIGH'
+        when enriched.avg_risk_score >= 50 then 'MEDIUM'
+        else 'LOW'
+    end as risk_category,
+    (enriched.has_fraud_history > 0) as is_blacklisted,
+    enriched.total_transactions,
+    current_timestamp as created_at,
+    current_timestamp as updated_at
+from enriched
+left join mcc_lookup on enriched.mcc = mcc_lookup.mcc
+where rn = 1
+  );
+  
+[0m14:24:58.288216 [debug] [Thread-2 (]: On model.payments_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_date"} */
+
+  
+    
+
+  create  table "payments_warehouse"."public"."dim_date__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with distinct_dates as (
+    select distinct
+        transaction_date as full_date
+    from "payments_warehouse"."public"."stg_payments_clean"
+    where transaction_date is not null
+)
+
+select
+    cast(to_char(full_date, 'YYYYMMDD') as integer) as date_key,
+    full_date,
+    extract(year from full_date) as year,
+    extract(month from full_date) as month,
+    extract(day from full_date) as day,
+    extract(quarter from full_date) as quarter,
+    extract(isodow from full_date) as day_of_week,
+    to_char(full_date, 'Month') as month_name,
+    to_char(full_date, 'Day') as day_name,
+    case when extract(isodow from full_date) in (6, 7) then true else false end as is_weekend,
+    false as is_holiday,
+    extract(year from full_date) as fiscal_year,
+    extract(quarter from full_date) as fiscal_quarter,
+    current_timestamp as created_at,
+    current_timestamp as updated_at
+from distinct_dates
+  );
+  
+[0m14:24:58.289342 [debug] [Thread-4 (]: SQL status: SELECT 5 in 0.0 seconds
+[0m14:24:58.301599 [debug] [Thread-4 (]: Using postgres connection "model.payments_dbt.dim_currency"
+[0m14:24:58.302502 [debug] [Thread-1 (]: SQL status: SELECT 15 in 0.0 seconds
+[0m14:24:58.305256 [debug] [Thread-4 (]: On model.payments_dbt.dim_currency: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_currency"} */
+alter table "payments_warehouse"."public"."dim_currency" rename to "dim_currency__dbt_backup"
+[0m14:24:58.306277 [debug] [Thread-3 (]: SQL status: SELECT 528 in 0.0 seconds
+[0m14:24:58.307101 [debug] [Thread-2 (]: SQL status: SELECT 3 in 0.0 seconds
+[0m14:24:58.315733 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.dim_merchant"
+[0m14:24:58.336742 [debug] [Thread-1 (]: On model.payments_dbt.dim_merchant: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_merchant"} */
+alter table "payments_warehouse"."public"."dim_merchant" rename to "dim_merchant__dbt_backup"
+[0m14:24:58.325407 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.dim_card"
+[0m14:24:58.334683 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.dim_date"
+[0m14:24:58.319540 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.339085 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.339953 [debug] [Thread-3 (]: On model.payments_dbt.dim_card: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_card"} */
+alter table "payments_warehouse"."public"."dim_card" rename to "dim_card__dbt_backup"
+[0m14:24:58.342022 [debug] [Thread-2 (]: On model.payments_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_date"} */
+alter table "payments_warehouse"."public"."dim_date" rename to "dim_date__dbt_backup"
+[0m14:24:58.351004 [debug] [Thread-4 (]: Using postgres connection "model.payments_dbt.dim_currency"
+[0m14:24:58.373822 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.dim_merchant"
+[0m14:24:58.385217 [debug] [Thread-1 (]: On model.payments_dbt.dim_merchant: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_merchant"} */
+alter table "payments_warehouse"."public"."dim_merchant__dbt_tmp" rename to "dim_merchant"
+[0m14:24:58.381446 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.382893 [debug] [Thread-4 (]: On model.payments_dbt.dim_currency: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_currency"} */
+alter table "payments_warehouse"."public"."dim_currency__dbt_tmp" rename to "dim_currency"
+[0m14:24:58.379000 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.405248 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.dim_card"
+[0m14:24:58.396115 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.dim_date"
+[0m14:24:58.399279 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.389191 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.407590 [debug] [Thread-3 (]: On model.payments_dbt.dim_card: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_card"} */
+alter table "payments_warehouse"."public"."dim_card__dbt_tmp" rename to "dim_card"
+[0m14:24:58.410611 [debug] [Thread-2 (]: On model.payments_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_date"} */
+alter table "payments_warehouse"."public"."dim_date__dbt_tmp" rename to "dim_date"
+[0m14:24:58.422637 [debug] [Thread-4 (]: On model.payments_dbt.dim_currency: COMMIT
+[0m14:24:58.428394 [debug] [Thread-1 (]: On model.payments_dbt.dim_merchant: COMMIT
+[0m14:24:58.431083 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.434485 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.454141 [debug] [Thread-2 (]: On model.payments_dbt.dim_date: COMMIT
+[0m14:24:58.439373 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.dim_merchant"
+[0m14:24:58.446631 [debug] [Thread-3 (]: On model.payments_dbt.dim_card: COMMIT
+[0m14:24:58.436215 [debug] [Thread-4 (]: Using postgres connection "model.payments_dbt.dim_currency"
+[0m14:24:58.457286 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.dim_date"
+[0m14:24:58.459548 [debug] [Thread-1 (]: On model.payments_dbt.dim_merchant: COMMIT
+[0m14:24:58.461506 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.dim_card"
+[0m14:24:58.463476 [debug] [Thread-4 (]: On model.payments_dbt.dim_currency: COMMIT
+[0m14:24:58.465676 [debug] [Thread-2 (]: On model.payments_dbt.dim_date: COMMIT
+[0m14:24:58.469380 [debug] [Thread-3 (]: On model.payments_dbt.dim_card: COMMIT
+[0m14:24:58.470572 [debug] [Thread-1 (]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:58.474144 [debug] [Thread-4 (]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:58.492448 [debug] [Thread-4 (]: Applying DROP to: "payments_warehouse"."public"."dim_currency__dbt_backup"
+[0m14:24:58.484179 [debug] [Thread-3 (]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:58.483088 [debug] [Thread-1 (]: Applying DROP to: "payments_warehouse"."public"."dim_merchant__dbt_backup"
+[0m14:24:58.475572 [debug] [Thread-2 (]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:58.501319 [debug] [Thread-4 (]: Using postgres connection "model.payments_dbt.dim_currency"
+[0m14:24:58.507288 [debug] [Thread-3 (]: Applying DROP to: "payments_warehouse"."public"."dim_card__dbt_backup"
+[0m14:24:58.510520 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.dim_merchant"
+[0m14:24:58.520626 [debug] [Thread-2 (]: Applying DROP to: "payments_warehouse"."public"."dim_date__dbt_backup"
+[0m14:24:58.523006 [debug] [Thread-4 (]: On model.payments_dbt.dim_currency: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_currency"} */
+drop table if exists "payments_warehouse"."public"."dim_currency__dbt_backup" cascade
+[0m14:24:58.527757 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.dim_card"
+[0m14:24:58.531009 [debug] [Thread-1 (]: On model.payments_dbt.dim_merchant: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_merchant"} */
+drop table if exists "payments_warehouse"."public"."dim_merchant__dbt_backup" cascade
+[0m14:24:58.535679 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.dim_date"
+[0m14:24:58.539289 [debug] [Thread-3 (]: On model.payments_dbt.dim_card: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_card"} */
+drop table if exists "payments_warehouse"."public"."dim_card__dbt_backup" cascade
+[0m14:24:58.543233 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.0 seconds
+[0m14:24:58.544204 [debug] [Thread-2 (]: On model.payments_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.dim_date"} */
+drop table if exists "payments_warehouse"."public"."dim_date__dbt_backup" cascade
+[0m14:24:58.545248 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.0 seconds
+[0m14:24:58.550399 [debug] [Thread-4 (]: Timing info for model.payments_dbt.dim_currency (execute): 14:24:58.126699 => 14:24:58.550114
+[0m14:24:58.551073 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.0 seconds
+[0m14:24:58.555781 [debug] [Thread-1 (]: Timing info for model.payments_dbt.dim_merchant (execute): 14:24:58.104443 => 14:24:58.555306
+[0m14:24:58.565295 [debug] [Thread-1 (]: On model.payments_dbt.dim_merchant: Close
+[0m14:24:58.559218 [debug] [Thread-4 (]: On model.payments_dbt.dim_currency: Close
+[0m14:24:58.563208 [debug] [Thread-3 (]: Timing info for model.payments_dbt.dim_card (execute): 14:24:58.184264 => 14:24:58.562783
+[0m14:24:58.574702 [debug] [Thread-3 (]: On model.payments_dbt.dim_card: Close
+[0m14:24:58.577906 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea9135c30>]}
+[0m14:24:58.572367 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea8fea410>]}
+[0m14:24:58.557215 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.0 seconds
+[0m14:24:58.568488 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea9136680>]}
+[0m14:24:58.581323 [info ] [Thread-3 (]: 2 of 8 OK created sql table model public.dim_card .............................. [[32mSELECT 528[0m in 0.58s]
+[0m14:24:58.584041 [info ] [Thread-4 (]: 3 of 8 OK created sql table model public.dim_currency .......................... [[32mSELECT 5[0m in 0.57s]
+[0m14:24:58.588649 [debug] [Thread-2 (]: Timing info for model.payments_dbt.dim_date (execute): 14:24:58.198655 => 14:24:58.588247
+[0m14:24:58.591306 [info ] [Thread-1 (]: 5 of 8 OK created sql table model public.dim_merchant .......................... [[32mSELECT 15[0m in 0.55s]
+[0m14:24:58.594219 [debug] [Thread-3 (]: Finished running node model.payments_dbt.dim_card
+[0m14:24:58.597006 [debug] [Thread-4 (]: Finished running node model.payments_dbt.dim_currency
+[0m14:24:58.599646 [debug] [Thread-2 (]: On model.payments_dbt.dim_date: Close
+[0m14:24:58.611504 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea8feb6d0>]}
+[0m14:24:58.603910 [debug] [Thread-1 (]: Finished running node model.payments_dbt.dim_merchant
+[0m14:24:58.613883 [info ] [Thread-2 (]: 4 of 8 OK created sql table model public.dim_date .............................. [[32mSELECT 3[0m in 0.60s]
+[0m14:24:58.618596 [debug] [Thread-2 (]: Finished running node model.payments_dbt.dim_date
+[0m14:24:58.624557 [debug] [Thread-3 (]: Began running node model.payments_dbt.fact_transactions
+[0m14:24:58.630609 [info ] [Thread-3 (]: 6 of 8 START sql table model public.fact_transactions .......................... [RUN]
+[0m14:24:58.633289 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.payments_dbt.dim_card, now model.payments_dbt.fact_transactions)
+[0m14:24:58.635830 [debug] [Thread-3 (]: Began compiling node model.payments_dbt.fact_transactions
+[0m14:24:58.655933 [debug] [Thread-3 (]: Writing injected SQL for node "model.payments_dbt.fact_transactions"
+[0m14:24:58.671044 [debug] [Thread-3 (]: Timing info for model.payments_dbt.fact_transactions (compile): 14:24:58.639767 => 14:24:58.670311
+[0m14:24:58.674315 [debug] [Thread-3 (]: Began executing node model.payments_dbt.fact_transactions
+[0m14:24:58.689614 [debug] [Thread-3 (]: Writing runtime sql for node "model.payments_dbt.fact_transactions"
+[0m14:24:58.717568 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.fact_transactions"
+[0m14:24:58.720072 [debug] [Thread-3 (]: On model.payments_dbt.fact_transactions: BEGIN
+[0m14:24:58.724690 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:24:58.737976 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:58.740426 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.fact_transactions"
+[0m14:24:58.742831 [debug] [Thread-3 (]: On model.payments_dbt.fact_transactions: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_transactions"} */
+
+  
+    
+
+  create  table "payments_warehouse"."public"."fact_transactions__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with base as (
+    select *
+    from "payments_warehouse"."public"."stg_payments_clean"
+),
+
+joined as (
+    select
+        base.transaction_id,
+        base.event_ts,
+        base.transaction_date,
+        base.processing_date,
+        base.processed_at,
+        base.amount,
+        base.currency,
+        base.mcc,
+        base.channel,
+        base.auth_result,
+        base.location,
+        base.merchant_country,
+        base.merchant_city,
+        base.risk_score,
+        base.risk_level,
+        base.is_fraudulent,
+        base.fraud_flags,
+        base.velocity_count,
+        base.decline_rate,
+        base.bronze_batch_id,
+        d.date_key,
+        c.card_key,
+        m.merchant_key,
+        cur.currency_key
+    from base
+    left join "payments_warehouse"."public"."dim_date" d on base.transaction_date = d.full_date
+    left join "payments_warehouse"."public"."dim_card" c on base.card_hash = c.card_hash
+    left join "payments_warehouse"."public"."dim_merchant" m on base.merchant_id = m.merchant_id
+    left join "payments_warehouse"."public"."dim_currency" cur on upper(base.currency) = cur.currency_code
+)
+
+select
+    dense_rank() over (order by transaction_id) as transaction_key,
+    transaction_id,
+    coalesce(date_key, 0) as date_key,
+    coalesce(card_key, 0) as card_key,
+    coalesce(merchant_key, 0) as merchant_key,
+    coalesce(currency_key, 0) as currency_key,
+    event_ts,
+    transaction_date,
+    processing_date,
+    processed_at,
+    amount as amount_original,
+    amount as amount_usd,
+    1.0::numeric as exchange_rate,
+    channel,
+    auth_result,
+    mcc,
+    location,
+    merchant_country,
+    merchant_city,
+    risk_score,
+    risk_level,
+    is_fraudulent,
+    fraud_flags,
+    velocity_count,
+    decline_rate,
+    bronze_batch_id,
+    current_timestamp as created_at,
+    current_timestamp as updated_at
+from joined
+  );
+  
+[0m14:24:58.767549 [debug] [Thread-3 (]: SQL status: SELECT 543 in 0.0 seconds
+[0m14:24:58.777438 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.fact_transactions"
+[0m14:24:58.779457 [debug] [Thread-3 (]: On model.payments_dbt.fact_transactions: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_transactions"} */
+alter table "payments_warehouse"."public"."fact_transactions" rename to "fact_transactions__dbt_backup"
+[0m14:24:58.783530 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.794625 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.fact_transactions"
+[0m14:24:58.796989 [debug] [Thread-3 (]: On model.payments_dbt.fact_transactions: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_transactions"} */
+alter table "payments_warehouse"."public"."fact_transactions__dbt_tmp" rename to "fact_transactions"
+[0m14:24:58.799659 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:58.808248 [debug] [Thread-3 (]: On model.payments_dbt.fact_transactions: COMMIT
+[0m14:24:58.810471 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.fact_transactions"
+[0m14:24:58.813166 [debug] [Thread-3 (]: On model.payments_dbt.fact_transactions: COMMIT
+[0m14:24:58.818440 [debug] [Thread-3 (]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:58.826350 [debug] [Thread-3 (]: Applying DROP to: "payments_warehouse"."public"."fact_transactions__dbt_backup"
+[0m14:24:58.829887 [debug] [Thread-3 (]: Using postgres connection "model.payments_dbt.fact_transactions"
+[0m14:24:58.832601 [debug] [Thread-3 (]: On model.payments_dbt.fact_transactions: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_transactions"} */
+drop table if exists "payments_warehouse"."public"."fact_transactions__dbt_backup" cascade
+[0m14:24:58.840367 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.0 seconds
+[0m14:24:58.844403 [debug] [Thread-3 (]: Timing info for model.payments_dbt.fact_transactions (execute): 14:24:58.675674 => 14:24:58.844070
+[0m14:24:58.847018 [debug] [Thread-3 (]: On model.payments_dbt.fact_transactions: Close
+[0m14:24:58.850687 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea90ac0d0>]}
+[0m14:24:58.856479 [info ] [Thread-3 (]: 6 of 8 OK created sql table model public.fact_transactions ..................... [[32mSELECT 543[0m in 0.22s]
+[0m14:24:58.860598 [debug] [Thread-3 (]: Finished running node model.payments_dbt.fact_transactions
+[0m14:24:58.864308 [debug] [Thread-1 (]: Began running node model.payments_dbt.fact_fraud_signals
+[0m14:24:58.865401 [debug] [Thread-2 (]: Began running node model.payments_dbt.fact_settlement_daily
+[0m14:24:58.868776 [info ] [Thread-1 (]: 7 of 8 START sql table model public.fact_fraud_signals ......................... [RUN]
+[0m14:24:58.874341 [info ] [Thread-2 (]: 8 of 8 START sql table model public.fact_settlement_daily ...................... [RUN]
+[0m14:24:58.878329 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.payments_dbt.dim_merchant, now model.payments_dbt.fact_fraud_signals)
+[0m14:24:58.880958 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.payments_dbt.dim_date, now model.payments_dbt.fact_settlement_daily)
+[0m14:24:58.883113 [debug] [Thread-1 (]: Began compiling node model.payments_dbt.fact_fraud_signals
+[0m14:24:58.886753 [debug] [Thread-2 (]: Began compiling node model.payments_dbt.fact_settlement_daily
+[0m14:24:58.896127 [debug] [Thread-1 (]: Writing injected SQL for node "model.payments_dbt.fact_fraud_signals"
+[0m14:24:58.903516 [debug] [Thread-2 (]: Writing injected SQL for node "model.payments_dbt.fact_settlement_daily"
+[0m14:24:58.915178 [debug] [Thread-1 (]: Timing info for model.payments_dbt.fact_fraud_signals (compile): 14:24:58.888886 => 14:24:58.914372
+[0m14:24:58.924817 [debug] [Thread-1 (]: Began executing node model.payments_dbt.fact_fraud_signals
+[0m14:24:58.926589 [debug] [Thread-2 (]: Timing info for model.payments_dbt.fact_settlement_daily (compile): 14:24:58.898120 => 14:24:58.925813
+[0m14:24:58.941950 [debug] [Thread-1 (]: Writing runtime sql for node "model.payments_dbt.fact_fraud_signals"
+[0m14:24:58.943416 [debug] [Thread-2 (]: Began executing node model.payments_dbt.fact_settlement_daily
+[0m14:24:59.059011 [debug] [Thread-2 (]: Writing runtime sql for node "model.payments_dbt.fact_settlement_daily"
+[0m14:24:59.061837 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.fact_fraud_signals"
+[0m14:24:59.064028 [debug] [Thread-1 (]: On model.payments_dbt.fact_fraud_signals: BEGIN
+[0m14:24:59.066584 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:24:59.076942 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.fact_settlement_daily"
+[0m14:24:59.077691 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:59.079555 [debug] [Thread-2 (]: On model.payments_dbt.fact_settlement_daily: BEGIN
+[0m14:24:59.085409 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:24:59.082181 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.fact_fraud_signals"
+[0m14:24:59.090862 [debug] [Thread-1 (]: On model.payments_dbt.fact_fraud_signals: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_fraud_signals"} */
+
+  
+    
+
+  create  table "payments_warehouse"."public"."fact_fraud_signals__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    ft.transaction_id,
+    ft.transaction_key,
+    ft.date_key,
+    ft.card_key,
+    ft.merchant_key,
+    ft.currency_key,
+    ft.event_ts,
+    ft.amount_usd,
+    ft.channel,
+    ft.auth_result,
+    ft.risk_score,
+    ft.risk_level,
+    ft.is_fraudulent,
+    ft.fraud_flags,
+    ft.velocity_count,
+    ft.decline_rate,
+    ft.bronze_batch_id,
+    current_timestamp as created_at
+from "payments_warehouse"."public"."fact_transactions" ft
+where ft.is_fraudulent = true
+  );
+  
+[0m14:24:59.096232 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:59.099192 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.fact_settlement_daily"
+[0m14:24:59.101368 [debug] [Thread-2 (]: On model.payments_dbt.fact_settlement_daily: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_settlement_daily"} */
+
+  
+    
+
+  create  table "payments_warehouse"."public"."fact_settlement_daily__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with transactions as (
+    select
+        ft.date_key,
+        ft.merchant_key,
+        ft.currency_key,
+        ft.amount_usd,
+        ft.auth_result,
+        ft.is_fraudulent
+    from "payments_warehouse"."public"."fact_transactions" ft
+),
+
+aggregated as (
+    select
+        date_key,
+        merchant_key,
+        currency_key,
+        count(*) as total_transactions,
+        sum(amount_usd) as total_amount_usd,
+        sum(case when auth_result = 'APPROVED' then 1 else 0 end) as approved_transactions,
+        sum(case when auth_result = 'DECLINED' then 1 else 0 end) as declined_transactions,
+        sum(case when is_fraudulent then 1 else 0 end) as fraudulent_transactions,
+        avg(amount_usd) as avg_transaction_amount
+    from transactions
+    group by date_key, merchant_key, currency_key
+)
+
+select
+    aggregated.date_key,
+    aggregated.merchant_key,
+    aggregated.currency_key,
+    aggregated.total_transactions,
+    aggregated.total_amount_usd,
+    aggregated.total_amount_usd as total_amount,
+    round((aggregated.total_amount_usd * 0.025) + (aggregated.total_transactions * 0.30), 2) as total_fees,
+    round(
+        aggregated.total_amount_usd - ((aggregated.total_amount_usd * 0.025) + (aggregated.total_transactions * 0.30)),
+        2
+    ) as net_settlement_amount,
+    aggregated.approved_transactions,
+    aggregated.declined_transactions,
+    aggregated.fraudulent_transactions,
+    aggregated.avg_transaction_amount,
+    round(
+        case
+            when aggregated.total_transactions > 0
+                then aggregated.approved_transactions::numeric / aggregated.total_transactions * 100
+            else 0
+        end,
+        2
+    ) as success_rate_percent,
+    current_timestamp as created_at
+from aggregated
+  );
+  
+[0m14:24:59.106697 [debug] [Thread-1 (]: SQL status: SELECT 35 in 0.0 seconds
+[0m14:24:59.116024 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.fact_fraud_signals"
+[0m14:24:59.117842 [debug] [Thread-2 (]: SQL status: SELECT 127 in 0.0 seconds
+[0m14:24:59.118995 [debug] [Thread-1 (]: On model.payments_dbt.fact_fraud_signals: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_fraud_signals"} */
+alter table "payments_warehouse"."public"."fact_fraud_signals" rename to "fact_fraud_signals__dbt_backup"
+[0m14:24:59.128552 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.fact_settlement_daily"
+[0m14:24:59.131976 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:59.133530 [debug] [Thread-2 (]: On model.payments_dbt.fact_settlement_daily: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_settlement_daily"} */
+alter table "payments_warehouse"."public"."fact_settlement_daily" rename to "fact_settlement_daily__dbt_backup"
+[0m14:24:59.141711 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.fact_fraud_signals"
+[0m14:24:59.144368 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:59.146394 [debug] [Thread-1 (]: On model.payments_dbt.fact_fraud_signals: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_fraud_signals"} */
+alter table "payments_warehouse"."public"."fact_fraud_signals__dbt_tmp" rename to "fact_fraud_signals"
+[0m14:24:59.152447 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.fact_settlement_daily"
+[0m14:24:59.155471 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:59.157129 [debug] [Thread-2 (]: On model.payments_dbt.fact_settlement_daily: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_settlement_daily"} */
+alter table "payments_warehouse"."public"."fact_settlement_daily__dbt_tmp" rename to "fact_settlement_daily"
+[0m14:24:59.163896 [debug] [Thread-1 (]: On model.payments_dbt.fact_fraud_signals: COMMIT
+[0m14:24:59.168555 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.0 seconds
+[0m14:24:59.171276 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.fact_fraud_signals"
+[0m14:24:59.178279 [debug] [Thread-2 (]: On model.payments_dbt.fact_settlement_daily: COMMIT
+[0m14:24:59.180571 [debug] [Thread-1 (]: On model.payments_dbt.fact_fraud_signals: COMMIT
+[0m14:24:59.183190 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.fact_settlement_daily"
+[0m14:24:59.187223 [debug] [Thread-2 (]: On model.payments_dbt.fact_settlement_daily: COMMIT
+[0m14:24:59.188197 [debug] [Thread-1 (]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:59.197651 [debug] [Thread-2 (]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:59.196151 [debug] [Thread-1 (]: Applying DROP to: "payments_warehouse"."public"."fact_fraud_signals__dbt_backup"
+[0m14:24:59.207761 [debug] [Thread-2 (]: Applying DROP to: "payments_warehouse"."public"."fact_settlement_daily__dbt_backup"
+[0m14:24:59.210819 [debug] [Thread-1 (]: Using postgres connection "model.payments_dbt.fact_fraud_signals"
+[0m14:24:59.215426 [debug] [Thread-2 (]: Using postgres connection "model.payments_dbt.fact_settlement_daily"
+[0m14:24:59.218064 [debug] [Thread-1 (]: On model.payments_dbt.fact_fraud_signals: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_fraud_signals"} */
+drop table if exists "payments_warehouse"."public"."fact_fraud_signals__dbt_backup" cascade
+[0m14:24:59.220489 [debug] [Thread-2 (]: On model.payments_dbt.fact_settlement_daily: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "model.payments_dbt.fact_settlement_daily"} */
+drop table if exists "payments_warehouse"."public"."fact_settlement_daily__dbt_backup" cascade
+[0m14:24:59.226022 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.0 seconds
+[0m14:24:59.230598 [debug] [Thread-1 (]: Timing info for model.payments_dbt.fact_fraud_signals (execute): 14:24:58.928156 => 14:24:59.230171
+[0m14:24:59.231631 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.0 seconds
+[0m14:24:59.233550 [debug] [Thread-1 (]: On model.payments_dbt.fact_fraud_signals: Close
+[0m14:24:59.238924 [debug] [Thread-2 (]: Timing info for model.payments_dbt.fact_settlement_daily (execute): 14:24:58.948432 => 14:24:59.238510
+[0m14:24:59.242760 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea9059270>]}
+[0m14:24:59.245979 [debug] [Thread-2 (]: On model.payments_dbt.fact_settlement_daily: Close
+[0m14:24:59.248809 [info ] [Thread-1 (]: 7 of 8 OK created sql table model public.fact_fraud_signals .................... [[32mSELECT 35[0m in 0.37s]
+[0m14:24:59.257158 [debug] [Thread-1 (]: Finished running node model.payments_dbt.fact_fraud_signals
+[0m14:24:59.253681 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '46b1bb7d-b701-4c8b-a752-8b8927deff3a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea8701ed0>]}
+[0m14:24:59.269599 [info ] [Thread-2 (]: 8 of 8 OK created sql table model public.fact_settlement_daily ................. [[32mSELECT 127[0m in 0.37s]
+[0m14:24:59.273496 [debug] [Thread-2 (]: Finished running node model.payments_dbt.fact_settlement_daily
+[0m14:24:59.280490 [debug] [MainThread]: Using postgres connection "master"
+[0m14:24:59.283135 [debug] [MainThread]: On master: BEGIN
+[0m14:24:59.286412 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:24:59.295734 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m14:24:59.297946 [debug] [MainThread]: On master: COMMIT
+[0m14:24:59.300054 [debug] [MainThread]: Using postgres connection "master"
+[0m14:24:59.302467 [debug] [MainThread]: On master: COMMIT
+[0m14:24:59.306481 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m14:24:59.310212 [debug] [MainThread]: On master: Close
+[0m14:24:59.313328 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:24:59.315704 [debug] [MainThread]: Connection 'model.payments_dbt.fact_fraud_signals' was properly closed.
+[0m14:24:59.317967 [debug] [MainThread]: Connection 'model.payments_dbt.fact_transactions' was properly closed.
+[0m14:24:59.322408 [debug] [MainThread]: Connection 'model.payments_dbt.dim_currency' was properly closed.
+[0m14:24:59.324371 [debug] [MainThread]: Connection 'model.payments_dbt.fact_settlement_daily' was properly closed.
+[0m14:24:59.328313 [info ] [MainThread]: 
+[0m14:24:59.331170 [info ] [MainThread]: Finished running 1 view model, 7 table models in 0 hours 0 minutes and 1.77 seconds (1.77s).
+[0m14:24:59.338078 [debug] [MainThread]: Command end result
+[0m14:24:59.393513 [info ] [MainThread]: 
+[0m14:24:59.399821 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:24:59.402842 [info ] [MainThread]: 
+[0m14:24:59.408709 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=0 SKIP=0 TOTAL=8
+[0m14:24:59.412000 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 3.6574755, "process_user_time": 6.715901, "process_kernel_time": 0.908782, "process_mem_max_rss": "132624", "process_in_blocks": "13872", "process_out_blocks": "0"}
+[0m14:24:59.419697 [debug] [MainThread]: Command `dbt run` succeeded at 14:24:59.419253 after 3.67 seconds
+[0m14:24:59.422550 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ead9284c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea86efe20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8ea94c7d90>]}
+[0m14:24:59.424750 [debug] [MainThread]: Flushing usage events
+[0m14:25:14.919809 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda21ba44c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1f1c7d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1f1c4e20>]}
+
+
+============================== 14:25:14.932784 | 0d5540e3-003c-4242-9558-fe16974183a3 ==============================
+[0m14:25:14.932784 [info ] [MainThread]: Running with dbt=1.7.0
+[0m14:25:14.936971 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': '/opt/dbt_project/logs', 'version_check': 'True', 'profiles_dir': '/opt/dbt_project', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt test --target dev', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m14:25:15.356890 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0d5540e3-003c-4242-9558-fe16974183a3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1efcb760>]}
+[0m14:25:15.560867 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0d5540e3-003c-4242-9558-fe16974183a3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1f198f10>]}
+[0m14:25:15.563542 [info ] [MainThread]: Registered adapter: postgres=1.7.0
+[0m14:25:15.595583 [debug] [MainThread]: checksum: c933ecf7a8cdc489e46cf41d9f0da8a1de1644621980c96c321d021908177cd6, vars: {}, profile: , target: dev, version: 1.7.0
+[0m14:25:15.973720 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:25:15.976060 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:25:15.979645 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- seeds
+[0m14:25:15.993151 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0d5540e3-003c-4242-9558-fe16974183a3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1d4fc0d0>]}
+[0m14:25:16.057559 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0d5540e3-003c-4242-9558-fe16974183a3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1d5e1210>]}
+[0m14:25:16.060258 [info ] [MainThread]: Found 8 models, 28 tests, 1 source, 0 exposures, 0 metrics, 401 macros, 0 groups, 0 semantic models
+[0m14:25:16.064658 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0d5540e3-003c-4242-9558-fe16974183a3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1d5e0be0>]}
+[0m14:25:16.073433 [info ] [MainThread]: 
+[0m14:25:16.076623 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m14:25:16.081692 [debug] [ThreadPool]: Acquiring new postgres connection 'list_payments_warehouse_public'
+[0m14:25:16.102672 [debug] [ThreadPool]: Using postgres connection "list_payments_warehouse_public"
+[0m14:25:16.104982 [debug] [ThreadPool]: On list_payments_warehouse_public: BEGIN
+[0m14:25:16.108208 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:25:16.118729 [debug] [ThreadPool]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.120584 [debug] [ThreadPool]: Using postgres connection "list_payments_warehouse_public"
+[0m14:25:16.122560 [debug] [ThreadPool]: On list_payments_warehouse_public: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "connection_name": "list_payments_warehouse_public"} */
+select
+      'payments_warehouse' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'payments_warehouse' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'payments_warehouse' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m14:25:16.128534 [debug] [ThreadPool]: SQL status: SELECT 52 in 0.0 seconds
+[0m14:25:16.133790 [debug] [ThreadPool]: On list_payments_warehouse_public: ROLLBACK
+[0m14:25:16.136372 [debug] [ThreadPool]: On list_payments_warehouse_public: Close
+[0m14:25:16.164697 [debug] [MainThread]: Using postgres connection "master"
+[0m14:25:16.167515 [debug] [MainThread]: On master: BEGIN
+[0m14:25:16.170007 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:25:16.178105 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.179999 [debug] [MainThread]: Using postgres connection "master"
+[0m14:25:16.181827 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m14:25:16.218597 [debug] [MainThread]: SQL status: SELECT 2 in 0.0 seconds
+[0m14:25:16.224440 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0d5540e3-003c-4242-9558-fe16974183a3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1d680d60>]}
+[0m14:25:16.227164 [debug] [MainThread]: On master: ROLLBACK
+[0m14:25:16.230520 [debug] [MainThread]: Using postgres connection "master"
+[0m14:25:16.232991 [debug] [MainThread]: On master: BEGIN
+[0m14:25:16.235448 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.237941 [debug] [MainThread]: On master: COMMIT
+[0m14:25:16.239968 [debug] [MainThread]: Using postgres connection "master"
+[0m14:25:16.241629 [debug] [MainThread]: On master: COMMIT
+[0m14:25:16.243481 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m14:25:16.245800 [debug] [MainThread]: On master: Close
+[0m14:25:16.250527 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m14:25:16.254118 [info ] [MainThread]: 
+[0m14:25:16.273253 [debug] [Thread-1 (]: Began running node test.payments_dbt.dim_currency_valid_codes
+[0m14:25:16.276333 [debug] [Thread-2 (]: Began running node test.payments_dbt.fact_transactions_amounts_positive
+[0m14:25:16.277579 [debug] [Thread-3 (]: Began running node test.payments_dbt.fact_transactions_high_amount_flagged
+[0m14:25:16.280700 [debug] [Thread-4 (]: Began running node test.payments_dbt.fact_transactions_not_null_transaction_key
+[0m14:25:16.282050 [info ] [Thread-1 (]: 1 of 28 START test dim_currency_valid_codes .................................... [RUN]
+[0m14:25:16.286927 [info ] [Thread-2 (]: 2 of 28 START test fact_transactions_amounts_positive .......................... [RUN]
+[0m14:25:16.291199 [info ] [Thread-3 (]: 3 of 28 START test fact_transactions_high_amount_flagged ....................... [RUN]
+[0m14:25:16.294821 [info ] [Thread-4 (]: 4 of 28 START test fact_transactions_not_null_transaction_key .................. [RUN]
+[0m14:25:16.310597 [debug] [Thread-4 (]: Acquiring new postgres connection 'test.payments_dbt.fact_transactions_not_null_transaction_key'
+[0m14:25:16.303479 [debug] [Thread-2 (]: Acquiring new postgres connection 'test.payments_dbt.fact_transactions_amounts_positive'
+[0m14:25:16.315675 [debug] [Thread-2 (]: Began compiling node test.payments_dbt.fact_transactions_amounts_positive
+[0m14:25:16.300279 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_payments_warehouse_public, now test.payments_dbt.dim_currency_valid_codes)
+[0m14:25:16.313110 [debug] [Thread-4 (]: Began compiling node test.payments_dbt.fact_transactions_not_null_transaction_key
+[0m14:25:16.307231 [debug] [Thread-3 (]: Acquiring new postgres connection 'test.payments_dbt.fact_transactions_high_amount_flagged'
+[0m14:25:16.330805 [debug] [Thread-1 (]: Began compiling node test.payments_dbt.dim_currency_valid_codes
+[0m14:25:16.336801 [debug] [Thread-2 (]: Writing injected SQL for node "test.payments_dbt.fact_transactions_amounts_positive"
+[0m14:25:16.343231 [debug] [Thread-4 (]: Writing injected SQL for node "test.payments_dbt.fact_transactions_not_null_transaction_key"
+[0m14:25:16.346755 [debug] [Thread-3 (]: Began compiling node test.payments_dbt.fact_transactions_high_amount_flagged
+[0m14:25:16.354131 [debug] [Thread-1 (]: Writing injected SQL for node "test.payments_dbt.dim_currency_valid_codes"
+[0m14:25:16.363537 [debug] [Thread-3 (]: Writing injected SQL for node "test.payments_dbt.fact_transactions_high_amount_flagged"
+[0m14:25:16.377474 [debug] [Thread-4 (]: Timing info for test.payments_dbt.fact_transactions_not_null_transaction_key (compile): 14:25:16.338511 => 14:25:16.376583
+[0m14:25:16.380080 [debug] [Thread-2 (]: Timing info for test.payments_dbt.fact_transactions_amounts_positive (compile): 14:25:16.317899 => 14:25:16.379321
+[0m14:25:16.381327 [debug] [Thread-3 (]: Timing info for test.payments_dbt.fact_transactions_high_amount_flagged (compile): 14:25:16.358432 => 14:25:16.380814
+[0m14:25:16.384237 [debug] [Thread-4 (]: Began executing node test.payments_dbt.fact_transactions_not_null_transaction_key
+[0m14:25:16.385910 [debug] [Thread-1 (]: Timing info for test.payments_dbt.dim_currency_valid_codes (compile): 14:25:16.348929 => 14:25:16.385214
+[0m14:25:16.391763 [debug] [Thread-2 (]: Began executing node test.payments_dbt.fact_transactions_amounts_positive
+[0m14:25:16.397348 [debug] [Thread-3 (]: Began executing node test.payments_dbt.fact_transactions_high_amount_flagged
+[0m14:25:16.426042 [debug] [Thread-1 (]: Began executing node test.payments_dbt.dim_currency_valid_codes
+[0m14:25:16.432296 [debug] [Thread-4 (]: Writing runtime sql for node "test.payments_dbt.fact_transactions_not_null_transaction_key"
+[0m14:25:16.438400 [debug] [Thread-2 (]: Writing runtime sql for node "test.payments_dbt.fact_transactions_amounts_positive"
+[0m14:25:16.448162 [debug] [Thread-3 (]: Writing runtime sql for node "test.payments_dbt.fact_transactions_high_amount_flagged"
+[0m14:25:16.454045 [debug] [Thread-1 (]: Writing runtime sql for node "test.payments_dbt.dim_currency_valid_codes"
+[0m14:25:16.464625 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.fact_transactions_high_amount_flagged"
+[0m14:25:16.466721 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.fact_transactions_not_null_transaction_key"
+[0m14:25:16.469217 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.fact_transactions_amounts_positive"
+[0m14:25:16.470291 [debug] [Thread-3 (]: On test.payments_dbt.fact_transactions_high_amount_flagged: BEGIN
+[0m14:25:16.473544 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.dim_currency_valid_codes"
+[0m14:25:16.474714 [debug] [Thread-4 (]: On test.payments_dbt.fact_transactions_not_null_transaction_key: BEGIN
+[0m14:25:16.478437 [debug] [Thread-2 (]: On test.payments_dbt.fact_transactions_amounts_positive: BEGIN
+[0m14:25:16.485977 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m14:25:16.488738 [debug] [Thread-1 (]: On test.payments_dbt.dim_currency_valid_codes: BEGIN
+[0m14:25:16.491503 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m14:25:16.494052 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:25:16.498698 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:25:16.505317 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.507020 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.508850 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.fact_transactions_high_amount_flagged"
+[0m14:25:16.510093 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.511373 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.fact_transactions_not_null_transaction_key"
+[0m14:25:16.519651 [debug] [Thread-4 (]: On test.payments_dbt.fact_transactions_not_null_transaction_key: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.fact_transactions_not_null_transaction_key"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      -- Ensure transaction_key is populated
+select transaction_key
+from "payments_warehouse"."public"."fact_transactions"
+where transaction_key is null
+      
+    ) dbt_internal_test
+[0m14:25:16.515001 [debug] [Thread-3 (]: On test.payments_dbt.fact_transactions_high_amount_flagged: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.fact_transactions_high_amount_flagged"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      -- Custom test for high-value transactions that should be flagged
+select ft.transaction_key, ft.amount_usd, dm.merchant_id, ft.risk_score
+from "payments_warehouse"."public"."fact_transactions" ft
+join "payments_warehouse"."public"."dim_merchant" dm on ft.merchant_key = dm.merchant_key
+where ft.amount_usd > 10000
+  and ft.risk_score < 50
+      
+    ) dbt_internal_test
+[0m14:25:16.517569 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.fact_transactions_amounts_positive"
+[0m14:25:16.513953 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.523536 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:16.525754 [debug] [Thread-2 (]: On test.payments_dbt.fact_transactions_amounts_positive: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.fact_transactions_amounts_positive"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      -- Test amounts are non-negative
+select transaction_key, amount_usd, amount_original
+from "payments_warehouse"."public"."fact_transactions"
+where amount_usd < 0 or amount_original < 0
+      
+    ) dbt_internal_test
+[0m14:25:16.528026 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:16.529718 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.dim_currency_valid_codes"
+[0m14:25:16.533962 [debug] [Thread-4 (]: Timing info for test.payments_dbt.fact_transactions_not_null_transaction_key (execute): 14:25:16.400277 => 14:25:16.533436
+[0m14:25:16.539480 [debug] [Thread-3 (]: Timing info for test.payments_dbt.fact_transactions_high_amount_flagged (execute): 14:25:16.440332 => 14:25:16.539048
+[0m14:25:16.540252 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:16.542960 [debug] [Thread-1 (]: On test.payments_dbt.dim_currency_valid_codes: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.dim_currency_valid_codes"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      -- Test currency codes are valid (3 characters)
+SELECT currency_code, COUNT(*) as invalid_count
+FROM "payments_warehouse"."public"."dim_currency"
+WHERE LENGTH(currency_code) != 3 OR currency_code !~ '^[A-Z]{3}$'
+GROUP BY currency_code
+HAVING COUNT(*) > 0
+      
+    ) dbt_internal_test
+[0m14:25:16.545873 [debug] [Thread-4 (]: On test.payments_dbt.fact_transactions_not_null_transaction_key: ROLLBACK
+[0m14:25:16.548834 [debug] [Thread-3 (]: On test.payments_dbt.fact_transactions_high_amount_flagged: ROLLBACK
+[0m14:25:16.553100 [debug] [Thread-2 (]: Timing info for test.payments_dbt.fact_transactions_amounts_positive (execute): 14:25:16.433953 => 14:25:16.552522
+[0m14:25:16.556652 [debug] [Thread-4 (]: On test.payments_dbt.fact_transactions_not_null_transaction_key: Close
+[0m14:25:16.558063 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:16.560084 [debug] [Thread-3 (]: On test.payments_dbt.fact_transactions_high_amount_flagged: Close
+[0m14:25:16.562028 [debug] [Thread-2 (]: On test.payments_dbt.fact_transactions_amounts_positive: ROLLBACK
+[0m14:25:16.565394 [info ] [Thread-4 (]: 4 of 28 PASS fact_transactions_not_null_transaction_key ........................ [[32mPASS[0m in 0.26s]
+[0m14:25:16.570959 [debug] [Thread-1 (]: Timing info for test.payments_dbt.dim_currency_valid_codes (execute): 14:25:16.448664 => 14:25:16.570237
+[0m14:25:16.574229 [info ] [Thread-3 (]: 3 of 28 PASS fact_transactions_high_amount_flagged ............................. [[32mPASS[0m in 0.27s]
+[0m14:25:16.576451 [debug] [Thread-2 (]: On test.payments_dbt.fact_transactions_amounts_positive: Close
+[0m14:25:16.578871 [debug] [Thread-4 (]: Finished running node test.payments_dbt.fact_transactions_not_null_transaction_key
+[0m14:25:16.581198 [debug] [Thread-1 (]: On test.payments_dbt.dim_currency_valid_codes: ROLLBACK
+[0m14:25:16.585546 [debug] [Thread-3 (]: Finished running node test.payments_dbt.fact_transactions_high_amount_flagged
+[0m14:25:16.599439 [debug] [Thread-3 (]: Began running node test.payments_dbt.not_null_dim_card_card_hash.2f745bf499
+[0m14:25:16.602866 [info ] [Thread-3 (]: 6 of 28 START test not_null_dim_card_card_hash ................................. [RUN]
+[0m14:25:16.597568 [debug] [Thread-1 (]: On test.payments_dbt.dim_currency_valid_codes: Close
+[0m14:25:16.590969 [info ] [Thread-2 (]: 2 of 28 PASS fact_transactions_amounts_positive ................................ [[32mPASS[0m in 0.29s]
+[0m14:25:16.593527 [debug] [Thread-4 (]: Began running node test.payments_dbt.fact_transactions_valid_merchant_keys
+[0m14:25:16.617085 [info ] [Thread-4 (]: 5 of 28 START test fact_transactions_valid_merchant_keys ....................... [RUN]
+[0m14:25:16.609808 [info ] [Thread-1 (]: 1 of 28 PASS dim_currency_valid_codes .......................................... [[32mPASS[0m in 0.31s]
+[0m14:25:16.623122 [debug] [Thread-1 (]: Finished running node test.payments_dbt.dim_currency_valid_codes
+[0m14:25:16.606259 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.payments_dbt.fact_transactions_high_amount_flagged, now test.payments_dbt.not_null_dim_card_card_hash.2f745bf499)
+[0m14:25:16.620135 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.payments_dbt.fact_transactions_not_null_transaction_key, now test.payments_dbt.fact_transactions_valid_merchant_keys)
+[0m14:25:16.613352 [debug] [Thread-2 (]: Finished running node test.payments_dbt.fact_transactions_amounts_positive
+[0m14:25:16.625975 [debug] [Thread-1 (]: Began running node test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7
+[0m14:25:16.629941 [debug] [Thread-3 (]: Began compiling node test.payments_dbt.not_null_dim_card_card_hash.2f745bf499
+[0m14:25:16.634920 [debug] [Thread-4 (]: Began compiling node test.payments_dbt.fact_transactions_valid_merchant_keys
+[0m14:25:16.639572 [debug] [Thread-2 (]: Began running node test.payments_dbt.not_null_dim_currency_currency_code.adc200788f
+[0m14:25:16.642674 [info ] [Thread-1 (]: 7 of 28 START test not_null_dim_card_card_key .................................. [RUN]
+[0m14:25:16.684541 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.payments_dbt.dim_currency_valid_codes, now test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7)
+[0m14:25:16.678642 [debug] [Thread-4 (]: Writing injected SQL for node "test.payments_dbt.fact_transactions_valid_merchant_keys"
+[0m14:25:16.680912 [info ] [Thread-2 (]: 8 of 28 START test not_null_dim_currency_currency_code ......................... [RUN]
+[0m14:25:16.670432 [debug] [Thread-3 (]: Writing injected SQL for node "test.payments_dbt.not_null_dim_card_card_hash.2f745bf499"
+[0m14:25:16.689810 [debug] [Thread-1 (]: Began compiling node test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7
+[0m14:25:16.695497 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.payments_dbt.fact_transactions_amounts_positive, now test.payments_dbt.not_null_dim_currency_currency_code.adc200788f)
+[0m14:25:16.711743 [debug] [Thread-1 (]: Writing injected SQL for node "test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7"
+[0m14:25:16.713999 [debug] [Thread-2 (]: Began compiling node test.payments_dbt.not_null_dim_currency_currency_code.adc200788f
+[0m14:25:16.715503 [debug] [Thread-4 (]: Timing info for test.payments_dbt.fact_transactions_valid_merchant_keys (compile): 14:25:16.671520 => 14:25:16.714857
+[0m14:25:16.717403 [debug] [Thread-3 (]: Timing info for test.payments_dbt.not_null_dim_card_card_hash.2f745bf499 (compile): 14:25:16.644739 => 14:25:16.716747
+[0m14:25:16.732650 [debug] [Thread-2 (]: Writing injected SQL for node "test.payments_dbt.not_null_dim_currency_currency_code.adc200788f"
+[0m14:25:16.735175 [debug] [Thread-4 (]: Began executing node test.payments_dbt.fact_transactions_valid_merchant_keys
+[0m14:25:16.737581 [debug] [Thread-3 (]: Began executing node test.payments_dbt.not_null_dim_card_card_hash.2f745bf499
+[0m14:25:16.745477 [debug] [Thread-4 (]: Writing runtime sql for node "test.payments_dbt.fact_transactions_valid_merchant_keys"
+[0m14:25:16.747780 [debug] [Thread-1 (]: Timing info for test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7 (compile): 14:25:16.700262 => 14:25:16.747152
+[0m14:25:16.754671 [debug] [Thread-3 (]: Writing runtime sql for node "test.payments_dbt.not_null_dim_card_card_hash.2f745bf499"
+[0m14:25:16.756325 [debug] [Thread-2 (]: Timing info for test.payments_dbt.not_null_dim_currency_currency_code.adc200788f (compile): 14:25:16.722076 => 14:25:16.755644
+[0m14:25:16.771868 [debug] [Thread-2 (]: Began executing node test.payments_dbt.not_null_dim_currency_currency_code.adc200788f
+[0m14:25:16.766059 [debug] [Thread-1 (]: Began executing node test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7
+[0m14:25:16.780711 [debug] [Thread-2 (]: Writing runtime sql for node "test.payments_dbt.not_null_dim_currency_currency_code.adc200788f"
+[0m14:25:16.788449 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.fact_transactions_valid_merchant_keys"
+[0m14:25:16.790642 [debug] [Thread-1 (]: Writing runtime sql for node "test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7"
+[0m14:25:16.793487 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.not_null_dim_card_card_hash.2f745bf499"
+[0m14:25:16.797355 [debug] [Thread-4 (]: On test.payments_dbt.fact_transactions_valid_merchant_keys: BEGIN
+[0m14:25:16.802559 [debug] [Thread-3 (]: On test.payments_dbt.not_null_dim_card_card_hash.2f745bf499: BEGIN
+[0m14:25:16.805965 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:25:16.808161 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.not_null_dim_currency_currency_code.adc200788f"
+[0m14:25:16.811247 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:25:16.812277 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7"
+[0m14:25:16.827974 [debug] [Thread-1 (]: On test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7: BEGIN
+[0m14:25:16.824105 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.820126 [debug] [Thread-2 (]: On test.payments_dbt.not_null_dim_currency_currency_code.adc200788f: BEGIN
+[0m14:25:16.830042 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:25:16.832220 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.fact_transactions_valid_merchant_keys"
+[0m14:25:16.835144 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.836451 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:25:16.841521 [debug] [Thread-4 (]: On test.payments_dbt.fact_transactions_valid_merchant_keys: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.fact_transactions_valid_merchant_keys"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      -- Test referential integrity between transactions and merchants
+select ft.transaction_key, ft.merchant_key, dm.merchant_id
+from "payments_warehouse"."public"."fact_transactions" ft
+left join "payments_warehouse"."public"."dim_merchant" dm on ft.merchant_key = dm.merchant_key
+where ft.merchant_key is not null and dm.merchant_key is null
+      
+    ) dbt_internal_test
+[0m14:25:16.844417 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.not_null_dim_card_card_hash.2f745bf499"
+[0m14:25:16.848978 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.853743 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7"
+[0m14:25:16.856537 [debug] [Thread-1 (]: On test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select card_key
+from "payments_warehouse"."public"."dim_card"
+where card_key is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:16.851152 [debug] [Thread-3 (]: On test.payments_dbt.not_null_dim_card_card_hash.2f745bf499: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_dim_card_card_hash.2f745bf499"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select card_hash
+from "payments_warehouse"."public"."dim_card"
+where card_hash is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:16.852191 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:16.858339 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:16.861441 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:16.862536 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:16.866667 [debug] [Thread-4 (]: Timing info for test.payments_dbt.fact_transactions_valid_merchant_keys (execute): 14:25:16.740992 => 14:25:16.865583
+[0m14:25:16.868924 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.not_null_dim_currency_currency_code.adc200788f"
+[0m14:25:16.873280 [debug] [Thread-1 (]: Timing info for test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7 (execute): 14:25:16.782466 => 14:25:16.872652
+[0m14:25:16.884839 [debug] [Thread-1 (]: On test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7: ROLLBACK
+[0m14:25:16.880509 [debug] [Thread-4 (]: On test.payments_dbt.fact_transactions_valid_merchant_keys: ROLLBACK
+[0m14:25:16.882419 [debug] [Thread-2 (]: On test.payments_dbt.not_null_dim_currency_currency_code.adc200788f: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_dim_currency_currency_code.adc200788f"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select currency_code
+from "payments_warehouse"."public"."dim_currency"
+where currency_code is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:16.877307 [debug] [Thread-3 (]: Timing info for test.payments_dbt.not_null_dim_card_card_hash.2f745bf499 (execute): 14:25:16.750761 => 14:25:16.876712
+[0m14:25:16.888908 [debug] [Thread-1 (]: On test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7: Close
+[0m14:25:16.892469 [debug] [Thread-4 (]: On test.payments_dbt.fact_transactions_valid_merchant_keys: Close
+[0m14:25:16.902070 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:16.904047 [debug] [Thread-3 (]: On test.payments_dbt.not_null_dim_card_card_hash.2f745bf499: ROLLBACK
+[0m14:25:16.910180 [info ] [Thread-1 (]: 7 of 28 PASS not_null_dim_card_card_key ........................................ [[32mPASS[0m in 0.23s]
+[0m14:25:16.912510 [info ] [Thread-4 (]: 5 of 28 PASS fact_transactions_valid_merchant_keys ............................. [[32mPASS[0m in 0.29s]
+[0m14:25:16.916342 [debug] [Thread-2 (]: Timing info for test.payments_dbt.not_null_dim_currency_currency_code.adc200788f (execute): 14:25:16.773563 => 14:25:16.915667
+[0m14:25:16.919188 [debug] [Thread-3 (]: On test.payments_dbt.not_null_dim_card_card_hash.2f745bf499: Close
+[0m14:25:16.921433 [debug] [Thread-1 (]: Finished running node test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7
+[0m14:25:16.924121 [debug] [Thread-4 (]: Finished running node test.payments_dbt.fact_transactions_valid_merchant_keys
+[0m14:25:16.927334 [debug] [Thread-2 (]: On test.payments_dbt.not_null_dim_currency_currency_code.adc200788f: ROLLBACK
+[0m14:25:16.931481 [info ] [Thread-3 (]: 6 of 28 PASS not_null_dim_card_card_hash ....................................... [[32mPASS[0m in 0.33s]
+[0m14:25:16.934280 [debug] [Thread-1 (]: Began running node test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1
+[0m14:25:16.936667 [debug] [Thread-4 (]: Began running node test.payments_dbt.not_null_dim_date_date_key.881d0a31b6
+[0m14:25:16.938981 [debug] [Thread-2 (]: On test.payments_dbt.not_null_dim_currency_currency_code.adc200788f: Close
+[0m14:25:16.940890 [debug] [Thread-3 (]: Finished running node test.payments_dbt.not_null_dim_card_card_hash.2f745bf499
+[0m14:25:16.942744 [info ] [Thread-1 (]: 9 of 28 START test not_null_dim_currency_currency_key .......................... [RUN]
+[0m14:25:16.944799 [info ] [Thread-4 (]: 10 of 28 START test not_null_dim_date_date_key ................................. [RUN]
+[0m14:25:16.949187 [info ] [Thread-2 (]: 8 of 28 PASS not_null_dim_currency_currency_code ............................... [[32mPASS[0m in 0.25s]
+[0m14:25:16.951379 [debug] [Thread-3 (]: Began running node test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4
+[0m14:25:16.953727 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_dim_card_card_key.6a5bcdd5a7, now test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1)
+[0m14:25:16.956135 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.payments_dbt.fact_transactions_valid_merchant_keys, now test.payments_dbt.not_null_dim_date_date_key.881d0a31b6)
+[0m14:25:16.958409 [debug] [Thread-2 (]: Finished running node test.payments_dbt.not_null_dim_currency_currency_code.adc200788f
+[0m14:25:16.960648 [info ] [Thread-3 (]: 11 of 28 START test not_null_dim_merchant_merchant_id .......................... [RUN]
+[0m14:25:16.962603 [debug] [Thread-1 (]: Began compiling node test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1
+[0m14:25:16.964732 [debug] [Thread-4 (]: Began compiling node test.payments_dbt.not_null_dim_date_date_key.881d0a31b6
+[0m14:25:16.966935 [debug] [Thread-2 (]: Began running node test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c
+[0m14:25:16.969594 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_dim_card_card_hash.2f745bf499, now test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4)
+[0m14:25:16.980157 [debug] [Thread-1 (]: Writing injected SQL for node "test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1"
+[0m14:25:16.987877 [debug] [Thread-4 (]: Writing injected SQL for node "test.payments_dbt.not_null_dim_date_date_key.881d0a31b6"
+[0m14:25:16.989230 [info ] [Thread-2 (]: 12 of 28 START test not_null_dim_merchant_merchant_key ......................... [RUN]
+[0m14:25:16.991330 [debug] [Thread-3 (]: Began compiling node test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4
+[0m14:25:16.997829 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_dim_currency_currency_code.adc200788f, now test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c)
+[0m14:25:17.008029 [debug] [Thread-3 (]: Writing injected SQL for node "test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4"
+[0m14:25:17.010615 [debug] [Thread-2 (]: Began compiling node test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c
+[0m14:25:17.012019 [debug] [Thread-4 (]: Timing info for test.payments_dbt.not_null_dim_date_date_key.881d0a31b6 (compile): 14:25:16.981494 => 14:25:17.011167
+[0m14:25:17.012951 [debug] [Thread-1 (]: Timing info for test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1 (compile): 14:25:16.971884 => 14:25:17.012584
+[0m14:25:17.023076 [debug] [Thread-2 (]: Writing injected SQL for node "test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c"
+[0m14:25:17.026049 [debug] [Thread-4 (]: Began executing node test.payments_dbt.not_null_dim_date_date_key.881d0a31b6
+[0m14:25:17.028629 [debug] [Thread-1 (]: Began executing node test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1
+[0m14:25:17.029867 [debug] [Thread-3 (]: Timing info for test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4 (compile): 14:25:16.999604 => 14:25:17.029331
+[0m14:25:17.036704 [debug] [Thread-4 (]: Writing runtime sql for node "test.payments_dbt.not_null_dim_date_date_key.881d0a31b6"
+[0m14:25:17.042862 [debug] [Thread-1 (]: Writing runtime sql for node "test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1"
+[0m14:25:17.045031 [debug] [Thread-3 (]: Began executing node test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4
+[0m14:25:17.046444 [debug] [Thread-2 (]: Timing info for test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c (compile): 14:25:17.014767 => 14:25:17.045846
+[0m14:25:17.055015 [debug] [Thread-3 (]: Writing runtime sql for node "test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4"
+[0m14:25:17.057417 [debug] [Thread-2 (]: Began executing node test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c
+[0m14:25:17.064481 [debug] [Thread-2 (]: Writing runtime sql for node "test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c"
+[0m14:25:17.067340 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.not_null_dim_date_date_key.881d0a31b6"
+[0m14:25:17.068433 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4"
+[0m14:25:17.069518 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1"
+[0m14:25:17.071463 [debug] [Thread-4 (]: On test.payments_dbt.not_null_dim_date_date_key.881d0a31b6: BEGIN
+[0m14:25:17.075413 [debug] [Thread-3 (]: On test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4: BEGIN
+[0m14:25:17.083980 [debug] [Thread-1 (]: On test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1: BEGIN
+[0m14:25:17.085100 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c"
+[0m14:25:17.088564 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:25:17.090666 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:25:17.092615 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:25:17.094717 [debug] [Thread-2 (]: On test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c: BEGIN
+[0m14:25:17.101203 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:25:17.103317 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.105128 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.106736 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.107801 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.not_null_dim_date_date_key.881d0a31b6"
+[0m14:25:17.109978 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4"
+[0m14:25:17.111075 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.111999 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1"
+[0m14:25:17.113595 [debug] [Thread-4 (]: On test.payments_dbt.not_null_dim_date_date_key.881d0a31b6: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_dim_date_date_key.881d0a31b6"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select date_key
+from "payments_warehouse"."public"."dim_date"
+where date_key is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.115223 [debug] [Thread-3 (]: On test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select merchant_id
+from "payments_warehouse"."public"."dim_merchant"
+where merchant_id is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.117770 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c"
+[0m14:25:17.119462 [debug] [Thread-1 (]: On test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select currency_key
+from "payments_warehouse"."public"."dim_currency"
+where currency_key is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.121801 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.123714 [debug] [Thread-2 (]: On test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select merchant_key
+from "payments_warehouse"."public"."dim_merchant"
+where merchant_key is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.124408 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.127832 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.131026 [debug] [Thread-4 (]: Timing info for test.payments_dbt.not_null_dim_date_date_key.881d0a31b6 (execute): 14:25:17.032483 => 14:25:17.130541
+[0m14:25:17.135852 [debug] [Thread-3 (]: Timing info for test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4 (execute): 14:25:17.049741 => 14:25:17.135312
+[0m14:25:17.137105 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.140739 [debug] [Thread-1 (]: Timing info for test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1 (execute): 14:25:17.038961 => 14:25:17.140343
+[0m14:25:17.142170 [debug] [Thread-4 (]: On test.payments_dbt.not_null_dim_date_date_key.881d0a31b6: ROLLBACK
+[0m14:25:17.143249 [debug] [Thread-3 (]: On test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4: ROLLBACK
+[0m14:25:17.145660 [debug] [Thread-2 (]: Timing info for test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c (execute): 14:25:17.060439 => 14:25:17.145205
+[0m14:25:17.147786 [debug] [Thread-1 (]: On test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1: ROLLBACK
+[0m14:25:17.149432 [debug] [Thread-4 (]: On test.payments_dbt.not_null_dim_date_date_key.881d0a31b6: Close
+[0m14:25:17.150372 [debug] [Thread-3 (]: On test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4: Close
+[0m14:25:17.151537 [debug] [Thread-2 (]: On test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c: ROLLBACK
+[0m14:25:17.153404 [debug] [Thread-1 (]: On test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1: Close
+[0m14:25:17.155430 [info ] [Thread-4 (]: 10 of 28 PASS not_null_dim_date_date_key ....................................... [[32mPASS[0m in 0.20s]
+[0m14:25:17.157787 [info ] [Thread-3 (]: 11 of 28 PASS not_null_dim_merchant_merchant_id ................................ [[32mPASS[0m in 0.19s]
+[0m14:25:17.159899 [debug] [Thread-2 (]: On test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c: Close
+[0m14:25:17.162502 [info ] [Thread-1 (]: 9 of 28 PASS not_null_dim_currency_currency_key ................................ [[32mPASS[0m in 0.21s]
+[0m14:25:17.164811 [debug] [Thread-4 (]: Finished running node test.payments_dbt.not_null_dim_date_date_key.881d0a31b6
+[0m14:25:17.167058 [debug] [Thread-3 (]: Finished running node test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4
+[0m14:25:17.169899 [info ] [Thread-2 (]: 12 of 28 PASS not_null_dim_merchant_merchant_key ............................... [[32mPASS[0m in 0.17s]
+[0m14:25:17.172003 [debug] [Thread-1 (]: Finished running node test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1
+[0m14:25:17.173897 [debug] [Thread-4 (]: Began running node test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905
+[0m14:25:17.175785 [debug] [Thread-3 (]: Began running node test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9
+[0m14:25:17.178348 [debug] [Thread-2 (]: Finished running node test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c
+[0m14:25:17.180029 [debug] [Thread-1 (]: Began running node test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b
+[0m14:25:17.181548 [info ] [Thread-4 (]: 13 of 28 START test not_null_fact_fraud_signals_transaction_id ................. [RUN]
+[0m14:25:17.183656 [info ] [Thread-3 (]: 14 of 28 START test not_null_fact_transactions_amount_usd ...................... [RUN]
+[0m14:25:17.185954 [debug] [Thread-2 (]: Began running node test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750
+[0m14:25:17.187851 [info ] [Thread-1 (]: 15 of 28 START test not_null_fact_transactions_date_key ........................ [RUN]
+[0m14:25:17.189808 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_dim_date_date_key.881d0a31b6, now test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905)
+[0m14:25:17.191627 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_dim_merchant_merchant_id.e33b9e7cb4, now test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9)
+[0m14:25:17.193586 [info ] [Thread-2 (]: 16 of 28 START test not_null_fact_transactions_transaction_id .................. [RUN]
+[0m14:25:17.196864 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_dim_currency_currency_key.02f64084d1, now test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b)
+[0m14:25:17.198872 [debug] [Thread-4 (]: Began compiling node test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905
+[0m14:25:17.201107 [debug] [Thread-3 (]: Began compiling node test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9
+[0m14:25:17.204035 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_dim_merchant_merchant_key.fac4071f5c, now test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750)
+[0m14:25:17.206532 [debug] [Thread-1 (]: Began compiling node test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b
+[0m14:25:17.215244 [debug] [Thread-4 (]: Writing injected SQL for node "test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905"
+[0m14:25:17.224967 [debug] [Thread-3 (]: Writing injected SQL for node "test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9"
+[0m14:25:17.227502 [debug] [Thread-2 (]: Began compiling node test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750
+[0m14:25:17.235719 [debug] [Thread-1 (]: Writing injected SQL for node "test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b"
+[0m14:25:17.245439 [debug] [Thread-2 (]: Writing injected SQL for node "test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750"
+[0m14:25:17.251968 [debug] [Thread-3 (]: Timing info for test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9 (compile): 14:25:17.216921 => 14:25:17.251161
+[0m14:25:17.253313 [debug] [Thread-4 (]: Timing info for test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905 (compile): 14:25:17.208326 => 14:25:17.252742
+[0m14:25:17.255254 [debug] [Thread-2 (]: Timing info for test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750 (compile): 14:25:17.239548 => 14:25:17.254723
+[0m14:25:17.256269 [debug] [Thread-3 (]: Began executing node test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9
+[0m14:25:17.261052 [debug] [Thread-1 (]: Timing info for test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b (compile): 14:25:17.229301 => 14:25:17.260186
+[0m14:25:17.262298 [debug] [Thread-4 (]: Began executing node test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905
+[0m14:25:17.268299 [debug] [Thread-2 (]: Began executing node test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750
+[0m14:25:17.277636 [debug] [Thread-3 (]: Writing runtime sql for node "test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9"
+[0m14:25:17.279412 [debug] [Thread-1 (]: Began executing node test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b
+[0m14:25:17.283573 [debug] [Thread-4 (]: Writing runtime sql for node "test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905"
+[0m14:25:17.288756 [debug] [Thread-2 (]: Writing runtime sql for node "test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750"
+[0m14:25:17.294252 [debug] [Thread-1 (]: Writing runtime sql for node "test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b"
+[0m14:25:17.300259 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9"
+[0m14:25:17.301347 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905"
+[0m14:25:17.303722 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b"
+[0m14:25:17.304506 [debug] [Thread-3 (]: On test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9: BEGIN
+[0m14:25:17.305322 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750"
+[0m14:25:17.309742 [debug] [Thread-4 (]: On test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905: BEGIN
+[0m14:25:17.316271 [debug] [Thread-1 (]: On test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b: BEGIN
+[0m14:25:17.322955 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:25:17.328050 [debug] [Thread-2 (]: On test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750: BEGIN
+[0m14:25:17.331073 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:25:17.332899 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:25:17.334861 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:25:17.339396 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.341024 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9"
+[0m14:25:17.341608 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.342559 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.343091 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.343633 [debug] [Thread-3 (]: On test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select amount_usd
+from "payments_warehouse"."public"."fact_transactions"
+where amount_usd is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.345246 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905"
+[0m14:25:17.346421 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b"
+[0m14:25:17.347861 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750"
+[0m14:25:17.349407 [debug] [Thread-4 (]: On test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select transaction_id
+from "payments_warehouse"."public"."fact_fraud_signals"
+where transaction_id is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.349969 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.350832 [debug] [Thread-1 (]: On test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select date_key
+from "payments_warehouse"."public"."fact_transactions"
+where date_key is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.352484 [debug] [Thread-2 (]: On test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+
+
+select transaction_id
+from "payments_warehouse"."public"."fact_transactions"
+where transaction_id is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.355878 [debug] [Thread-3 (]: Timing info for test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9 (execute): 14:25:17.273941 => 14:25:17.355494
+[0m14:25:17.356383 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.357925 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.358471 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.359017 [debug] [Thread-3 (]: On test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9: ROLLBACK
+[0m14:25:17.361960 [debug] [Thread-4 (]: Timing info for test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905 (execute): 14:25:17.280431 => 14:25:17.361609
+[0m14:25:17.364210 [debug] [Thread-1 (]: Timing info for test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b (execute): 14:25:17.290805 => 14:25:17.363904
+[0m14:25:17.366905 [debug] [Thread-2 (]: Timing info for test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750 (execute): 14:25:17.284798 => 14:25:17.366537
+[0m14:25:17.368572 [debug] [Thread-3 (]: On test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9: Close
+[0m14:25:17.369474 [debug] [Thread-4 (]: On test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905: ROLLBACK
+[0m14:25:17.370541 [debug] [Thread-1 (]: On test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b: ROLLBACK
+[0m14:25:17.371440 [debug] [Thread-2 (]: On test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750: ROLLBACK
+[0m14:25:17.372939 [info ] [Thread-3 (]: 14 of 28 PASS not_null_fact_transactions_amount_usd ............................ [[32mPASS[0m in 0.18s]
+[0m14:25:17.374350 [debug] [Thread-4 (]: On test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905: Close
+[0m14:25:17.376638 [debug] [Thread-1 (]: On test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b: Close
+[0m14:25:17.377977 [debug] [Thread-2 (]: On test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750: Close
+[0m14:25:17.378932 [debug] [Thread-3 (]: Finished running node test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9
+[0m14:25:17.380537 [info ] [Thread-4 (]: 13 of 28 PASS not_null_fact_fraud_signals_transaction_id ....................... [[32mPASS[0m in 0.19s]
+[0m14:25:17.382906 [info ] [Thread-1 (]: 15 of 28 PASS not_null_fact_transactions_date_key .............................. [[32mPASS[0m in 0.19s]
+[0m14:25:17.386064 [info ] [Thread-2 (]: 16 of 28 PASS not_null_fact_transactions_transaction_id ........................ [[32mPASS[0m in 0.18s]
+[0m14:25:17.388162 [debug] [Thread-3 (]: Began running node test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5
+[0m14:25:17.390296 [debug] [Thread-4 (]: Finished running node test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905
+[0m14:25:17.392619 [debug] [Thread-1 (]: Finished running node test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b
+[0m14:25:17.394178 [debug] [Thread-2 (]: Finished running node test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750
+[0m14:25:17.395330 [info ] [Thread-3 (]: 17 of 28 START test relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_  [RUN]
+[0m14:25:17.397273 [debug] [Thread-4 (]: Began running node test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63
+[0m14:25:17.399493 [debug] [Thread-1 (]: Began running node test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b
+[0m14:25:17.401233 [debug] [Thread-2 (]: Began running node test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5
+[0m14:25:17.402974 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_fact_transactions_amount_usd.3ba9f767b9, now test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5)
+[0m14:25:17.404511 [info ] [Thread-4 (]: 18 of 28 START test relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_  [RUN]
+[0m14:25:17.410198 [info ] [Thread-1 (]: 19 of 28 START test relationships_fact_transactions_card_key__card_key__ref_dim_card_  [RUN]
+[0m14:25:17.412319 [info ] [Thread-2 (]: 20 of 28 START test relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_  [RUN]
+[0m14:25:17.414693 [debug] [Thread-3 (]: Began compiling node test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5
+[0m14:25:17.417000 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_fact_fraud_signals_transaction_id.677492f905, now test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63)
+[0m14:25:17.419184 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_fact_transactions_date_key.a8e6f6a34b, now test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b)
+[0m14:25:17.421248 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.payments_dbt.not_null_fact_transactions_transaction_id.e79bae8750, now test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5)
+[0m14:25:17.434348 [debug] [Thread-3 (]: Writing injected SQL for node "test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5"
+[0m14:25:17.435389 [debug] [Thread-4 (]: Began compiling node test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63
+[0m14:25:17.437600 [debug] [Thread-1 (]: Began compiling node test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b
+[0m14:25:17.439004 [debug] [Thread-2 (]: Began compiling node test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5
+[0m14:25:17.448963 [debug] [Thread-4 (]: Writing injected SQL for node "test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63"
+[0m14:25:17.457434 [debug] [Thread-1 (]: Writing injected SQL for node "test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b"
+[0m14:25:17.458274 [debug] [Thread-3 (]: Timing info for test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5 (compile): 14:25:17.422660 => 14:25:17.457918
+[0m14:25:17.466323 [debug] [Thread-2 (]: Writing injected SQL for node "test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5"
+[0m14:25:17.471526 [debug] [Thread-3 (]: Began executing node test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5
+[0m14:25:17.479135 [debug] [Thread-3 (]: Writing runtime sql for node "test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5"
+[0m14:25:17.482834 [debug] [Thread-4 (]: Timing info for test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63 (compile): 14:25:17.440982 => 14:25:17.482017
+[0m14:25:17.484048 [debug] [Thread-1 (]: Timing info for test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b (compile): 14:25:17.450201 => 14:25:17.483546
+[0m14:25:17.484971 [debug] [Thread-2 (]: Timing info for test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5 (compile): 14:25:17.459222 => 14:25:17.484500
+[0m14:25:17.486877 [debug] [Thread-4 (]: Began executing node test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63
+[0m14:25:17.489413 [debug] [Thread-1 (]: Began executing node test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b
+[0m14:25:17.492294 [debug] [Thread-2 (]: Began executing node test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5
+[0m14:25:17.506585 [debug] [Thread-4 (]: Writing runtime sql for node "test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63"
+[0m14:25:17.603610 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5"
+[0m14:25:17.608670 [debug] [Thread-1 (]: Writing runtime sql for node "test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b"
+[0m14:25:17.613869 [debug] [Thread-2 (]: Writing runtime sql for node "test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5"
+[0m14:25:17.617289 [debug] [Thread-3 (]: On test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5: BEGIN
+[0m14:25:17.622702 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:25:17.626995 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63"
+[0m14:25:17.629415 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b"
+[0m14:25:17.638133 [debug] [Thread-1 (]: On test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b: BEGIN
+[0m14:25:17.633157 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.636500 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5"
+[0m14:25:17.631994 [debug] [Thread-4 (]: On test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63: BEGIN
+[0m14:25:17.647394 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:25:17.651914 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5"
+[0m14:25:17.654393 [debug] [Thread-2 (]: On test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5: BEGIN
+[0m14:25:17.658724 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:25:17.664991 [debug] [Thread-3 (]: On test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+with child as (
+    select date_key as from_field
+    from "payments_warehouse"."public"."fact_settlement_daily"
+    where date_key is not null
+),
+
+parent as (
+    select date_key as to_field
+    from "payments_warehouse"."public"."dim_date"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.668254 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:25:17.671543 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.676276 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.678009 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b"
+[0m14:25:17.683368 [debug] [Thread-3 (]: Timing info for test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5 (execute): 14:25:17.474965 => 14:25:17.682609
+[0m14:25:17.684534 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.691752 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63"
+[0m14:25:17.687289 [debug] [Thread-1 (]: On test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+with child as (
+    select card_key as from_field
+    from "payments_warehouse"."public"."fact_transactions"
+    where card_key is not null
+),
+
+parent as (
+    select card_key as to_field
+    from "payments_warehouse"."public"."dim_card"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.689848 [debug] [Thread-3 (]: On test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5: ROLLBACK
+[0m14:25:17.686275 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:17.693417 [debug] [Thread-4 (]: On test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+with child as (
+    select merchant_key as from_field
+    from "payments_warehouse"."public"."fact_settlement_daily"
+    where merchant_key is not null
+),
+
+parent as (
+    select merchant_key as to_field
+    from "payments_warehouse"."public"."dim_merchant"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.697668 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.699000 [debug] [Thread-3 (]: On test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5: Close
+[0m14:25:17.700874 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5"
+[0m14:25:17.708308 [debug] [Thread-1 (]: Timing info for test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b (execute): 14:25:17.511516 => 14:25:17.707686
+[0m14:25:17.709126 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.712696 [info ] [Thread-3 (]: 17 of 28 PASS relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_  [[32mPASS[0m in 0.31s]
+[0m14:25:17.715100 [debug] [Thread-2 (]: On test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+with child as (
+    select currency_key as from_field
+    from "payments_warehouse"."public"."fact_transactions"
+    where currency_key is not null
+),
+
+parent as (
+    select currency_key as to_field
+    from "payments_warehouse"."public"."dim_currency"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:17.717354 [debug] [Thread-1 (]: On test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b: ROLLBACK
+[0m14:25:17.722730 [debug] [Thread-4 (]: Timing info for test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63 (execute): 14:25:17.495757 => 14:25:17.722140
+[0m14:25:17.725354 [debug] [Thread-3 (]: Finished running node test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5
+[0m14:25:17.731587 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:17.732622 [debug] [Thread-1 (]: On test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b: Close
+[0m14:25:17.735783 [debug] [Thread-4 (]: On test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63: ROLLBACK
+[0m14:25:17.738373 [debug] [Thread-3 (]: Began running node test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a
+[0m14:25:17.743682 [debug] [Thread-2 (]: Timing info for test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5 (execute): 14:25:17.609873 => 14:25:17.743066
+[0m14:25:17.746909 [info ] [Thread-1 (]: 19 of 28 PASS relationships_fact_transactions_card_key__card_key__ref_dim_card_  [[32mPASS[0m in 0.33s]
+[0m14:25:17.749822 [debug] [Thread-4 (]: On test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63: Close
+[0m14:25:17.752134 [info ] [Thread-3 (]: 21 of 28 START test relationships_fact_transactions_date_key__date_key__ref_dim_date_  [RUN]
+[0m14:25:17.754321 [debug] [Thread-2 (]: On test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5: ROLLBACK
+[0m14:25:17.758777 [debug] [Thread-1 (]: Finished running node test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b
+[0m14:25:17.761648 [info ] [Thread-4 (]: 18 of 28 PASS relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_  [[32mPASS[0m in 0.35s]
+[0m14:25:17.765511 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.payments_dbt.relationships_fact_settlement_daily_date_key__date_key__ref_dim_date_.10e3f062a5, now test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a)
+[0m14:25:17.768653 [debug] [Thread-2 (]: On test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5: Close
+[0m14:25:17.771911 [debug] [Thread-1 (]: Began running node test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332
+[0m14:25:17.775272 [debug] [Thread-4 (]: Finished running node test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63
+[0m14:25:17.778068 [debug] [Thread-3 (]: Began compiling node test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a
+[0m14:25:17.781688 [info ] [Thread-2 (]: 20 of 28 PASS relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_  [[32mPASS[0m in 0.36s]
+[0m14:25:17.785482 [info ] [Thread-1 (]: 22 of 28 START test relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_  [RUN]
+[0m14:25:17.791515 [debug] [Thread-4 (]: Began running node test.payments_dbt.unique_dim_card_card_key.c0e489557f
+[0m14:25:17.815200 [debug] [Thread-2 (]: Finished running node test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5
+[0m14:25:17.818646 [debug] [Thread-3 (]: Writing injected SQL for node "test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a"
+[0m14:25:17.827815 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.payments_dbt.relationships_fact_transactions_card_key__card_key__ref_dim_card_.2bad70071b, now test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332)
+[0m14:25:17.831617 [info ] [Thread-4 (]: 23 of 28 START test unique_dim_card_card_key ................................... [RUN]
+[0m14:25:17.838459 [debug] [Thread-2 (]: Began running node test.payments_dbt.unique_dim_currency_currency_key.f8723f1930
+[0m14:25:17.845017 [debug] [Thread-1 (]: Began compiling node test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332
+[0m14:25:17.847990 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.payments_dbt.relationships_fact_settlement_daily_merchant_key__merchant_key__ref_dim_merchant_.bbb4066a63, now test.payments_dbt.unique_dim_card_card_key.c0e489557f)
+[0m14:25:17.850552 [info ] [Thread-2 (]: 24 of 28 START test unique_dim_currency_currency_key ........................... [RUN]
+[0m14:25:17.865574 [debug] [Thread-1 (]: Writing injected SQL for node "test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332"
+[0m14:25:17.867611 [debug] [Thread-4 (]: Began compiling node test.payments_dbt.unique_dim_card_card_key.c0e489557f
+[0m14:25:17.870838 [debug] [Thread-3 (]: Timing info for test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a (compile): 14:25:17.797335 => 14:25:17.869667
+[0m14:25:17.874619 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.payments_dbt.relationships_fact_transactions_currency_key__currency_key__ref_dim_currency_.e590e9d6e5, now test.payments_dbt.unique_dim_currency_currency_key.f8723f1930)
+[0m14:25:17.907932 [debug] [Thread-2 (]: Began compiling node test.payments_dbt.unique_dim_currency_currency_key.f8723f1930
+[0m14:25:17.904693 [debug] [Thread-4 (]: Writing injected SQL for node "test.payments_dbt.unique_dim_card_card_key.c0e489557f"
+[0m14:25:17.903927 [debug] [Thread-3 (]: Began executing node test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a
+[0m14:25:17.915902 [debug] [Thread-1 (]: Timing info for test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332 (compile): 14:25:17.852227 => 14:25:17.915027
+[0m14:25:17.920182 [debug] [Thread-2 (]: Writing injected SQL for node "test.payments_dbt.unique_dim_currency_currency_key.f8723f1930"
+[0m14:25:17.933114 [debug] [Thread-3 (]: Writing runtime sql for node "test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a"
+[0m14:25:17.936642 [debug] [Thread-1 (]: Began executing node test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332
+[0m14:25:17.945839 [debug] [Thread-4 (]: Timing info for test.payments_dbt.unique_dim_card_card_key.c0e489557f (compile): 14:25:17.882808 => 14:25:17.945018
+[0m14:25:17.957293 [debug] [Thread-1 (]: Writing runtime sql for node "test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332"
+[0m14:25:17.964882 [debug] [Thread-4 (]: Began executing node test.payments_dbt.unique_dim_card_card_key.c0e489557f
+[0m14:25:17.972509 [debug] [Thread-2 (]: Timing info for test.payments_dbt.unique_dim_currency_currency_key.f8723f1930 (compile): 14:25:17.909605 => 14:25:17.970341
+[0m14:25:17.974522 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a"
+[0m14:25:17.981769 [debug] [Thread-4 (]: Writing runtime sql for node "test.payments_dbt.unique_dim_card_card_key.c0e489557f"
+[0m14:25:17.987530 [debug] [Thread-2 (]: Began executing node test.payments_dbt.unique_dim_currency_currency_key.f8723f1930
+[0m14:25:17.996832 [debug] [Thread-3 (]: On test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a: BEGIN
+[0m14:25:18.000859 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332"
+[0m14:25:18.008823 [debug] [Thread-2 (]: Writing runtime sql for node "test.payments_dbt.unique_dim_currency_currency_key.f8723f1930"
+[0m14:25:18.012401 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:25:18.017182 [debug] [Thread-1 (]: On test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332: BEGIN
+[0m14:25:18.020640 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.unique_dim_card_card_key.c0e489557f"
+[0m14:25:18.023561 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:25:18.026968 [debug] [Thread-4 (]: On test.payments_dbt.unique_dim_card_card_key.c0e489557f: BEGIN
+[0m14:25:18.030495 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.042016 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:25:18.043377 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.unique_dim_currency_currency_key.f8723f1930"
+[0m14:25:18.045389 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.048906 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a"
+[0m14:25:18.060382 [debug] [Thread-3 (]: On test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+with child as (
+    select date_key as from_field
+    from "payments_warehouse"."public"."fact_transactions"
+    where date_key is not null
+),
+
+parent as (
+    select date_key as to_field
+    from "payments_warehouse"."public"."dim_date"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:18.056341 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332"
+[0m14:25:18.065636 [debug] [Thread-1 (]: On test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+with child as (
+    select merchant_key as from_field
+    from "payments_warehouse"."public"."fact_transactions"
+    where merchant_key is not null
+),
+
+parent as (
+    select merchant_key as to_field
+    from "payments_warehouse"."public"."dim_merchant"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:18.053364 [debug] [Thread-2 (]: On test.payments_dbt.unique_dim_currency_currency_key.f8723f1930: BEGIN
+[0m14:25:18.061285 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.074369 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.unique_dim_card_card_key.c0e489557f"
+[0m14:25:18.070516 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:25:18.073162 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:18.066682 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:18.079779 [debug] [Thread-4 (]: On test.payments_dbt.unique_dim_card_card_key.c0e489557f: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.unique_dim_card_card_key.c0e489557f"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+select
+    card_key as unique_field,
+    count(*) as n_records
+
+from "payments_warehouse"."public"."dim_card"
+where card_key is not null
+group by card_key
+having count(*) > 1
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:18.097675 [debug] [Thread-1 (]: Timing info for test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332 (execute): 14:25:17.946996 => 14:25:18.090081
+[0m14:25:18.099266 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.102999 [debug] [Thread-3 (]: Timing info for test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a (execute): 14:25:17.925794 => 14:25:18.102412
+[0m14:25:18.107063 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:18.108234 [debug] [Thread-1 (]: On test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332: ROLLBACK
+[0m14:25:18.111509 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.unique_dim_currency_currency_key.f8723f1930"
+[0m14:25:18.114199 [debug] [Thread-3 (]: On test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a: ROLLBACK
+[0m14:25:18.119112 [debug] [Thread-4 (]: Timing info for test.payments_dbt.unique_dim_card_card_key.c0e489557f (execute): 14:25:17.975218 => 14:25:18.118552
+[0m14:25:18.121402 [debug] [Thread-1 (]: On test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332: Close
+[0m14:25:18.131411 [info ] [Thread-1 (]: 22 of 28 PASS relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_  [[32mPASS[0m in 0.31s]
+[0m14:25:18.126310 [debug] [Thread-3 (]: On test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a: Close
+[0m14:25:18.128138 [debug] [Thread-4 (]: On test.payments_dbt.unique_dim_card_card_key.c0e489557f: ROLLBACK
+[0m14:25:18.123176 [debug] [Thread-2 (]: On test.payments_dbt.unique_dim_currency_currency_key.f8723f1930: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.unique_dim_currency_currency_key.f8723f1930"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+select
+    currency_key as unique_field,
+    count(*) as n_records
+
+from "payments_warehouse"."public"."dim_currency"
+where currency_key is not null
+group by currency_key
+having count(*) > 1
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:18.133885 [debug] [Thread-1 (]: Finished running node test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332
+[0m14:25:18.137859 [info ] [Thread-3 (]: 21 of 28 PASS relationships_fact_transactions_date_key__date_key__ref_dim_date_  [[32mPASS[0m in 0.37s]
+[0m14:25:18.141214 [debug] [Thread-4 (]: On test.payments_dbt.unique_dim_card_card_key.c0e489557f: Close
+[0m14:25:18.153692 [info ] [Thread-4 (]: 23 of 28 PASS unique_dim_card_card_key ......................................... [[32mPASS[0m in 0.31s]
+[0m14:25:18.145324 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:18.149101 [debug] [Thread-3 (]: Finished running node test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a
+[0m14:25:18.144010 [debug] [Thread-1 (]: Began running node test.payments_dbt.unique_dim_date_date_key.0869fd48f9
+[0m14:25:18.158596 [debug] [Thread-4 (]: Finished running node test.payments_dbt.unique_dim_card_card_key.c0e489557f
+[0m14:25:18.163080 [debug] [Thread-2 (]: Timing info for test.payments_dbt.unique_dim_currency_currency_key.f8723f1930 (execute): 14:25:18.003930 => 14:25:18.162379
+[0m14:25:18.166151 [debug] [Thread-3 (]: Began running node test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808
+[0m14:25:18.169082 [info ] [Thread-1 (]: 25 of 28 START test unique_dim_date_date_key ................................... [RUN]
+[0m14:25:18.173201 [debug] [Thread-4 (]: Began running node test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094
+[0m14:25:18.178510 [debug] [Thread-2 (]: On test.payments_dbt.unique_dim_currency_currency_key.f8723f1930: ROLLBACK
+[0m14:25:18.181603 [info ] [Thread-3 (]: 26 of 28 START test unique_dim_merchant_merchant_key ........................... [RUN]
+[0m14:25:18.187250 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.payments_dbt.relationships_fact_transactions_merchant_key__merchant_key__ref_dim_merchant_.ff180a9332, now test.payments_dbt.unique_dim_date_date_key.0869fd48f9)
+[0m14:25:18.189406 [info ] [Thread-4 (]: 27 of 28 START test unique_fact_fraud_signals_transaction_id ................... [RUN]
+[0m14:25:18.192875 [debug] [Thread-2 (]: On test.payments_dbt.unique_dim_currency_currency_key.f8723f1930: Close
+[0m14:25:18.195173 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.payments_dbt.relationships_fact_transactions_date_key__date_key__ref_dim_date_.3f1a129c4a, now test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808)
+[0m14:25:18.199684 [debug] [Thread-1 (]: Began compiling node test.payments_dbt.unique_dim_date_date_key.0869fd48f9
+[0m14:25:18.202233 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.payments_dbt.unique_dim_card_card_key.c0e489557f, now test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094)
+[0m14:25:18.205543 [info ] [Thread-2 (]: 24 of 28 PASS unique_dim_currency_currency_key ................................. [[32mPASS[0m in 0.33s]
+[0m14:25:18.224928 [debug] [Thread-2 (]: Finished running node test.payments_dbt.unique_dim_currency_currency_key.f8723f1930
+[0m14:25:18.219950 [debug] [Thread-1 (]: Writing injected SQL for node "test.payments_dbt.unique_dim_date_date_key.0869fd48f9"
+[0m14:25:18.222043 [debug] [Thread-4 (]: Began compiling node test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094
+[0m14:25:18.207513 [debug] [Thread-3 (]: Began compiling node test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808
+[0m14:25:18.227203 [debug] [Thread-2 (]: Began running node test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484
+[0m14:25:18.247113 [debug] [Thread-4 (]: Writing injected SQL for node "test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094"
+[0m14:25:18.263279 [debug] [Thread-3 (]: Writing injected SQL for node "test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808"
+[0m14:25:18.265460 [info ] [Thread-2 (]: 28 of 28 START test unique_fact_transactions_transaction_id .................... [RUN]
+[0m14:25:18.268981 [debug] [Thread-1 (]: Timing info for test.payments_dbt.unique_dim_date_date_key.0869fd48f9 (compile): 14:25:18.209656 => 14:25:18.267379
+[0m14:25:18.274497 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.payments_dbt.unique_dim_currency_currency_key.f8723f1930, now test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484)
+[0m14:25:18.279483 [debug] [Thread-1 (]: Began executing node test.payments_dbt.unique_dim_date_date_key.0869fd48f9
+[0m14:25:18.282147 [debug] [Thread-2 (]: Began compiling node test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484
+[0m14:25:18.284861 [debug] [Thread-4 (]: Timing info for test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094 (compile): 14:25:18.231074 => 14:25:18.284146
+[0m14:25:18.292857 [debug] [Thread-3 (]: Timing info for test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808 (compile): 14:25:18.250986 => 14:25:18.292242
+[0m14:25:18.293754 [debug] [Thread-1 (]: Writing runtime sql for node "test.payments_dbt.unique_dim_date_date_key.0869fd48f9"
+[0m14:25:18.304255 [debug] [Thread-2 (]: Writing injected SQL for node "test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484"
+[0m14:25:18.309512 [debug] [Thread-4 (]: Began executing node test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094
+[0m14:25:18.311450 [debug] [Thread-3 (]: Began executing node test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808
+[0m14:25:18.324403 [debug] [Thread-4 (]: Writing runtime sql for node "test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094"
+[0m14:25:18.330759 [debug] [Thread-3 (]: Writing runtime sql for node "test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808"
+[0m14:25:18.333593 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.unique_dim_date_date_key.0869fd48f9"
+[0m14:25:18.335055 [debug] [Thread-2 (]: Timing info for test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484 (compile): 14:25:18.295398 => 14:25:18.334501
+[0m14:25:18.343176 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094"
+[0m14:25:18.347167 [debug] [Thread-1 (]: On test.payments_dbt.unique_dim_date_date_key.0869fd48f9: BEGIN
+[0m14:25:18.355735 [debug] [Thread-2 (]: Began executing node test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484
+[0m14:25:18.359219 [debug] [Thread-4 (]: On test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094: BEGIN
+[0m14:25:18.362224 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808"
+[0m14:25:18.366543 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:25:18.374508 [debug] [Thread-2 (]: Writing runtime sql for node "test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484"
+[0m14:25:18.378203 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:25:18.380445 [debug] [Thread-3 (]: On test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808: BEGIN
+[0m14:25:18.387187 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:25:18.391806 [debug] [Thread-1 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.393687 [debug] [Thread-4 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.395452 [debug] [Thread-1 (]: Using postgres connection "test.payments_dbt.unique_dim_date_date_key.0869fd48f9"
+[0m14:25:18.396921 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484"
+[0m14:25:18.397801 [debug] [Thread-3 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.399555 [debug] [Thread-4 (]: Using postgres connection "test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094"
+[0m14:25:18.402292 [debug] [Thread-1 (]: On test.payments_dbt.unique_dim_date_date_key.0869fd48f9: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.unique_dim_date_date_key.0869fd48f9"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+select
+    date_key as unique_field,
+    count(*) as n_records
+
+from "payments_warehouse"."public"."dim_date"
+where date_key is not null
+group by date_key
+having count(*) > 1
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:18.404593 [debug] [Thread-2 (]: On test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484: BEGIN
+[0m14:25:18.408776 [debug] [Thread-3 (]: Using postgres connection "test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808"
+[0m14:25:18.411105 [debug] [Thread-4 (]: On test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+select
+    transaction_id as unique_field,
+    count(*) as n_records
+
+from "payments_warehouse"."public"."fact_fraud_signals"
+where transaction_id is not null
+group by transaction_id
+having count(*) > 1
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:18.416680 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:18.417633 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:25:18.419750 [debug] [Thread-3 (]: On test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+select
+    merchant_key as unique_field,
+    count(*) as n_records
+
+from "payments_warehouse"."public"."dim_merchant"
+where merchant_key is not null
+group by merchant_key
+having count(*) > 1
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:18.426098 [debug] [Thread-1 (]: Timing info for test.payments_dbt.unique_dim_date_date_key.0869fd48f9 (execute): 14:25:18.287041 => 14:25:18.425555
+[0m14:25:18.427094 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:18.433880 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:18.434851 [debug] [Thread-1 (]: On test.payments_dbt.unique_dim_date_date_key.0869fd48f9: ROLLBACK
+[0m14:25:18.440559 [debug] [Thread-4 (]: Timing info for test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094 (execute): 14:25:18.316194 => 14:25:18.440106
+[0m14:25:18.442188 [debug] [Thread-2 (]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.446471 [debug] [Thread-3 (]: Timing info for test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808 (execute): 14:25:18.326097 => 14:25:18.445587
+[0m14:25:18.449448 [debug] [Thread-1 (]: On test.payments_dbt.unique_dim_date_date_key.0869fd48f9: Close
+[0m14:25:18.461176 [info ] [Thread-1 (]: 25 of 28 PASS unique_dim_date_date_key ......................................... [[32mPASS[0m in 0.27s]
+[0m14:25:18.454503 [debug] [Thread-2 (]: Using postgres connection "test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484"
+[0m14:25:18.457307 [debug] [Thread-3 (]: On test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808: ROLLBACK
+[0m14:25:18.451804 [debug] [Thread-4 (]: On test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094: ROLLBACK
+[0m14:25:18.463613 [debug] [Thread-1 (]: Finished running node test.payments_dbt.unique_dim_date_date_key.0869fd48f9
+[0m14:25:18.465451 [debug] [Thread-2 (]: On test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484: /* {"app": "dbt", "dbt_version": "1.7.0", "profile_name": "payments_platform", "target_name": "dev", "node_id": "test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484"} */
+select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+    
+
+select
+    transaction_id as unique_field,
+    count(*) as n_records
+
+from "payments_warehouse"."public"."fact_transactions"
+where transaction_id is not null
+group by transaction_id
+having count(*) > 1
+
+
+
+      
+    ) dbt_internal_test
+[0m14:25:18.468672 [debug] [Thread-3 (]: On test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808: Close
+[0m14:25:18.470846 [debug] [Thread-4 (]: On test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094: Close
+[0m14:25:18.477469 [info ] [Thread-3 (]: 26 of 28 PASS unique_dim_merchant_merchant_key ................................. [[32mPASS[0m in 0.28s]
+[0m14:25:18.478807 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.0 seconds
+[0m14:25:18.483121 [info ] [Thread-4 (]: 27 of 28 PASS unique_fact_fraud_signals_transaction_id ......................... [[32mPASS[0m in 0.28s]
+[0m14:25:18.487848 [debug] [Thread-3 (]: Finished running node test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808
+[0m14:25:18.493449 [debug] [Thread-2 (]: Timing info for test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484 (execute): 14:25:18.369892 => 14:25:18.492758
+[0m14:25:18.497352 [debug] [Thread-4 (]: Finished running node test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094
+[0m14:25:18.503542 [debug] [Thread-2 (]: On test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484: ROLLBACK
+[0m14:25:18.508521 [debug] [Thread-2 (]: On test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484: Close
+[0m14:25:18.511256 [info ] [Thread-2 (]: 28 of 28 PASS unique_fact_transactions_transaction_id .......................... [[32mPASS[0m in 0.24s]
+[0m14:25:18.514431 [debug] [Thread-2 (]: Finished running node test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484
+[0m14:25:18.523108 [debug] [MainThread]: Using postgres connection "master"
+[0m14:25:18.527248 [debug] [MainThread]: On master: BEGIN
+[0m14:25:18.529601 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:25:18.541849 [debug] [MainThread]: SQL status: BEGIN in 0.0 seconds
+[0m14:25:18.544499 [debug] [MainThread]: On master: COMMIT
+[0m14:25:18.547129 [debug] [MainThread]: Using postgres connection "master"
+[0m14:25:18.549501 [debug] [MainThread]: On master: COMMIT
+[0m14:25:18.553307 [debug] [MainThread]: SQL status: COMMIT in 0.0 seconds
+[0m14:25:18.555322 [debug] [MainThread]: On master: Close
+[0m14:25:18.559666 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:25:18.562182 [debug] [MainThread]: Connection 'test.payments_dbt.unique_dim_date_date_key.0869fd48f9' was properly closed.
+[0m14:25:18.564239 [debug] [MainThread]: Connection 'test.payments_dbt.unique_fact_transactions_transaction_id.4978e2a484' was properly closed.
+[0m14:25:18.566016 [debug] [MainThread]: Connection 'test.payments_dbt.unique_dim_merchant_merchant_key.4b9d698808' was properly closed.
+[0m14:25:18.568908 [debug] [MainThread]: Connection 'test.payments_dbt.unique_fact_fraud_signals_transaction_id.6e25933094' was properly closed.
+[0m14:25:18.572187 [info ] [MainThread]: 
+[0m14:25:18.574752 [info ] [MainThread]: Finished running 28 tests in 0 hours 0 minutes and 2.50 seconds (2.50s).
+[0m14:25:18.587296 [debug] [MainThread]: Command end result
+[0m14:25:18.637319 [info ] [MainThread]: 
+[0m14:25:18.641797 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:25:18.645432 [info ] [MainThread]: 
+[0m14:25:18.647963 [info ] [MainThread]: Done. PASS=28 WARN=0 ERROR=0 SKIP=0 TOTAL=28
+[0m14:25:18.651222 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 3.8034716, "process_user_time": 5.867324, "process_kernel_time": 0.394082, "process_mem_max_rss": "131476", "process_in_blocks": "16", "process_out_blocks": "0"}
+[0m14:25:18.654494 [debug] [MainThread]: Command `dbt test` succeeded at 14:25:18.654173 after 3.81 seconds
+[0m14:25:18.662336 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda21ba44c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1d357550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fda1efcb760>]}
+[0m14:25:18.665789 [debug] [MainThread]: Flushing usage events

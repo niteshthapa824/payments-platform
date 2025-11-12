@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN6E0C85E93,M21098,db956496646ac3f4,157.68,CAD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:40:00,ONLINE,DECLINED

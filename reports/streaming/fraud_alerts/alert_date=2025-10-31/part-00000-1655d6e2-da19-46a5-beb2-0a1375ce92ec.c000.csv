@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN3D8184D70,M87654,374617ee1a6a5326,177.5,USD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:17:07,ONLINE,PENDING
+TXN2F1105CEF,M98765,486cdfff7ad5da00,969.35,USD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:17:07,ONLINE,DECLINED

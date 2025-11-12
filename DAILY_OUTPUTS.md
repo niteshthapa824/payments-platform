@@ -246,4 +246,4 @@ WHERE risk_score > 0.8;
 - **Fraud Analysis**: fraud-team@company.com
 - **Business Reports**: finance@company.com
 
-This comprehensive reporting system ensures operational visibility, regulatory compliance, and data-driven decision making across the payments platform.
+This reporting system ensures operational visibility, regulatory compliance, and data-driven decision making across the payments platform.

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN8EA321557,M88888,3fb352eef6fd25c0,2925.43,USD,"Lagos, North Korea",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 12:35:16,MOBILE,DECLINED

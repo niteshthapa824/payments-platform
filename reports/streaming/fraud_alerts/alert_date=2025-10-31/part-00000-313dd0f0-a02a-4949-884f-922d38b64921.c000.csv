@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN836C2754C,M76543,a1c39be7a9299628,828.15,CAD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:23:29,MOBILE,PENDING

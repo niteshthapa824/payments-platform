@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN66C022672,M65432,b91f09a1947084c0,651.07,AUD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:15:50,MOBILE,PENDING
+TXNDE5A42744,M65432,feef7a1db0198d18,192.09,CAD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:15:50,MOBILE,DECLINED

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF73966A62,M87654,d0da521ef70c6cb9,7.94,EUR,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:43:10,ONLINE,APPROVED
+TXND7B4F2148,M65432,ff1d27b53b4ed3fd,192.16,EUR,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:43:10,MOBILE,DECLINED

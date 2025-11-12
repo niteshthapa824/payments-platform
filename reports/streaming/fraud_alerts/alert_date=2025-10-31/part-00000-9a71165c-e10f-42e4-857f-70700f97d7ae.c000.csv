@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN132B85005,M87654,9756d2dd303d686e,409.38,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:24:25,MOBILE,DECLINED

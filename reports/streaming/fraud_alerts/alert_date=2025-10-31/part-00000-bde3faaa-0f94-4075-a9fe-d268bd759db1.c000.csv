@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2200ED095,M21098,5f181852647eded6,738.31,EUR,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:12:46,MOBILE,PENDING

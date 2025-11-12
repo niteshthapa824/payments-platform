@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBC2576476,M87654,c2a52a0771fd022a,871.86,AUD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:49:09,MOBILE,PENDING

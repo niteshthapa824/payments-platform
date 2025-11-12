@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1659190D5,M43210,8015642673980fcb,1575.15,CAD,"Lagos, North Korea",70,"HIGH_RISK_COUNTRY, DECLINED_HIGH_AMOUNT",2025-10-31 13:00:58,POS,DECLINED

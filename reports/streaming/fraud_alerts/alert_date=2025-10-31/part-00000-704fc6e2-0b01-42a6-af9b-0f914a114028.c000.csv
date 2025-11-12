@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN02473D7BD,M87654,91a24b4ba2945a53,82.39,GBP,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:48:40,ONLINE,APPROVED

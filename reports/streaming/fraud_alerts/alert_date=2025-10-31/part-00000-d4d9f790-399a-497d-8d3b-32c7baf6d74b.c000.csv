@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCED016FAB,M99999,efc8510cc3fb21aa,3367.39,EUR,"Los Angeles, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 14:08:22,MOBILE,APPROVED

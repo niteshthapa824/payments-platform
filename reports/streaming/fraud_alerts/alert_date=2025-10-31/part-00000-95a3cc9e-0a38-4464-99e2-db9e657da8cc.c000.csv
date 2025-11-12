@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4929C1A45,M98765,9797d49519142c71,2701.26,CAD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:42:50,MOBILE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN82DED4D72,M32109,8c0874fbbcc85791,804.29,EUR,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:20:18,MOBILE,APPROVED

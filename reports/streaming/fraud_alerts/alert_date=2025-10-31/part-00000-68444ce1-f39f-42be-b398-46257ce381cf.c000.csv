@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN49E1C47E5,M99999,053bb52703847b9c,2044.31,GBP,"Toronto, Canada",80,BLACKLISTED_MERCHANT,2025-10-31 14:11:17,ATM,PENDING

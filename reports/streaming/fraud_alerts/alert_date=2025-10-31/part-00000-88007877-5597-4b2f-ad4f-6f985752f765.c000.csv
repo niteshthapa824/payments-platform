@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF19712F81,M65432,442f63d142f67597,685.22,USD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:10:54,ONLINE,PENDING
+TXNA11F0252D,M76543,3379d9bddc66a87e,419.13,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:10:54,MOBILE,APPROVED

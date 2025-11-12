@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA9DCDE44D,M65432,f9afc2b09d28ad10,920.93,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:09:58,MOBILE,PENDING

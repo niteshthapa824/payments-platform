@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN81DD10FD5,M21098,cfc22355d0fe8910,701.44,USD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:00:43,ONLINE,DECLINED
+TXN12092B1C1,M65432,15ecb8968925b607,324.88,GBP,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:00:43,MOBILE,DECLINED

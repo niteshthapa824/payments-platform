@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5F44B6B5B,M98765,a7b478890bd773eb,101.35,GBP,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:23:52,MOBILE,APPROVED

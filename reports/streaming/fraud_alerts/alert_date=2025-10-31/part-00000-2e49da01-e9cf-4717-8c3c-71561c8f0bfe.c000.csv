@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND88B0C0D3,M88888,4577616b12d7ff79,1959.01,USD,"Dallas, USA",80,BLACKLISTED_MERCHANT,2025-10-31 12:46:46,ATM,APPROVED

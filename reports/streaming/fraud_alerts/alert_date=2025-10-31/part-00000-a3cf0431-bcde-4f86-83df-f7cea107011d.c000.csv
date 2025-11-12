@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE82F751CC,M98765,0c06b7c3bbfd88de,305.31,CAD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:37:03,MOBILE,DECLINED
+TXNA2E51EF77,M76543,c0cac37edc01945a,581.39,GBP,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:37:03,MOBILE,APPROVED
+TXNF1F57121E,M87654,d869d308f2f48acb,133.67,GBP,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:37:03,MOBILE,DECLINED

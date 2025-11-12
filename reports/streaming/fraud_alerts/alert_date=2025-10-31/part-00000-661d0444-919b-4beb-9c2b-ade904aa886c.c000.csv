@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDBF9A2093,M54321,3840751d44f70e42,821.84,AUD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:25:05,ONLINE,APPROVED

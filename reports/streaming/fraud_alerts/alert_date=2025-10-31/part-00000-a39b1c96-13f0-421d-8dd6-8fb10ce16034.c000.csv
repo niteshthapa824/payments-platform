@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7FF3409E7,M98765,57d73a7ff9d6e9ed,669.99,USD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:48:21,ONLINE,DECLINED

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE9CB2414D,M65432,bcf5d220aa286368,832.65,CAD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:31:27,MOBILE,DECLINED
+TXND8A7EC19F,M43210,387fcb92881bf8ff,343.09,CAD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:31:27,MOBILE,PENDING

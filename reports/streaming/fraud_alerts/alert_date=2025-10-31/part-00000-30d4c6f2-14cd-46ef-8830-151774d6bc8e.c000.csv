@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN384975E83,M99999,97ecbe547ec4863b,2294.33,EUR,"Lagos, Iran",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY",2025-10-31 13:13:04,POS,APPROVED

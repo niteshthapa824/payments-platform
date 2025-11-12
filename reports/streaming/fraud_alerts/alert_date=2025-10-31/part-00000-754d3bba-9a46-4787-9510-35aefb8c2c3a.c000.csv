@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC53A6AE66,M87654,5ddb22cfd282357d,475.21,AUD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:43:33,ONLINE,PENDING
+TXNE412B4664,M43210,5c1ca59bff37b3ae,588.29,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:43:33,ONLINE,APPROVED

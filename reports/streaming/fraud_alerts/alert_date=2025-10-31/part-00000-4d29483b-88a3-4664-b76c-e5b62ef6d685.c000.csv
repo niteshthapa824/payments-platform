@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0F2D8F848,M21098,e5a4a845d1e7853b,1613.25,CAD,"Lagos, Iran",40,HIGH_RISK_COUNTRY,2025-10-31 12:46:22,POS,APPROVED
+TXN8203F1285,M65432,9badc42672aa580b,747.06,EUR,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:46:22,MOBILE,DECLINED
+TXN16B785C48,M65432,4066e5bbff2dd12d,148.46,CAD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 12:46:22,MOBILE,APPROVED

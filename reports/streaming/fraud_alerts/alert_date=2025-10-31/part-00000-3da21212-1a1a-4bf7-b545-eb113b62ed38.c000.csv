@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1B7F0CE9C,M43210,5a3877c83668cf69,74.06,USD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:21:20,ONLINE,PENDING

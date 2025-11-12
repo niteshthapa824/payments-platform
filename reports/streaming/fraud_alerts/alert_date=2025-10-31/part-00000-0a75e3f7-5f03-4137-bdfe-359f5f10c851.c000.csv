@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC79FB59D7,M99999,9148eae145843062,774.61,AUD,"Philadelphia, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:17:10,ONLINE,PENDING
+TXN50A2B22E3,M21098,7fddb55a1dcf97d0,932.46,USD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:17:10,ONLINE,DECLINED

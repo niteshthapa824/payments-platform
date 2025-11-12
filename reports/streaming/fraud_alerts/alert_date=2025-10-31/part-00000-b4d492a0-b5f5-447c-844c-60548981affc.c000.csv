@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN612F0B856,M76543,8824447579809013,149.48,EUR,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:53:23,MOBILE,DECLINED

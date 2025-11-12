@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN634AE50A5,M87654,69492cd267a179c6,876.24,GBP,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:47:49,MOBILE,PENDING

@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN65FE68877,M98765,ea6633f11cc620e5,645.04,USD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 12:54:39,ONLINE,DECLINED
+TXNA839F888E,M98765,a0aad2c15c73712f,250.46,EUR,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:54:39,ONLINE,APPROVED
+TXN7B359AAE2,M76543,ffee543e71f3914e,184.7,CAD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:54:39,ONLINE,APPROVED

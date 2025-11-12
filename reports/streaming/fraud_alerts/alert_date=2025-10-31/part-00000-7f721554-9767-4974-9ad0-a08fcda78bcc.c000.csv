@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAC71C258E,M43210,8803098341343cbd,941.42,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:24:43,ONLINE,PENDING

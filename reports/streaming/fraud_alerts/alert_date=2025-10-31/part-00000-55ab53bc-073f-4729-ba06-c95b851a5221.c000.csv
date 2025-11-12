@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN179CE8380,M98765,c04a808f8c33d482,824.08,CAD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:11:49,MOBILE,APPROVED
+TXNBD41EEB63,M43210,9ac45b4135a55dab,89.5,GBP,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:11:49,MOBILE,DECLINED

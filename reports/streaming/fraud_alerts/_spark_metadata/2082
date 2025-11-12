@@ -1,0 +1,2 @@
+v1
+{"path":"file:///opt/spark/reports/fraud_alerts/alert_date=2025-10-31/part-00000-3f5ef333-386f-4193-9c0b-e30eb89e6a1a.c000.csv","size":243,"isDir":false,"modificationTime":1761915120655,"blockReplication":1,"blockSize":33554432,"action":"add"}

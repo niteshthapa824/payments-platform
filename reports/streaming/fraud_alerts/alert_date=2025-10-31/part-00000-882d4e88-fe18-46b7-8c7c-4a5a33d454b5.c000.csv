@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF97E8D31E,M43210,b43a0d623b98a92c,562.68,EUR,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:50:21,MOBILE,APPROVED

@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFB26658B7,M98765,99ff68971523c1a2,719.9,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:24:02,ONLINE,DECLINED
+TXN1175F6804,M88888,5fbdb8de5322dc39,1996.45,GBP,"Philadelphia, USA",100,"BLACKLISTED_MERCHANT, DECLINED_HIGH_AMOUNT",2025-10-31 12:24:02,POS,DECLINED

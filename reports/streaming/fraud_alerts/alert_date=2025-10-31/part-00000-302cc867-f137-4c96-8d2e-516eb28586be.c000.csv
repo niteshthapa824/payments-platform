@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB8AAAF41D,M21098,a4fce546dc6db6b1,155.32,AUD,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:20:22,MOBILE,APPROVED

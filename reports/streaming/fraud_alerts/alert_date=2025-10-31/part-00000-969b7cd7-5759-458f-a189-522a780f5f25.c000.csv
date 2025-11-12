@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5FF21066A,M76543,8b413747cd9c33b2,338.81,CAD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:41:14,ONLINE,PENDING
+TXNC57B60A1A,M98765,d82de375470f4e3b,759.93,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:41:14,MOBILE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE97EC2167,M88888,36de428cde54d007,991.03,EUR,"San Diego, USA",80,BLACKLISTED_MERCHANT,2025-10-31 13:15:03,POS,APPROVED

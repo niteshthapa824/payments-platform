@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA52B95708,M43210,09249772d353a8f8,30.16,AUD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:39:07,ONLINE,DECLINED

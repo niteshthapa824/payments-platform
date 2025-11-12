@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBE358CB71,M88888,c9d3520b6c4f2d77,3271.98,GBP,"London, UK",80,BLACKLISTED_MERCHANT,2025-10-31 14:03:32,ATM,APPROVED

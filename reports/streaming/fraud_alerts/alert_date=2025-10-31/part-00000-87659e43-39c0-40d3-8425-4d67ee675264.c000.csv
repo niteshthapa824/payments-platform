@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0C2D7A3B3,M32109,49d8bb24c8f73cb1,500.28,USD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 12:48:53,MOBILE,PENDING

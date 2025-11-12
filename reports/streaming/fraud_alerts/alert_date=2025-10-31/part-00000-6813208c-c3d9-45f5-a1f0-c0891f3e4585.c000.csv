@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5B245EB67,M43210,7a2cc06a28fdb6a4,180.41,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:16:30,ONLINE,DECLINED
+TXN4459AC57D,M43210,de746eaf8cb19511,445.67,CAD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:16:30,MOBILE,APPROVED

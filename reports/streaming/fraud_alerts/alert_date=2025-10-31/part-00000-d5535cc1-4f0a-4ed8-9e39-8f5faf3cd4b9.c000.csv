@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN44D404FDA,M88888,3996edf22c0323d2,1822.5,EUR,"Lagos, Nigeria",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY",2025-10-31 13:19:28,ATM,APPROVED

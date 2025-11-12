@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF1BAF951D,M99999,5c3b362f1108bbcb,1498.39,USD,"San Antonio, USA",100,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:45:22,ONLINE,DECLINED

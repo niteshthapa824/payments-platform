@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE385CBA71,M54321,e01b0944cdc7aa62,4784.61,USD,"Lagos, North Korea",40,HIGH_RISK_COUNTRY,2025-10-31 13:41:27,POS,PENDING
+TXNB64CD04CD,M21098,9ad5aaa9f70315bc,966.27,CAD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:41:27,MOBILE,APPROVED
+TXN25C842269,M87654,65560f093c57885e,698.08,AUD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:41:27,ONLINE,PENDING

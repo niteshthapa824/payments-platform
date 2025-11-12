@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF614B4B76,M88888,a6d6ed5064b96710,2850.0,EUR,"Austin, USA",80,BLACKLISTED_MERCHANT,2025-10-31 14:21:15,ATM,PENDING

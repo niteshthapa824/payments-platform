@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBA4985D36,M88888,1bf099edc3886b2f,2270.35,EUR,"Chicago, USA",80,BLACKLISTED_MERCHANT,2025-10-31 13:15:33,ATM,PENDING

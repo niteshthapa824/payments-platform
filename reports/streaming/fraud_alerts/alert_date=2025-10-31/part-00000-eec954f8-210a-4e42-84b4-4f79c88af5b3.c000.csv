@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFF57D3134,M54321,b08aabd50ed5d989,3793.04,USD,"San Antonio, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:22:34,POS,DECLINED
+TXN50BEF6832,M87654,acf87971e8f9d7aa,261.2,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:22:34,MOBILE,APPROVED

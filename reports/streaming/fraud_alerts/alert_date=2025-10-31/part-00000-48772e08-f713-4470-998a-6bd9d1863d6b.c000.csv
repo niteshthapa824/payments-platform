@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN797C8F14E,M54321,dcce0567c560adeb,610.88,EUR,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:26:15,MOBILE,DECLINED

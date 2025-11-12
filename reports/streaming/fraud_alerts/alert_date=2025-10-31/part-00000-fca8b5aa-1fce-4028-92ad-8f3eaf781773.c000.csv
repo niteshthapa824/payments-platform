@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC6BE209FE,M65432,a8e024e7c7c2a1e2,3245.22,USD,"Los Angeles, USA",30,DECLINED_HIGH_AMOUNT,2025-10-31 13:18:42,ATM,DECLINED

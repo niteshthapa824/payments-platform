@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7B13ECF13,M32109,25abe3a524a0f435,300.6,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:38:38,ONLINE,DECLINED

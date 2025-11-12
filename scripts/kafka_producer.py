@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Kafka Producer for Simulated Payment Events
-Generates realistic payment transaction data and publishes to Kafka topic 'payments.raw'
+Generates realistic payment transaction data and publishes to Kafka topic 
 """
 
 import json

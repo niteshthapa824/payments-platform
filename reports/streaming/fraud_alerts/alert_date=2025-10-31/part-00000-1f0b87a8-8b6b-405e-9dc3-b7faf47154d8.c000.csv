@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBE2CC21D1,M54321,5d06f94c9b22cc26,11.25,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:06:25,MOBILE,DECLINED

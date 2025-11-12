@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN914882646,M54321,04c9f020ffe3276f,593.34,EUR,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:19:57,MOBILE,DECLINED

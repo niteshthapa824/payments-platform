@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBCCF2EE0E,M32109,3f9f5d0267288015,695.74,USD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:54:17,MOBILE,DECLINED
+TXN5044C3526,M21098,96b103c0d1cfb559,918.38,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:54:17,ONLINE,PENDING

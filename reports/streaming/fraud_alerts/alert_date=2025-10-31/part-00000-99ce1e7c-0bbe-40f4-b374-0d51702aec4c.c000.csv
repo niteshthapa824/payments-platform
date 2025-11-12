@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2981B2562,M21098,bbbe7549067ad0a5,707.38,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:23:51,MOBILE,DECLINED
+TXN8B2909690,M21098,155ddedbea26212d,703.79,USD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 14:23:51,MOBILE,DECLINED

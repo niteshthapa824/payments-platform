@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN777A1F360,M76543,2c4e0b5c4699428c,4875.6,CAD,"Lagos, North Korea",40,HIGH_RISK_COUNTRY,2025-10-31 14:05:41,POS,APPROVED

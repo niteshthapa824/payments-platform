@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDA7AAA7A2,M87654,15bb2b270e4d93ef,649.41,GBP,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:58:28,ONLINE,DECLINED
+TXN63538234F,M32109,1363da8b0f88f2e3,839.22,CAD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:58:28,MOBILE,APPROVED

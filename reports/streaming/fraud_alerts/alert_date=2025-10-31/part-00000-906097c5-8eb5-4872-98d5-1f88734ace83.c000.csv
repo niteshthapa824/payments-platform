@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFDE6E5797,M32109,b254c67ffc443d28,1925.94,AUD,"Lagos, Nigeria",40,HIGH_RISK_COUNTRY,2025-10-31 13:17:40,ATM,APPROVED

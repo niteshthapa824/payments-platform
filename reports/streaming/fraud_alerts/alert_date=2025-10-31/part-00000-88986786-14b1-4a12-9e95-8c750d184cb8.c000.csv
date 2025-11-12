@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBD869BF1B,M54321,ad6606d6c9bdfb0e,146.57,CAD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:38:45,MOBILE,APPROVED
+TXN957700890,M54321,d6274e19fe65c430,6.57,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:38:45,ONLINE,APPROVED

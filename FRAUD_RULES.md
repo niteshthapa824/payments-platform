@@ -292,4 +292,4 @@ GROUP BY DATE_TRUNC('month', detected_at), signal_type
 ORDER BY month DESC, effectiveness_rate DESC;
 ```
 
-This comprehensive fraud detection system provides multiple layers of protection while maintaining operational efficiency and minimizing false positives.
+This fraud detection system provides multiple layers of protection while maintaining operational efficiency and minimizing false positives.

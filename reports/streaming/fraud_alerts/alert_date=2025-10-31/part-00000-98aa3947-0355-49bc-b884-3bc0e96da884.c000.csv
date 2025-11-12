@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN24F6FB50B,M54321,86e39893413ee00b,792.91,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:07:52,ONLINE,DECLINED

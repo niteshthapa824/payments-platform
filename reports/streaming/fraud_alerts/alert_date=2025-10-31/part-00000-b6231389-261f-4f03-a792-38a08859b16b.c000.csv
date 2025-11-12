@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC20AB21A0,M21098,b60063bbdf1dab7d,998.8,AUD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:23:58,ONLINE,APPROVED

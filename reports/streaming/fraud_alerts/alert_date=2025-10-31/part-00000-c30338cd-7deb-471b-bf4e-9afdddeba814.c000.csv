@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC30BA3E49,M87654,5a1219dbcebcdf75,160.94,EUR,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:12:08,MOBILE,PENDING

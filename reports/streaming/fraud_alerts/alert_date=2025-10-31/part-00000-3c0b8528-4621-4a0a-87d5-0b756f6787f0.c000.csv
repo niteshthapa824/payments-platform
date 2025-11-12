@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND72CBEDF8,M98765,54b738f021098651,857.82,GBP,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:56:26,MOBILE,PENDING
+TXN2EC4ADCA7,M21098,1383de6d0eebb88c,702.56,USD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:56:26,MOBILE,APPROVED

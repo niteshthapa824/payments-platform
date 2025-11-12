@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA49F6B302,M43210,cfb8c82eb71d8c57,399.91,CAD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:48:04,MOBILE,DECLINED
+TXN66339D17D,M65432,1c8740cec551839f,81.42,GBP,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:48:04,MOBILE,DECLINED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAB2829A8E,M65432,d6c41ad03578f4d8,584.37,AUD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:55:00,MOBILE,DECLINED

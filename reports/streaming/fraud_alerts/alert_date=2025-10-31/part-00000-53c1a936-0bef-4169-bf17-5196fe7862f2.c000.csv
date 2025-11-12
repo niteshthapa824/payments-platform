@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCA0204E95,M54321,092fd5f39e283abe,693.38,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:10:07,MOBILE,DECLINED

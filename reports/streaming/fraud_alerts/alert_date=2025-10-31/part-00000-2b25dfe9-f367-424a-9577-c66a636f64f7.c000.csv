@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE224B5142,M21098,546e062fa6bbe432,794.14,USD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:34:40,ONLINE,APPROVED

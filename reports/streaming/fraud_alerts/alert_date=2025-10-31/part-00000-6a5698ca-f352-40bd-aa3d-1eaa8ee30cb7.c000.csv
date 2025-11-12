@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN67ABDEEA4,M32109,5986d656391e33d0,315.25,GBP,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:24:16,ONLINE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN5F33B45E4,M54321,da9403b507237908,33.29,GBP,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:21:51,MOBILE,DECLINED

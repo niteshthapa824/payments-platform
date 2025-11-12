@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC73D223C4,M76543,62a2e6f070e1cf2c,698.2,CAD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:09:14,MOBILE,DECLINED
+TXND22D958A5,M98765,36100cfeefa28ee5,631.76,AUD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:09:14,MOBILE,PENDING

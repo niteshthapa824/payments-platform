@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE69F54DFD,M54321,de3126f207274458,1962.89,EUR,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:13:09,ONLINE,PENDING

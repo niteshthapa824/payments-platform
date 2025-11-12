@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2E6AC81C6,M21098,b673813495fc89fc,797.26,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:47:26,ONLINE,DECLINED
+TXN84F42B7BB,M99999,b0ddab2ea6cababe,1013.3,EUR,"Lagos, North Korea",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY",2025-10-31 13:47:26,ATM,APPROVED

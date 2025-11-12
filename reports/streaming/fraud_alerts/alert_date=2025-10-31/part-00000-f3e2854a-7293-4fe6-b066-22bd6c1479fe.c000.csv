@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC34DB3D44,M98765,be50c7d3e4153ec5,865.89,CAD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:41:36,ONLINE,DECLINED
+TXND4018D59F,M21098,97c8e7a7c9739d88,2519.59,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:41:36,MOBILE,APPROVED

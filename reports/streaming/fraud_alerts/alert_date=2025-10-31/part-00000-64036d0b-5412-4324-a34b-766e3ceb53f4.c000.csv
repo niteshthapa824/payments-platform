@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN701CD55D8,M21098,baf2450cbcfc4222,389.24,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:58:59,ONLINE,APPROVED

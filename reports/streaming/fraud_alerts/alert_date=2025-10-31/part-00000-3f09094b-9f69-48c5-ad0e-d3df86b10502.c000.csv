@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN31978CC6D,M98765,1211fbdd6a2844e0,135.23,EUR,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:50:48,ONLINE,PENDING
+TXNEC8827755,M98765,13425b40ad723b22,111.57,USD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 12:50:48,ONLINE,APPROVED

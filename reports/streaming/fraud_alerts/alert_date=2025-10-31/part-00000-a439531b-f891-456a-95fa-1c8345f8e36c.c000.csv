@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE0B23F877,M98765,66dc0c20a50374a2,750.71,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:19:43,MOBILE,APPROVED

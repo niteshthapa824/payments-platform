@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN8F35791A7,M54321,717549a090a2461c,940.21,GBP,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:36:28,MOBILE,DECLINED

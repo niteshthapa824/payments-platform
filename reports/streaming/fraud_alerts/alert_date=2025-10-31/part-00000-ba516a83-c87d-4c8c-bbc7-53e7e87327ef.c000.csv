@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN36DC96AAF,M21098,75a23175828cecf5,210.69,AUD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:11:41,MOBILE,APPROVED

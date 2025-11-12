@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN6023B6760,M88888,c3f5edf0843a6200,1452.74,USD,"Philadelphia, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 14:13:07,MOBILE,APPROVED

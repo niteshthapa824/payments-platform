@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN48E377BBE,M32109,02ac53f3672bc5ab,492.13,GBP,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:18:53,MOBILE,PENDING

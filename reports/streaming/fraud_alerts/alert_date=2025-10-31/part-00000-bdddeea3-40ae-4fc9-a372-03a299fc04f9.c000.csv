@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN23B0F9CAC,M43210,61d0b22035798e5f,778.64,GBP,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 12:29:19,MOBILE,APPROVED

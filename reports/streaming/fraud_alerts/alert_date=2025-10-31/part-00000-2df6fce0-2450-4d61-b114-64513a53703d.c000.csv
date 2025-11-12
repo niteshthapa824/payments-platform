@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDA5DCA5A3,M21098,772112837b1eec89,246.13,EUR,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:34:24,ONLINE,DECLINED
+TXNAAADD4B6E,M65432,f0218c8bb47aaaa1,426.89,USD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:34:24,ONLINE,PENDING

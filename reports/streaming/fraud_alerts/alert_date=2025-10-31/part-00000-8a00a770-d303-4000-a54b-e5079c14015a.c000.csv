@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN01020C553,M43210,42c7deb712a0f1dd,498.86,AUD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:13:53,ONLINE,APPROVED

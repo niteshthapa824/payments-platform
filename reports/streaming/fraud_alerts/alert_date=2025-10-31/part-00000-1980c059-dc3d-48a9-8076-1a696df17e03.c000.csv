@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE46C8233F,M43210,384994d82f1be6b3,866.7,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:00:51,ONLINE,DECLINED

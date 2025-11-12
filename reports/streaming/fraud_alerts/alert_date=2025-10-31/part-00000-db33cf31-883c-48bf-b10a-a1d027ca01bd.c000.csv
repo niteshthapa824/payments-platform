@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9D5C8D840,M54321,ea5faf150f9988a7,944.92,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:25:12,ONLINE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9EB72DB04,M76543,26a0cc7dc52cff56,545.3,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:07:58,ONLINE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9FD1D2375,M87654,b8c6dbff1029bb25,571.44,AUD,"Houston, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:32:35,ONLINE,APPROVED

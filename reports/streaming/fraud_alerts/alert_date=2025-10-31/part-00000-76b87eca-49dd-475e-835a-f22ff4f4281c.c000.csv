@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN4F353465A,M65432,e85ed1a6d9d40cc5,109.92,GBP,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:06:35,ONLINE,DECLINED
+TXNBBF1C02F8,M76543,f42e1dd933846d1b,594.54,CAD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:06:35,ONLINE,DECLINED

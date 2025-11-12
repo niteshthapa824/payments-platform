@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN58BC54B48,M54321,58fabbd8e5d1acbf,818.24,AUD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:28:34,ONLINE,APPROVED
+TXN808BBB1D9,M54321,35eb136d0ada2d39,502.06,CAD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:28:34,MOBILE,APPROVED
+TXNE7E3CFD3E,M87654,c6f890517bb4ef5e,17.46,EUR,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:28:34,ONLINE,PENDING

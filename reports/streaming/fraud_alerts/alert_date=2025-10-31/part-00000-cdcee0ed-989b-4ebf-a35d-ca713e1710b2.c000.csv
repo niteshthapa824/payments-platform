@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND023CDE78,M21098,30f7526d899bb5a1,355.84,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:46:39,MOBILE,APPROVED
+TXNB3BFAA430,M87654,7bd440d4e6d8eafe,221.15,GBP,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:46:39,ONLINE,APPROVED

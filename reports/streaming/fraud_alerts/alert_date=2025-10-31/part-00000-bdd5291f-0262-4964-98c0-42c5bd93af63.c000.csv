@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN600BB067B,M65432,98719fdeca9819a6,868.23,CAD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:35:56,ONLINE,APPROVED

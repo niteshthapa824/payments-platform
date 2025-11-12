@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE169F5808,M99999,1d18b8855b0dd38b,2288.3,GBP,"Lagos, North Korea",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY",2025-10-31 14:05:38,ATM,PENDING

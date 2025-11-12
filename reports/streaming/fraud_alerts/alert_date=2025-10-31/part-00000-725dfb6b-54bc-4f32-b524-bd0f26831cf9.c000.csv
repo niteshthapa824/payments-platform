@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC95E244CA,M87654,ac9c47294a0e2087,855.77,EUR,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:00:54,ONLINE,PENDING

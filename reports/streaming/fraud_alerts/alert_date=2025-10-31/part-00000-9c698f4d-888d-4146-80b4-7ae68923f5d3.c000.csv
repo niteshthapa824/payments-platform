@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN3E53075CE,M54321,b4b36b5a4e41914d,373.07,EUR,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:39:41,MOBILE,PENDING

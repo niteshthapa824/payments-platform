@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE99D0741B,M21098,adf119c49bd520c9,941.44,USD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:26:31,ONLINE,DECLINED

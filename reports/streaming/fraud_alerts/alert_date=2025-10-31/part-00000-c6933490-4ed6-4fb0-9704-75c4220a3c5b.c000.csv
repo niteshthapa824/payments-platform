@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCE8A13D35,M65432,22cf9ce2cf2bf80f,267.96,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:11:35,ONLINE,PENDING
+TXNB90F50B11,M54321,6849206d4ed38d82,991.06,AUD,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:11:35,MOBILE,PENDING
+TXN75A1FA2C1,M99999,82af23c89256db2e,4858.9,USD,"Sydney, Australia",80,BLACKLISTED_MERCHANT,2025-10-31 13:11:35,POS,PENDING

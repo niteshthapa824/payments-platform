@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN522579A2F,M65432,09cf9363c3f22885,615.54,AUD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:32:23,MOBILE,PENDING

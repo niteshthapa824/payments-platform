@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN6372A5042,M76543,bbabf65d7ea49b00,531.14,USD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:16:50,MOBILE,APPROVED
+TXN6071F2272,M99999,76398cea80ae0658,1328.64,EUR,"San Antonio, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:16:50,ONLINE,APPROVED

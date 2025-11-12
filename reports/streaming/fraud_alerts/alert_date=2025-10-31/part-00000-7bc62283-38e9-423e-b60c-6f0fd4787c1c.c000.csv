@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB06E6612B,M76543,8259c5ef2c991951,672.53,EUR,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:34:04,MOBILE,DECLINED

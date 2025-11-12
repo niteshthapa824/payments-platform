@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0A2EF5A51,M32109,daea380e0c9bff31,727.68,GBP,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:42:17,MOBILE,DECLINED

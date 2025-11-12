@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNDADD8C706,M99999,60bec5895a1ee22b,763.7,USD,"Lagos, North Korea",100,"BLACKLISTED_MERCHANT, HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 12:39:09,ONLINE,DECLINED
+TXNC19D1EE08,M43210,d02f365690984060,392.7,CAD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:39:09,MOBILE,APPROVED

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN31155C73D,M43210,bacb154c7d07b860,56.16,CAD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 13:45:12,MOBILE,APPROVED

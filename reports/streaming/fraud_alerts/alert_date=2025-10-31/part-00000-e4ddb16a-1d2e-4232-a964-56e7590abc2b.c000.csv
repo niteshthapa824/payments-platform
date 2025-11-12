@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBEE475DA2,M99999,12c220b8092bfb9e,1637.19,USD,"Los Angeles, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 13:55:51,ONLINE,PENDING

@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNA2012AB1C,M54321,9616ea751ad4a4ae,361.44,USD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:40:12,ONLINE,PENDING

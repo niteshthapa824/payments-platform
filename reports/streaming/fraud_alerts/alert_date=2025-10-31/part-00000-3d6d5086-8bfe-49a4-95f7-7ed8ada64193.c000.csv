@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN96D617395,M87654,7a5a1888d6cd972a,979.9,AUD,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:33:55,ONLINE,DECLINED

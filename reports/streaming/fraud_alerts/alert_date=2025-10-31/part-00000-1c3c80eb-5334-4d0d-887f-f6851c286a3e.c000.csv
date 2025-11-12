@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAB3EE533B,M32109,32566569ab751408,796.85,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:57:11,MOBILE,APPROVED

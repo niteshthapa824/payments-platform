@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNC32410DAA,M21098,3434fdcf37f116eb,287.25,AUD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:37:57,ONLINE,APPROVED

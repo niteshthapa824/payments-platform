@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN684B35815,M87654,73bc53e8397eece6,858.07,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:07:55,ONLINE,PENDING
+TXN5A135B157,M98765,983663aa9ffa64ab,953.95,USD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:07:55,ONLINE,APPROVED

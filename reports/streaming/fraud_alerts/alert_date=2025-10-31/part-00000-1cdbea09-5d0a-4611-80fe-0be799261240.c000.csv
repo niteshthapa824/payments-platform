@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN35D72B32B,M43210,755fa71c9e28143f,3917.73,AUD,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:03:27,MOBILE,APPROVED

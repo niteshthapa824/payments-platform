@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNAFB6A187A,M54321,afd41ad14321e4d3,121.53,AUD,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:56:05,ONLINE,APPROVED

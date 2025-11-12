@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNBC97E5487,M98765,cfb2ab32dc93d9eb,343.75,GBP,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:16:47,ONLINE,APPROVED

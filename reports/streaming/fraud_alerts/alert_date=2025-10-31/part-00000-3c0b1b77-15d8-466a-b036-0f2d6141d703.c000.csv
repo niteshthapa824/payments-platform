@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7E6968DDC,M76543,da2bffa34b26dc29,607.62,AUD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:22:13,MOBILE,DECLINED
+TXN226366C82,M99999,2acd2529630aee5b,4418.86,USD,"Los Angeles, USA",100,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 12:22:13,MOBILE,DECLINED

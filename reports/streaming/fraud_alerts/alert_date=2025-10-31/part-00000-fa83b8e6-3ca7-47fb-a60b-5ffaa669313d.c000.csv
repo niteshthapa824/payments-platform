@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFEA301FD2,M43210,a731045be9856fe5,1818.26,USD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:53:06,MOBILE,APPROVED
+TXNC00466E29,M98765,687a6933e94e3e88,905.38,GBP,"San Diego, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:53:06,ONLINE,PENDING

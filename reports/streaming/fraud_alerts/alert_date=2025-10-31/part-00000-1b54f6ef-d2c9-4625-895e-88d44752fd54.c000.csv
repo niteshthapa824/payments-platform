@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN9A4CA6CFB,M21098,0d509c37319f9cf1,118.52,CAD,"Toronto, Canada",10,UNKNOWN_CHANNEL,2025-10-31 13:39:58,ONLINE,PENDING
+TXN4C3B0CC39,M54321,4005d41c06959961,775.41,CAD,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:39:58,MOBILE,DECLINED

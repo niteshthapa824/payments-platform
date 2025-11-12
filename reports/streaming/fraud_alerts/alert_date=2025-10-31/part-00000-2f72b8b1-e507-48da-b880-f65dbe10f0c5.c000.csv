@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN454AB8B2F,M54321,9ee5e53c2fe25282,453.12,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:23:59,ONLINE,APPROVED

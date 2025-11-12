@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN2CBFDAE96,M32109,f427b840de9aa3d8,4579.29,CAD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:46:34,MOBILE,APPROVED
+TXNA5EA2AB49,M76543,afffa8001fe8498b,1307.85,USD,"Lagos, North Korea",70,"HIGH_RISK_COUNTRY, DECLINED_HIGH_AMOUNT",2025-10-31 13:46:34,ATM,DECLINED

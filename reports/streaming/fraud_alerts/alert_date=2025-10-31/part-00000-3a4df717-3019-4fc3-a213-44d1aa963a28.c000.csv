@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNCB3269A06,M99999,c31083a35a377cfc,4140.87,CAD,"San Antonio, USA",100,"BLACKLISTED_MERCHANT, DECLINED_HIGH_AMOUNT",2025-10-31 12:44:16,ATM,DECLINED

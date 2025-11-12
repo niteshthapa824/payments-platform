@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFC22CE211,M98765,4dedb76416440543,242.49,USD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 14:04:13,ONLINE,APPROVED

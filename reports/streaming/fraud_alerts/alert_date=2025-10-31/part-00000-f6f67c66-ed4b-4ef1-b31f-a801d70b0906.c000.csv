@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN301169E7A,M65432,1f045072346a9372,555.61,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:55:47,ONLINE,APPROVED

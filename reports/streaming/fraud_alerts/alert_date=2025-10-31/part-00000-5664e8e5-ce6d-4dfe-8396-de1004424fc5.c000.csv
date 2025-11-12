@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFA6CCCF4D,M21098,31e8127df48054a2,1286.13,USD,"San Jose, USA",40,"UNKNOWN_CHANNEL, DECLINED_HIGH_AMOUNT",2025-10-31 13:17:37,ONLINE,DECLINED
+TXN31E270FD5,M43210,150e4d1e0d454a33,111.18,USD,"Jacksonville, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:17:37,ONLINE,APPROVED

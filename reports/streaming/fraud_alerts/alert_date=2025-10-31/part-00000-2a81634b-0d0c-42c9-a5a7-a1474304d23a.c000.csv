@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNEF4E1557B,M88888,f7dd6ea895e3d03f,3430.92,USD,"Phoenix, USA",90,"BLACKLISTED_MERCHANT, UNKNOWN_CHANNEL",2025-10-31 12:34:08,ONLINE,PENDING

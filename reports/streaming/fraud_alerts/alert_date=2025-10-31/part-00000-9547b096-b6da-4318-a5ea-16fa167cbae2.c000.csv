@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNED7E60128,M87654,1b26cc6866d1cbab,11.85,EUR,"Chicago, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:23:27,ONLINE,APPROVED

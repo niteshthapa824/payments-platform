@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXND2F2C5199,M21098,701a08c53852c577,16.69,EUR,"Phoenix, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:21:52,MOBILE,DECLINED

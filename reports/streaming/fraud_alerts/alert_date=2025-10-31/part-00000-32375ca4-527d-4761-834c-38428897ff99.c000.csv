@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN1E488AA74,M98765,389d3cc0bc3f0dea,285.84,CAD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:37:35,ONLINE,DECLINED

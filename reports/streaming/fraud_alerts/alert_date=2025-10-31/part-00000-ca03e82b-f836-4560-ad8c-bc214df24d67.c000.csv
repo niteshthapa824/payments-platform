@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNE185C9073,M21098,d3c7b26cd2ee02d5,469.66,CAD,"London, UK",10,UNKNOWN_CHANNEL,2025-10-31 12:41:05,MOBILE,PENDING

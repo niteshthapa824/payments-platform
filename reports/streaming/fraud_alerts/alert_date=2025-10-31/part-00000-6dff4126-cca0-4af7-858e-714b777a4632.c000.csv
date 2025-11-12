@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN155CFAD60,M76543,c30e226346a129c8,655.31,EUR,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:10:18,MOBILE,APPROVED

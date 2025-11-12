@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN3A3479631,M43210,84b4904b74a76812,624.87,GBP,"Philadelphia, USA",10,UNKNOWN_CHANNEL,2025-10-31 14:13:46,ONLINE,APPROVED
+TXN2702E4325,M21098,f8b8bd38ffbc83ba,4068.2,EUR,"Lagos, North Korea",50,"HIGH_RISK_COUNTRY, UNKNOWN_CHANNEL",2025-10-31 14:13:46,ONLINE,APPROVED

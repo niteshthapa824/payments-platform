@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNFF3D642EF,M98765,0e41ccdf90c7fad0,865.69,GBP,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:46:40,ONLINE,APPROVED

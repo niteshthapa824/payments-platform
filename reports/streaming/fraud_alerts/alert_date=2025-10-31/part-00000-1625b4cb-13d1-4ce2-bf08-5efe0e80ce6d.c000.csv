@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN7047E47E3,M43210,ac812315fe680b06,332.55,USD,"Austin, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:51:56,ONLINE,APPROVED
+TXNF17D28CCC,M43210,c1debf207fa03c75,364.39,EUR,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:51:56,MOBILE,APPROVED

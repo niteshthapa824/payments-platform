@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB22CF6567,M87654,503b1f71c9208dbb,994.92,AUD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:43:05,MOBILE,DECLINED

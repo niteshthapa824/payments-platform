@@ -1,0 +1,4 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN57FE5061A,M43210,53bfc7953e8b9fef,1633.5,USD,"Lagos, North Korea",40,HIGH_RISK_COUNTRY,2025-10-31 13:29:14,POS,PENDING
+TXN433B4F2C7,M98765,ce28d6cf5632834f,562.77,EUR,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:29:14,MOBILE,PENDING
+TXN24137733E,M54321,d462857bda68f04e,535.57,EUR,"Los Angeles, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:29:14,MOBILE,PENDING

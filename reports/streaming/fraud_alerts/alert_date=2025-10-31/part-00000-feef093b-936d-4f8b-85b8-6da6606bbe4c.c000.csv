@@ -1,0 +1,3 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN30B24535D,M54321,b4c265a3d1d88843,429.33,AUD,"San Jose, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:11:08,ONLINE,DECLINED
+TXN8EA218BF5,M87654,d0ba2b40737b0384,666.4,CAD,"Sydney, Australia",10,UNKNOWN_CHANNEL,2025-10-31 13:11:08,MOBILE,PENDING

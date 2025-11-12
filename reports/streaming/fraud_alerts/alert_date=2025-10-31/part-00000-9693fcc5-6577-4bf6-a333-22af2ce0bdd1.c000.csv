@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXN0241FF043,M43210,9044a5233c29c983,172.12,CAD,"San Antonio, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:51:42,ONLINE,APPROVED

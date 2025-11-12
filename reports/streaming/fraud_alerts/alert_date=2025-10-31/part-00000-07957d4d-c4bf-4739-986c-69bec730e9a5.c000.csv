@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNF859A600C,M54321,df76ff3987e6e5ee,617.03,CAD,"Dallas, USA",10,UNKNOWN_CHANNEL,2025-10-31 12:57:59,MOBILE,DECLINED

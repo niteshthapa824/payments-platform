@@ -1,0 +1,2 @@
+transaction_id,merchant_id,card_hash,amount,currency,location,risk_score,fraud_flags,alert_timestamp,channel,auth_result
+TXNB740BD73D,M76543,a774cca19f5fdf03,466.6,EUR,"New York, USA",10,UNKNOWN_CHANNEL,2025-10-31 13:38:57,ONLINE,PENDING
